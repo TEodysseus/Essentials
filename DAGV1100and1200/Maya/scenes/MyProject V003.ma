@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: MyProject V003.ma
-//Last modified: Tue, Dec 01, 2026 11:19:06 PM
+//Last modified: Wed, Dec 02, 2026 10:26:15 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -12,21 +12,22 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "8F580C80-4504-B8D6-526E-6484EA728760";
+fileInfo "UUID" "64DC8FC5-4E54-904B-EAD5-3FA7D9923A3D";
 createNode transform -s -n "persp";
 	rename -uid "B19C3C31-4DE6-C21A-A9EA-F685200535F6";
-	setAttr ".t" -type "double3" 18.974416986142245 15.122598296465391 -18.769077930375058 ;
-	setAttr ".r" -type "double3" -28.199999999243563 4083.5999999412984 0 ;
-	setAttr ".rpt" -type "double3" 3.3486772769524219e-14 3.6778656298256259e-14 1.0682438323151977e-14 ;
+	setAttr ".t" -type "double3" 12.578895674390342 11.47146660572697 -4.6734665728682732 ;
+	setAttr ".r" -type "double3" 328.20000000111673 137.99999999576491 0 ;
+	setAttr ".rp" -type "double3" -3.8857805861880479e-16 -8.8817841970012523e-16 0 ;
+	setAttr ".rpt" -type "double3" 3.4126235819156324e-14 3.7032255502433e-14 9.9938021685892394e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "61FC87C8-4871-BF84-087B-A29424DA1AA8";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 28.413185665413906;
+	setAttr ".coi" 19.743400193055503;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" -2.8315776288509369 1.1994643211364746 -4.0983238220214844 ;
+	setAttr ".tp" -type "double3" 2.6798365116119385 1.8561574220657349 2.1922538280487061 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode transform -s -n "top";
 	rename -uid "BC4D5E51-4902-4B30-2985-33AA5290A351";
@@ -80,9 +81,9 @@ createNode camera -s -n "sideShape" -p "side";
 createNode transform -n "RenderView";
 	rename -uid "6A27875A-4277-6A4F-89DA-E7800561776C";
 	setAttr ".t" -type "double3" 39.206879137181247 17.598666858574315 -31.771170799747079 ;
-	setAttr ".r" -type "double3" 159.75192483257356 49.969387541172622 174.22671488157053 ;
-	setAttr ".rp" -type "double3" -8.8817841970012523e-16 3.5527136788005009e-15 0 ;
-	setAttr ".rpt" -type "double3" -2.4199749207398617e-16 4.0628363584162263e-15 5.0815797499091691e-15 ;
+	setAttr ".r" -type "double3" 159.75192483257354 49.969387541172608 174.22671488157053 ;
+	setAttr ".rp" -type "double3" 3.4972025275692431e-15 1.7763568394002505e-15 7.1054273576010019e-15 ;
+	setAttr ".rpt" -type "double3" -1.8071450511343278e-15 6.350595503303835e-15 -1.0064920852332457e-14 ;
 createNode camera -n "RenderViewShape" -p "RenderView";
 	rename -uid "5348661A-4EDD-0E09-9213-0E81692FBE34";
 	setAttr -k off ".v";
@@ -90,7 +91,7 @@ createNode camera -n "RenderViewShape" -p "RenderView";
 	setAttr ".cap" -type "double2" 1.41732 0.94488 ;
 	setAttr ".ovr" 1.3;
 	setAttr ".fl" 50;
-	setAttr ".coi" 4.0960093731310181;
+	setAttr ".coi" 4.0960093731310199;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
 	setAttr ".den" -type "string" "camera1_depth";
@@ -380389,6 +380390,18 @@ createNode mesh -n "pCubeShape203" -p "pCube203";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.66359572112560272 0.67528173327445984 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape24" -p "pCube203";
+	rename -uid "2F089A0C-40E2-CD53-2063-C698D4AF263A";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 76 "f[1]" "f[11:12]" "f[28]" "f[50:52]" "f[74]" "f[98:99]" "f[133:138]" "f[205:219]" "f[286:297]" "f[322:327]" "f[343:344]" "f[349:350]" "f[355:356]" "f[363:366]" "f[373:376]" "f[383:387]" "f[404:415]" "f[440:445]" "f[482:493]" "f[506:511]" "f[531:534]" "f[539:542]" "f[562:565]" "f[572:583]" "f[626:631]" "f[638:691]" "f[694]" "f[697:698]" "f[701:702]" "f[704:705]" "f[707:708]" "f[710:711]" "f[716:717]" "f[720]" "f[722:723]" "f[726:731]" "f[738:745]" "f[754]" "f[757]" "f[762:763]" "f[767:768]" "f[770:772]" "f[774]" "f[776:777]" "f[779:780]" "f[782:785]" "f[788:789]" "f[791:792]" "f[794:795]" "f[797:800]" "f[803:804]" "f[807]" "f[810]" "f[812:813]" "f[815:817]" "f[820]" "f[823]" "f[825]" "f[827:828]" "f[831:832]" "f[835:841]" "f[843]" "f[859:867]" "f[872:873]" "f[875:876]" "f[879]" "f[881:882]" "f[884:885]" "f[887:888]" "f[890:893]" "f[896:897]" "f[899:901]" "f[904]" "f[907]" "f[910]" "f[915:916]";
@@ -380402,7 +380415,7 @@ createNode mesh -n "pCubeShape203" -p "pCube203";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 52 "f[3]" "f[16:18]" "f[32:33]" "f[62:65]" "f[78:80]" "f[109:111]" "f[147:152]" "f[246:265]" "f[298:309]" "f[328:333]" "f[345:346]" "f[351:352]" "f[357:359]" "f[367:370]" "f[377:380]" "f[388:394]" "f[401:403]" "f[416:427]" "f[446:457]" "f[470:475]" "f[494:499]" "f[512:517]" "f[524:528]" "f[535:536]" "f[543:546]" "f[551:557]" "f[584:595]" "f[608:619]" "f[692:693]" "f[695:696]" "f[699:700]" "f[703]" "f[706]" "f[709]" "f[712:715]" "f[718:719]" "f[721]" "f[724:725]" "f[732:737]" "f[746:753]" "f[758:761]" "f[764:766]" "f[769]" "f[773]" "f[775]" "f[778]" "f[781]" "f[786:787]" "f[790]" "f[793]" "f[796]" "f[801:802]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 15 "f[8:10]" "f[25:27]" "f[44:49]" "f[91:97]" "f[126:132]" "f[186:204]" "f[755]" "f[919:932]" "f[940]" "f[942]" "f[944:946]" "f[948:950]" "f[961:970]" "f[976:985]" "f[991:1010]";
-	setAttr ".pv" -type "double2" 0.5 0.99999973177909851 ;
+	setAttr ".pv" -type "double2" 0.5 0.49999999990277011 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 1185 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.375 1 0.625 1 0.5 0.125 0.5
@@ -384103,6 +384116,18 @@ createNode mesh -n "pCubeShape207" -p "pCube207";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.47765308140177254 0.46845377061504301 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape21" -p "pCube207";
+	rename -uid "EAC13B29-4BBC-2980-3981-BBA35FD9B3ED";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 57 "f[1]" "f[7:9]" "f[18:19]" "f[30:35]" "f[49]" "f[59:65]" "f[88:95]" "f[132:151]" "f[210:215]" "f[228:233]" "f[258:263]" "f[276:281]" "f[288:293]" "f[318:323]" "f[354:359]" "f[366:371]" "f[387]" "f[390]" "f[395]" "f[397]" "f[403]" "f[407]" "f[410]" "f[412]" "f[419]" "f[423]" "f[428]" "f[430]" "f[433]" "f[439:441]" "f[450:451]" "f[458:459]" "f[465]" "f[475:481]" "f[502:503]" "f[508:509]" "f[518:519]" "f[524:525]" "f[528:529]" "f[538:539]" "f[550:551]" "f[554:555]" "f[564]" "f[569]" "f[574]" "f[576]" "f[583:584]" "f[591:592]" "f[598]" "f[601:602]" "f[605]" "f[615:616]" "f[623]" "f[625]" "f[634]" "f[637:638]" "f[640]";
@@ -384116,7 +384141,7 @@ createNode mesh -n "pCubeShape207" -p "pCube207";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 56 "f[2]" "f[10:12]" "f[20:21]" "f[36:41]" "f[50]" "f[66:72]" "f[96:103]" "f[152:171]" "f[204:209]" "f[234:239]" "f[252:257]" "f[282:287]" "f[306:311]" "f[324:329]" "f[348:353]" "f[372:377]" "f[389]" "f[391]" "f[399]" "f[405]" "f[409]" "f[411]" "f[413]" "f[421]" "f[425]" "f[429]" "f[431]" "f[434]" "f[442:444]" "f[452:453]" "f[460:461]" "f[466]" "f[482:488]" "f[500:501]" "f[510:511]" "f[516:517]" "f[526:527]" "f[534:535]" "f[540:541]" "f[548:549]" "f[556:557]" "f[563]" "f[565]" "f[571]" "f[575]" "f[577]" "f[587:588]" "f[595:596]" "f[599:600]" "f[603:604]" "f[619:620]" "f[627]" "f[629]" "f[635:636]" "f[639]" "f[641]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[560]";
-	setAttr ".pv" -type "double2" 0.5 0.375 ;
+	setAttr ".pv" -type "double2" 0.5 0.5 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 759 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.5 0.125 0.5 0 0.5 0.25 0.5
@@ -386216,6 +386241,18 @@ createNode mesh -n "pCubeShape206" -p "pCube206";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.52213334061673011 0.51019792258739471 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape22" -p "pCube206";
+	rename -uid "D0674073-4B3F-80BA-2EC5-1C985E976A89";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 57 "f[1]" "f[7:9]" "f[18:19]" "f[30:35]" "f[49]" "f[59:65]" "f[88:95]" "f[132:151]" "f[210:215]" "f[228:233]" "f[258:263]" "f[276:281]" "f[288:293]" "f[318:323]" "f[354:359]" "f[366:371]" "f[387]" "f[390]" "f[395]" "f[397]" "f[403]" "f[407]" "f[410]" "f[412]" "f[419]" "f[423]" "f[428]" "f[430]" "f[433]" "f[439:441]" "f[450:451]" "f[458:459]" "f[465]" "f[475:481]" "f[502:503]" "f[508:509]" "f[518:519]" "f[524:525]" "f[528:529]" "f[538:539]" "f[550:551]" "f[554:555]" "f[564]" "f[569]" "f[574]" "f[576]" "f[583:584]" "f[591:592]" "f[598]" "f[601:602]" "f[605]" "f[615:616]" "f[623]" "f[625]" "f[634]" "f[637:638]" "f[640]";
@@ -386229,7 +386266,7 @@ createNode mesh -n "pCubeShape206" -p "pCube206";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 56 "f[2]" "f[10:12]" "f[20:21]" "f[36:41]" "f[50]" "f[66:72]" "f[96:103]" "f[152:171]" "f[204:209]" "f[234:239]" "f[252:257]" "f[282:287]" "f[306:311]" "f[324:329]" "f[348:353]" "f[372:377]" "f[389]" "f[391]" "f[399]" "f[405]" "f[409]" "f[411]" "f[413]" "f[421]" "f[425]" "f[429]" "f[431]" "f[434]" "f[442:444]" "f[452:453]" "f[460:461]" "f[466]" "f[482:488]" "f[500:501]" "f[510:511]" "f[516:517]" "f[526:527]" "f[534:535]" "f[540:541]" "f[548:549]" "f[556:557]" "f[563]" "f[565]" "f[571]" "f[575]" "f[577]" "f[587:588]" "f[595:596]" "f[599:600]" "f[603:604]" "f[619:620]" "f[627]" "f[629]" "f[635:636]" "f[639]" "f[641]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[560]";
-	setAttr ".pv" -type "double2" 0.5 0.375 ;
+	setAttr ".pv" -type "double2" 0.5 0.5 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 759 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.5 0.125 0.5 0 0.5 0.25 0.5
@@ -388329,6 +388366,18 @@ createNode mesh -n "pCubeShape205" -p "pCube205";
 	setAttr -k off ".v";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.52081961243632691 0.44854912384157808 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape23" -p "pCube205";
+	rename -uid "61936875-4BE0-0821-BDB3-6BAC47114FB2";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 57 "f[1]" "f[7:9]" "f[18:19]" "f[30:35]" "f[49]" "f[59:65]" "f[88:95]" "f[132:151]" "f[210:215]" "f[228:233]" "f[258:263]" "f[276:281]" "f[288:293]" "f[318:323]" "f[354:359]" "f[366:371]" "f[387]" "f[390]" "f[395]" "f[397]" "f[403]" "f[407]" "f[410]" "f[412]" "f[419]" "f[423]" "f[428]" "f[430]" "f[433]" "f[439:441]" "f[450:451]" "f[458:459]" "f[465]" "f[475:481]" "f[502:503]" "f[508:509]" "f[518:519]" "f[524:525]" "f[528:529]" "f[538:539]" "f[550:551]" "f[554:555]" "f[564]" "f[569]" "f[574]" "f[576]" "f[583:584]" "f[591:592]" "f[598]" "f[601:602]" "f[605]" "f[615:616]" "f[623]" "f[625]" "f[634]" "f[637:638]" "f[640]";
@@ -388342,7 +388391,7 @@ createNode mesh -n "pCubeShape205" -p "pCube205";
 	setAttr ".gtag[4].gtagcmp" -type "componentList" 56 "f[2]" "f[10:12]" "f[20:21]" "f[36:41]" "f[50]" "f[66:72]" "f[96:103]" "f[152:171]" "f[204:209]" "f[234:239]" "f[252:257]" "f[282:287]" "f[306:311]" "f[324:329]" "f[348:353]" "f[372:377]" "f[389]" "f[391]" "f[399]" "f[405]" "f[409]" "f[411]" "f[413]" "f[421]" "f[425]" "f[429]" "f[431]" "f[434]" "f[442:444]" "f[452:453]" "f[460:461]" "f[466]" "f[482:488]" "f[500:501]" "f[510:511]" "f[516:517]" "f[526:527]" "f[534:535]" "f[540:541]" "f[548:549]" "f[556:557]" "f[563]" "f[565]" "f[571]" "f[575]" "f[577]" "f[587:588]" "f[595:596]" "f[599:600]" "f[603:604]" "f[619:620]" "f[627]" "f[629]" "f[635:636]" "f[639]" "f[641]";
 	setAttr ".gtag[5].gtagnm" -type "string" "top";
 	setAttr ".gtag[5].gtagcmp" -type "componentList" 1 "f[560]";
-	setAttr ".pv" -type "double2" 0.5 0.375 ;
+	setAttr ".pv" -type "double2" 0.5 0.5 ;
 	setAttr ".uvst[0].uvsn" -type "string" "map1";
 	setAttr -s 759 ".uvst[0].uvsp";
 	setAttr ".uvst[0].uvsp[0:249]" -type "float2" 0.5 0.125 0.5 0 0.5 0.25 0.5
@@ -390442,6 +390491,18 @@ createNode transform -n "pCube204" -p "Table_Legs";
 createNode mesh -n "pCubeShape204" -p "pCube204";
 	rename -uid "8645EF80-4EA5-4677-898C-A9B3FD26EBE0";
 	setAttr -k off ".v";
+	setAttr ".vir" yes;
+	setAttr ".vif" yes;
+	setAttr ".pv" -type "double2" 0.47762960963708578 0.48361276890436178 ;
+	setAttr ".uvst[0].uvsn" -type "string" "map1";
+	setAttr ".cuvs" -type "string" "map1";
+	setAttr ".dcc" -type "string" "Ambient+Diffuse";
+	setAttr ".covm[0]"  0 1 1;
+	setAttr ".cdvm[0]"  0 1 1;
+createNode mesh -n "polySurfaceShape20" -p "pCube204";
+	rename -uid "000E1640-4B15-EAF4-990D-FF8D1528F9A7";
+	setAttr -k off ".v";
+	setAttr ".io" yes;
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
 	setAttr -s 6 ".gtag";
@@ -435039,20 +435100,20 @@ createNode mesh -n "pCubeShape216" -p "pCube216";
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "EBD8EE05-4C4C-1797-1C34-4FB5A7E40979";
+	rename -uid "C8E2224C-4C50-DF1F-7468-CDA4CB260A6C";
 	setAttr -s 10 ".lnk";
 	setAttr -s 10 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "A53A52AB-4DCC-D0BA-E8D6-7982998CB2E0";
+	rename -uid "A344F992-47FE-D979-4940-CB892D9F82C8";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "F007C588-480A-8C26-779E-CBAE37A69D82";
+	rename -uid "A0018118-48DD-DBCD-5D74-E1969D4169EC";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "B47C4709-430E-BDA1-157E-35A87893591F";
+	rename -uid "8FC6EDEB-4209-CCF9-EC2F-348B5D2406B7";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "C5465E7F-4FB1-70A0-A1BC-4F9FE315EAB9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "EF005F25-49B4-7E2B-4855-E0B474FF1103";
+	rename -uid "E1FA4A36-4B2C-DCF7-2D7C-7AACC61DC60C";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "F32CC892-4DA7-3E22-70D9-B39DA90E70A1";
 	setAttr ".g" yes;
@@ -441575,7 +441636,7 @@ createNode polyMapSewMove -n "polyMapSewMove115";
 createNode polyTweakUV -n "polyTweakUV139";
 	rename -uid "2ABC2C42-4AD9-E726-CF2A-FCAF8A8C4BF2";
 	setAttr ".uopa" yes;
-	setAttr -s 62 ".uvtk";
+	setAttr -s 61 ".uvtk";
 	setAttr ".uvtk[45]" -type "float2" 0.0084151626 -0.0023179296 ;
 	setAttr ".uvtk[88]" -type "float2" -0.069323868 0.036677435 ;
 	setAttr ".uvtk[120]" -type "float2" 0.0016709566 0.00018107286 ;
@@ -441648,7 +441709,7 @@ createNode polyMapSewMove -n "polyMapSewMove117";
 createNode polyTweakUV -n "polyTweakUV140";
 	rename -uid "0F5DCDF7-4495-EA49-423A-92815F1CE39F";
 	setAttr ".uopa" yes;
-	setAttr -s 67 ".uvtk";
+	setAttr -s 66 ".uvtk";
 	setAttr ".uvtk[45]" -type "float2" 0.034992874 0.018032953 ;
 	setAttr ".uvtk[88]" -type "float2" 0.035336792 0.017692802 ;
 	setAttr ".uvtk[120]" -type "float2" 0.035508811 0.018378012 ;
@@ -441722,7 +441783,7 @@ createNode polyMapSewMove -n "polyMapSewMove118";
 createNode polyTweakUV -n "polyTweakUV141";
 	rename -uid "57B0EB79-4B10-F499-0FE1-859F59021455";
 	setAttr ".uopa" yes;
-	setAttr -s 64 ".uvtk";
+	setAttr -s 63 ".uvtk";
 	setAttr ".uvtk[45]" -type "float2" 0.074936152 0.046958387 ;
 	setAttr ".uvtk[87]" -type "float2" 0.033850491 0.10381848 ;
 	setAttr ".uvtk[88]" -type "float2" 0.07248646 0.048009411 ;
@@ -441793,7 +441854,7 @@ createNode polyMapSewMove -n "polyMapSewMove119";
 createNode polyTweakUV -n "polyTweakUV142";
 	rename -uid "A0939115-43EF-A916-E059-3EB7BBE03B06";
 	setAttr ".uopa" yes;
-	setAttr -s 71 ".uvtk";
+	setAttr -s 70 ".uvtk";
 	setAttr ".uvtk[45]" -type "float2" 0.10372531 -0.021148503 ;
 	setAttr ".uvtk[87]" -type "float2" 0.10827327 -0.022192009 ;
 	setAttr ".uvtk[88]" -type "float2" 0.10458362 -0.021823686 ;
@@ -441871,7 +441932,7 @@ createNode polyMapSewMove -n "polyMapSewMove120";
 createNode polyTweakUV -n "polyTweakUV143";
 	rename -uid "23BC639B-479E-8792-1F48-07B6D9A1DB8F";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[32]" -type "float2" -1.2483544 1.9121585 ;
 	setAttr ".uvtk[416]" -type "float2" -0.88875425 2.0649636 ;
 	setAttr ".uvtk[432]" -type "float2" -1.249279 1.9187438 ;
@@ -441883,7 +441944,7 @@ createNode polyMapSewMove -n "polyMapSewMove121";
 createNode polyTweakUV -n "polyTweakUV144";
 	rename -uid "305516C1-4AB5-1DDD-65FB-6EBC82AE6ADE";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[78]" -type "float2" -1.2492789 1.9187436 ;
 	setAttr ".uvtk[416]" -type "float2" -0.88875425 2.0649638 ;
 	setAttr ".uvtk[424]" -type "float2" -0.89276111 2.0718668 ;
@@ -441895,7 +441956,7 @@ createNode polyMapSewMove -n "polyMapSewMove122";
 createNode polyTweakUV -n "polyTweakUV145";
 	rename -uid "33DB0C7F-497B-289A-DB76-AC9F1E20AF25";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[30]" -type "float2" -0.89686471 2.080126 ;
 	setAttr ".uvtk[303]" -type "float2" -1.2506257 1.924263 ;
 	setAttr ".uvtk[304]" -type "float2" -1.2523373 1.9305499 ;
@@ -441911,7 +441972,7 @@ createNode polyMapCut -n "polyMapCut98";
 createNode polyTweakUV -n "polyTweakUV146";
 	rename -uid "A5640487-4664-EA4D-9F54-6791A317C0A2";
 	setAttr ".uopa" yes;
-	setAttr -s 26 ".uvtk";
+	setAttr -s 25 ".uvtk";
 	setAttr ".uvtk[4]" -type "float2" 0.1188099 0.10234194 ;
 	setAttr ".uvtk[5]" -type "float2" 0.026933156 0.065714471 ;
 	setAttr ".uvtk[18]" -type "float2" 0.11398991 0.10304796 ;
@@ -441944,7 +442005,7 @@ createNode polyMapCut -n "polyMapCut99";
 createNode polyTweakUV -n "polyTweakUV147";
 	rename -uid "E741C50F-4666-D147-E774-51A03E6A22F9";
 	setAttr ".uopa" yes;
-	setAttr -s 28 ".uvtk";
+	setAttr -s 27 ".uvtk";
 	setAttr ".uvtk[4]" -type "float2" -1.3443809 1.1133164 ;
 	setAttr ".uvtk[5]" -type "float2" -1.0177479 1.1631793 ;
 	setAttr ".uvtk[18]" -type "float2" -1.359455 1.1059411 ;
@@ -441979,7 +442040,7 @@ createNode polyMapSewMove -n "polyMapSewMove124";
 createNode polyTweakUV -n "polyTweakUV148";
 	rename -uid "430FA5E4-45A8-02BF-EC59-15BE996C9DCB";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[31]" -type "float2" -0.89415258 2.0836284 ;
 	setAttr ".uvtk[83]" -type "float2" -0.89148778 2.0755138 ;
 	setAttr ".uvtk[422]" -type "float2" -0.89276117 2.0718665 ;
@@ -441991,7 +442052,7 @@ createNode polyMapSewMove -n "polyMapSewMove125";
 createNode polyTweakUV -n "polyTweakUV149";
 	rename -uid "A567E982-4EDC-9EDC-AED5-5CA23E95AF0D";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[80]" -type "float2" -0.89276218 2.0718663 ;
 	setAttr ".uvtk[414]" -type "float2" -0.88875431 2.0649636 ;
 	setAttr ".uvtk[418]" -type "float2" -0.88846147 2.0741873 ;
@@ -442003,7 +442064,7 @@ createNode polyMapSewMove -n "polyMapSewMove126";
 createNode polyTweakUV -n "polyTweakUV150";
 	rename -uid "B6FC3396-40A5-80B3-421D-71B1523F4B8C";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[86]" -type "float2" -0.88954729 2.0741179 ;
 	setAttr ".uvtk[418]" -type "float2" -0.89014161 2.0748384 ;
 	setAttr ".uvtk[420]" -type "float2" -0.88981026 2.0748639 ;
@@ -442015,7 +442076,7 @@ createNode polyMapSewMove -n "polyMapSewMove127";
 createNode polyTweakUV -n "polyTweakUV151";
 	rename -uid "833E237F-4742-C69F-94D3-B399ADA6AA92";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[58]" -type "float2" -0.88493174 2.0565884 ;
 	setAttr ".uvtk[79]" -type "float2" -0.88875413 2.0649636 ;
 	setAttr ".uvtk[297]" -type "float2" -0.80730724 2.0873101 ;
@@ -442027,7 +442088,7 @@ createNode polyMapSewMove -n "polyMapSewMove128";
 createNode polyTweakUV -n "polyTweakUV152";
 	rename -uid "6D8C0B47-4DE4-A4F1-37D5-C09DD52F919E";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[82]" -type "float2" -0.8884598 2.0741868 ;
 	setAttr ".uvtk[102]" -type "float2" -0.81215686 2.093133 ;
 	setAttr ".uvtk[412]" -type "float2" -0.88875419 2.0649633 ;
@@ -442039,7 +442100,7 @@ createNode polyMapSewMove -n "polyMapSewMove129";
 createNode polyTweakUV -n "polyTweakUV153";
 	rename -uid "99D2EFC0-4C9D-A4D5-AFB1-B5B759CF1399";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[103]" -type "float2" -0.81641614 2.0989423 ;
 	setAttr ".uvtk[407]" -type "float2" -0.817945 2.106586 ;
 	setAttr ".uvtk[414]" -type "float2" -0.88845974 2.0741868 ;
@@ -442051,7 +442112,7 @@ createNode polyMapSewMove -n "polyMapSewMove130";
 createNode polyTweakUV -n "polyTweakUV154";
 	rename -uid "E9A55E6C-47C3-BF85-6B8D-85A62E7FDF71";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[400]" -type "float2" -0.80730718 2.0873096 ;
 	setAttr ".uvtk[406]" -type "float2" -0.81794506 2.1065869 ;
 	setAttr ".uvtk[410]" -type "float2" -0.81215686 2.0931327 ;
@@ -442063,7 +442124,7 @@ createNode polyMapSewMove -n "polyMapSewMove131";
 createNode polyTweakUV -n "polyTweakUV155";
 	rename -uid "F402B111-4782-196D-FADE-AF97E0A7A266";
 	setAttr ".uopa" yes;
-	setAttr -s 12 ".uvtk";
+	setAttr -s 11 ".uvtk";
 	setAttr ".uvtk[160]" -type "float2" -0.0040881503 0.043148566 ;
 	setAttr ".uvtk[167]" -type "float2" 0.054998994 0.13335343 ;
 	setAttr ".uvtk[181]" -type "float2" 0.04677172 0.011303384 ;
@@ -442082,7 +442143,7 @@ createNode polyMapSewMove -n "polyMapSewMove132";
 createNode polyTweakUV -n "polyTweakUV156";
 	rename -uid "779CAC2A-450F-423C-9BBB-74A1C20047ED";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[165]" -type "float2" 0.055981934 0.13085639 ;
 	setAttr ".uvtk[195]" -type "float2" 0.055956781 0.13086739 ;
 	setAttr ".uvtk[196]" -type "float2" 0.056434095 0.13056599 ;
@@ -442094,7 +442155,7 @@ createNode polyMapSewMove -n "polyMapSewMove133";
 createNode polyTweakUV -n "polyTweakUV157";
 	rename -uid "2FCB150F-40E7-FD88-78F8-FD9998D8D830";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[188]" -type "float2" 0.054797351 0.13183531 ;
 	setAttr ".uvtk[367]" -type "float2" 0.05383414 0.13241926 ;
 	setAttr ".uvtk[372]" -type "float2" 0.05210036 0.13357511 ;
@@ -442106,7 +442167,7 @@ createNode polyMapSewMove -n "polyMapSewMove134";
 createNode polyTweakUV -n "polyTweakUV158";
 	rename -uid "2322005A-45A0-1FE6-9515-E5AB15C1B7BE";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[361]" -type "float2" -0.014580071 0.19700007 ;
 	setAttr ".uvtk[378]" -type "float2" 0.054177701 0.15256003 ;
 	setAttr ".uvtk[388]" -type "float2" -0.0038265586 0.18905708 ;
@@ -442118,7 +442179,7 @@ createNode polyMapSewMove -n "polyMapSewMove135";
 createNode polyTweakUV -n "polyTweakUV159";
 	rename -uid "0E4E401E-4CBC-A26A-1F3E-0590CD940B20";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[158]" -type "float2" 0.056437492 0.12935036 ;
 	setAttr ".uvtk[370]" -type "float2" 0.056400061 0.12937498 ;
 	setAttr ".uvtk[374]" -type "float2" 0.056409359 0.12936677 ;
@@ -442130,7 +442191,7 @@ createNode polyMapSewMove -n "polyMapSewMove136";
 createNode polyTweakUV -n "polyTweakUV160";
 	rename -uid "4604787C-411D-766C-9708-F49F0A3128C4";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[386]" -type "float2" 0.13761103 0.072582722 ;
 	setAttr ".uvtk[389]" -type "float2" 0.14095414 0.078720078 ;
 	setAttr ".uvtk[392]" -type "float2" 0.1528368 0.062867925 ;
@@ -442142,7 +442203,7 @@ createNode polyMapSewMove -n "polyMapSewMove137";
 createNode polyTweakUV -n "polyTweakUV161";
 	rename -uid "D76A4550-42CB-9AFA-1354-F1BC0AAFA707";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[391]" -type "float2" 0.15265447 0.062645987 ;
 	setAttr ".uvtk[393]" -type "float2" 0.14458114 0.073126063 ;
 	setAttr ".uvtk[396]" -type "float2" 0.14443022 0.07296741 ;
@@ -442153,7 +442214,7 @@ createNode polyMapSewMove -n "polyMapSewMove138";
 createNode polyTweakUV -n "polyTweakUV162";
 	rename -uid "E4F831B8-40C0-1E34-6BF0-B9869F5D44D2";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[44]" -type "float2" 0.072802484 0.99893862 ;
 	setAttr ".uvtk[109]" -type "float2" 0.08170265 1.0013154 ;
 	setAttr ".uvtk[280]" -type "float2" 0.084981978 0.99195451 ;
@@ -442165,7 +442226,7 @@ createNode polyMapSewMove -n "polyMapSewMove139";
 createNode polyTweakUV -n "polyTweakUV163";
 	rename -uid "C3352C30-4B84-04E6-0788-B39709FFF9F2";
 	setAttr ".uopa" yes;
-	setAttr -s 8 ".uvtk";
+	setAttr -s 7 ".uvtk";
 	setAttr ".uvtk[160]" -type "float2" -0.030480206 0.096506827 ;
 	setAttr ".uvtk[181]" -type "float2" -0.082886517 0.13243169 ;
 	setAttr ".uvtk[372]" -type "float2" -0.10556173 0.1460976 ;
@@ -442180,7 +442241,7 @@ createNode polyMapSewMove -n "polyMapSewMove140";
 createNode polyTweakUV -n "polyTweakUV164";
 	rename -uid "3A899DEF-406B-3A63-8825-AC9A77AD2115";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[111]" -type "float2" -0.16201645 -0.11811781 ;
 	setAttr ".uvtk[276]" -type "float2" -0.15351146 -0.10127509 ;
 	setAttr ".uvtk[279]" -type "float2" -0.15789396 -0.14417005 ;
@@ -442192,7 +442253,7 @@ createNode polyMapSewMove -n "polyMapSewMove141";
 createNode polyTweakUV -n "polyTweakUV165";
 	rename -uid "41C3DC7B-4FB8-E7C5-A0AB-1DB5FCAA30D0";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
+	setAttr -s 4 ".uvtk";
 	setAttr ".uvtk[72]" -type "float2" -0.49891579 1.1547998 ;
 	setAttr ".uvtk[75]" -type "float2" -0.34123105 1.4237044 ;
 	setAttr ".uvtk[268]" -type "float2" -0.67990422 1.2688979 ;
@@ -442257,7 +442318,7 @@ createNode polyMapSewMove -n "polyMapSewMove143";
 createNode polyTweakUV -n "polyTweakUV167";
 	rename -uid "A1AEAD85-4399-2E94-0863-EDBBD32BA0FC";
 	setAttr ".uopa" yes;
-	setAttr -s 11 ".uvtk";
+	setAttr -s 10 ".uvtk";
 	setAttr ".uvtk[46]" -type "float2" 0.22917384 1.8514832 ;
 	setAttr ".uvtk[55]" -type "float2" 0.096533626 1.6277833 ;
 	setAttr ".uvtk[56]" -type "float2" 0.14008763 1.7012379 ;
@@ -442275,7 +442336,7 @@ createNode polyMapSewMove -n "polyMapSewMove144";
 createNode polyTweakUV -n "polyTweakUV168";
 	rename -uid "EBA31854-448E-0D33-19C7-0DA0DBFC8A0F";
 	setAttr ".uopa" yes;
-	setAttr -s 91 ".uvtk";
+	setAttr -s 90 ".uvtk";
 	setAttr ".uvtk[2]" -type "float2" -0.26768273 -1.1372356 ;
 	setAttr ".uvtk[3]" -type "float2" -0.23385233 -1.5974356 ;
 	setAttr ".uvtk[7]" -type "float2" -1.1759849 -1.039508 ;
@@ -442373,7 +442434,7 @@ createNode polyMapSewMove -n "polyMapSewMove145";
 createNode polyTweakUV -n "polyTweakUV169";
 	rename -uid "4C1B780E-44CE-2988-7690-9ABD6AE5FDC7";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[197]" -type "float2" -1.1759791 1.2147297 ;
 	setAttr ".uvtk[300]" -type "float2" -1.1765521 1.2147344 ;
 	setAttr ".uvtk[301]" -type "float2" -1.1754901 1.215048 ;
@@ -442384,7 +442445,7 @@ createNode polyMapSewMove -n "polyMapSewMove146";
 createNode polyTweakUV -n "polyTweakUV170";
 	rename -uid "4FDF3FAE-4210-5919-7E0F-B7B5A0B08CCB";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[273]" -type "float2" -1.2955221 -0.96117586 ;
 	setAttr ".uvtk[306]" -type "float2" -1.295423 -0.96129036 ;
 	setAttr ".uvtk[308]" -type "float2" -1.2904838 -0.95592004 ;
@@ -442395,7 +442456,7 @@ createNode polyMapSewMove -n "polyMapSewMove147";
 createNode polyTweakUV -n "polyTweakUV171";
 	rename -uid "7C5EEED6-48D2-438B-2441-DE8752FC33F0";
 	setAttr ".uopa" yes;
-	setAttr -s 7 ".uvtk";
+	setAttr -s 6 ".uvtk";
 	setAttr ".uvtk[90]" -type "float2" -1.2972691 -0.96032411 ;
 	setAttr ".uvtk[300]" -type "float2" -1.2905039 -0.96261173 ;
 	setAttr ".uvtk[302]" -type "float2" -1.2979634 -0.96761811 ;
@@ -442409,7 +442470,7 @@ createNode polyMapSewMove -n "polyMapSewMove148";
 createNode polyTweakUV -n "polyTweakUV172";
 	rename -uid "A8109EE3-4114-1DD7-60A4-B89F4E437429";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[114]" -type "float2" -1.2878911 -0.96047199 ;
 	setAttr ".uvtk[298]" -type "float2" -1.2876581 -0.9604739 ;
 	setAttr ".uvtk[300]" -type "float2" -1.2877619 -0.96065295 ;
@@ -442420,7 +442481,7 @@ createNode polyMapSewMove -n "polyMapSewMove149";
 createNode polyTweakUV -n "polyTweakUV173";
 	rename -uid "63E2F045-4F5C-AE30-6C87-36890D085B86";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[117]" -type "float2" -1.2875541 -0.96553826 ;
 	setAttr ".uvtk[213]" -type "float2" -1.2875304 -0.9658314 ;
 	setAttr ".uvtk[314]" -type "float2" -1.2878568 -0.96607065 ;
@@ -442431,7 +442492,7 @@ createNode polyMapSewMove -n "polyMapSewMove150";
 createNode polyTweakUV -n "polyTweakUV174";
 	rename -uid "C2CC96C9-400F-D7C4-E94D-F18BF23303DF";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[116]" -type "float2" -0.13198978 0.31514865 ;
 	setAttr ".uvtk[215]" -type "float2" -0.13350362 0.31525642 ;
 	setAttr ".uvtk[312]" -type "float2" -0.1331374 0.31430703 ;
@@ -442442,7 +442503,7 @@ createNode polyMapSewMove -n "polyMapSewMove151";
 createNode polyTweakUV -n "polyTweakUV175";
 	rename -uid "EDB41C59-4564-166A-D0A2-4D9348595F85";
 	setAttr ".uopa" yes;
-	setAttr -s 6 ".uvtk";
+	setAttr -s 5 ".uvtk";
 	setAttr ".uvtk[107]" -type "float2" -1.2978003 -0.96673167 ;
 	setAttr ".uvtk[278]" -type "float2" -1.295355 -0.97551817 ;
 	setAttr ".uvtk[302]" -type "float2" -1.2878512 -0.97081667 ;
@@ -442455,7 +442516,7 @@ createNode polyMapSewMove -n "polyMapSewMove152";
 createNode polyTweakUV -n "polyTweakUV176";
 	rename -uid "E76529AF-4AEA-36B0-D40E-07AFF9742C09";
 	setAttr ".uopa" yes;
-	setAttr -s 4 ".uvtk";
+	setAttr -s 3 ".uvtk";
 	setAttr ".uvtk[305]" -type "float2" -1.2851932 -0.96690953 ;
 	setAttr ".uvtk[307]" -type "float2" -1.2853708 -0.96666688 ;
 	setAttr ".uvtk[308]" -type "float2" -1.2858238 -0.96663457 ;
@@ -442588,7 +442649,7 @@ createNode polyAutoProj -n "polyAutoProj1";
 createNode polyTweakUV -n "polyTweakUV178";
 	rename -uid "BF8C2FFE-459E-2BF8-B0B1-1682FF72B7A4";
 	setAttr ".uopa" yes;
-	setAttr -s 9 ".uvtk";
+	setAttr -s 8 ".uvtk";
 	setAttr ".uvtk[44]" -type "float2" 0.28642273 0.14987747 ;
 	setAttr ".uvtk[45]" -type "float2" -0.28304601 0.71934599 ;
 	setAttr ".uvtk[46]" -type "float2" 0.18628806 0.25001216 ;
@@ -442684,15 +442745,9 @@ createNode polyMapSewMove -n "polyMapSewMove158";
 createNode polyTweakUV -n "polyTweakUV183";
 	rename -uid "F156D9D7-49ED-B6E4-8F55-13A47C9AA2EA";
 	setAttr ".uopa" yes;
-	setAttr -s 9 ".uvtk";
-	setAttr ".uvtk[30]" -type "float2" -0.51475561 0.60823542 ;
-	setAttr ".uvtk[31]" -type "float2" -0.51475543 0.60823542 ;
-	setAttr ".uvtk[32]" -type "float2" -0.51475543 0.60823613 ;
-	setAttr ".uvtk[33]" -type "float2" -0.51475561 0.60823613 ;
-	setAttr ".uvtk[34]" -type "float2" -0.51475561 0.60823554 ;
-	setAttr ".uvtk[35]" -type "float2" -0.51475561 0.60823542 ;
-	setAttr ".uvtk[36]" -type "float2" -0.51475596 0.60823554 ;
-	setAttr ".uvtk[37]" -type "float2" -0.51475596 0.60823542 ;
+	setAttr -s 8 ".uvtk[30:37]" -type "float2" -0.51475561 0.60823542 -0.51475543
+		 0.60823542 -0.51475543 0.60823613 -0.51475561 0.60823613 -0.51475561 0.60823554 -0.51475561
+		 0.60823542 -0.51475596 0.60823554 -0.51475596 0.60823542;
 createNode polyMapSewMove -n "polyMapSewMove159";
 	rename -uid "50BB9784-483A-0223-8FE0-C08AEF8BFB32";
 	setAttr ".uopa" yes;
@@ -442700,11 +442755,8 @@ createNode polyMapSewMove -n "polyMapSewMove159";
 createNode polyTweakUV -n "polyTweakUV184";
 	rename -uid "344E65F2-4B07-9255-6675-88BB012DE6B0";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[42]" -type "float2" -1.0822744 -0.61181802 ;
-	setAttr ".uvtk[43]" -type "float2" -1.0822748 0.52711958 ;
-	setAttr ".uvtk[44]" -type "float2" -1.0822748 0.52682948 ;
-	setAttr ".uvtk[45]" -type "float2" -1.0822747 0.32685012 ;
+	setAttr -s 4 ".uvtk[42:45]" -type "float2" -1.082274437 -0.61181802
+		 -1.082274795 0.52711958 -1.082274795 0.52682948 -1.082274675 0.32685012;
 createNode polyMapSewMove -n "polyMapSewMove160";
 	rename -uid "1A1FC89D-447E-E6BB-4453-B799A8564F6C";
 	setAttr ".uopa" yes;
@@ -442712,11 +442764,8 @@ createNode polyMapSewMove -n "polyMapSewMove160";
 createNode polyTweakUV -n "polyTweakUV185";
 	rename -uid "F588B8D3-4EB7-F86E-60E7-038B7E87B9BC";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[24]" -type "float2" -1.2153857 -0.41154861 ;
-	setAttr ".uvtk[25]" -type "float2" -1.0893909 -0.41154867 ;
-	setAttr ".uvtk[26]" -type "float2" -1.0893906 0.52711958 ;
-	setAttr ".uvtk[27]" -type "float2" -1.2153854 0.52711958 ;
+	setAttr -s 4 ".uvtk[24:27]" -type "float2" -1.21538568 -0.41154861 -1.089390874
+		 -0.41154867 -1.089390635 0.52711958 -1.21538544 0.52711958;
 createNode polyMapSewMove -n "polyMapSewMove161";
 	rename -uid "01FE8C5E-49AE-9BB3-C6D3-768679D7A0F5";
 	setAttr ".uopa" yes;
@@ -442724,11 +442773,8 @@ createNode polyMapSewMove -n "polyMapSewMove161";
 createNode polyTweakUV -n "polyTweakUV186";
 	rename -uid "EA9A804D-473E-0493-6BA3-E78A59261335";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[44]" -type "float2" -0.77104115 -0.69761574 ;
-	setAttr ".uvtk[45]" -type "float2" -0.87103093 -0.59762609 ;
-	setAttr ".uvtk[46]" -type "float2" -1.2116357 -0.93823105 ;
-	setAttr ".uvtk[47]" -type "float2" -1.1116461 -1.0382208 ;
+	setAttr -s 4 ".uvtk[44:47]" -type "float2" -0.77104115 -0.69761574 -0.87103093
+		 -0.59762609 -1.21163571 -0.93823105 -1.11164606 -1.038220763;
 createNode polyMapSewMove -n "polyMapSewMove162";
 	rename -uid "8E8B5D18-450D-5915-6853-6A804F947A7B";
 	setAttr ".uopa" yes;
@@ -442736,11 +442782,8 @@ createNode polyMapSewMove -n "polyMapSewMove162";
 createNode polyTweakUV -n "polyTweakUV187";
 	rename -uid "2E13EC9F-485A-3832-BF39-33BF955A130D";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[12]" -type "float2" -0.22464296 -0.69761562 ;
-	setAttr ".uvtk[13]" -type "float2" -0.22464293 -0.69761562 ;
-	setAttr ".uvtk[14]" -type "float2" -0.22464293 -0.6976155 ;
-	setAttr ".uvtk[15]" -type "float2" -0.22464296 -0.6976155 ;
+	setAttr -s 4 ".uvtk[12:15]" -type "float2" -0.22464296 -0.69761562 -0.22464293
+		 -0.69761562 -0.22464293 -0.6976155 -0.22464296 -0.6976155;
 createNode polyMapSewMove -n "polyMapSewMove163";
 	rename -uid "F9384E2D-4657-18CF-B75A-379ECBD6382A";
 	setAttr ".uopa" yes;
@@ -442748,11 +442791,8 @@ createNode polyMapSewMove -n "polyMapSewMove163";
 createNode polyTweakUV -n "polyTweakUV188";
 	rename -uid "63BCCDAB-4D0C-8EEA-D8B8-DBB224EBC811";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[8]" -type "float2" -0.15195581 -0.14357069 ;
-	setAttr ".uvtk[9]" -type "float2" -0.15195581 -0.14357069 ;
-	setAttr ".uvtk[10]" -type "float2" -0.15195578 -0.14357069 ;
-	setAttr ".uvtk[11]" -type "float2" -0.15195578 -0.14357069 ;
+	setAttr -s 4 ".uvtk[8:11]" -type "float2" -0.15195581 -0.14357069 -0.15195581
+		 -0.14357069 -0.15195578 -0.14357069 -0.15195578 -0.14357069;
 createNode polyMapSewMove -n "polyMapSewMove164";
 	rename -uid "A96742BE-4CD0-071A-B71D-2C913750649F";
 	setAttr ".uopa" yes;
@@ -442760,11 +442800,8 @@ createNode polyMapSewMove -n "polyMapSewMove164";
 createNode polyTweakUV -n "polyTweakUV189";
 	rename -uid "AC6A23BA-44A8-4954-DA89-E28D40FB30B0";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[4]" -type "float2" -1.1305518 -0.69411749 ;
-	setAttr ".uvtk[5]" -type "float2" -1.1305521 0.60941881 ;
-	setAttr ".uvtk[6]" -type "float2" -1.2565465 0.60941881 ;
-	setAttr ".uvtk[7]" -type "float2" -1.2565463 -0.69411755 ;
+	setAttr -s 4 ".uvtk[4:7]" -type "float2" -1.13055182 -0.69411749 -1.13055205
+		 0.60941881 -1.2565465 0.60941881 -1.25654626 -0.69411755;
 createNode polyMapSewMove -n "polyMapSewMove165";
 	rename -uid "FB043393-4069-A26D-22CB-86B38897B28B";
 	setAttr ".uopa" yes;
@@ -442772,11 +442809,8 @@ createNode polyMapSewMove -n "polyMapSewMove165";
 createNode polyTweakUV -n "polyTweakUV190";
 	rename -uid "F1AE3CDA-4E6D-9218-4353-868018824B97";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[40]" -type "float2" -0.89733362 -0.6977613 ;
-	setAttr ".uvtk[41]" -type "float2" -0.89733362 -0.69776106 ;
-	setAttr ".uvtk[42]" -type "float2" -0.89733374 -0.69776106 ;
-	setAttr ".uvtk[43]" -type "float2" -0.89733374 -0.6977613 ;
+	setAttr -s 4 ".uvtk[40:43]" -type "float2" -0.89733362 -0.6977613 -0.89733362
+		 -0.69776106 -0.89733374 -0.69776106 -0.89733374 -0.6977613;
 createNode polyMapSewMove -n "polyMapSewMove166";
 	rename -uid "78922DBE-415D-8BDF-0302-61B5B5BC4EF6";
 	setAttr ".uopa" yes;
@@ -442784,11 +442818,8 @@ createNode polyMapSewMove -n "polyMapSewMove166";
 createNode polyTweakUV -n "polyTweakUV191";
 	rename -uid "B737C710-4EF6-05C7-04EE-63AF290066A7";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[42]" -type "float2" -0.82873607 -0.045992672 ;
-	setAttr ".uvtk[43]" -type "float2" -0.82873607 -0.045992494 ;
-	setAttr ".uvtk[44]" -type "float2" -0.82873619 -0.045992494 ;
-	setAttr ".uvtk[45]" -type "float2" -0.82873619 -0.045992672 ;
+	setAttr -s 4 ".uvtk[42:45]" -type "float2" -0.82873607 -0.045992672
+		 -0.82873607 -0.045992494 -0.82873619 -0.045992494 -0.82873619 -0.045992672;
 createNode polyMapSewMove -n "polyMapSewMove167";
 	rename -uid "03638053-4662-A6BC-3EEB-64B09E6E5D57";
 	setAttr ".uopa" yes;
@@ -442796,11 +442827,8 @@ createNode polyMapSewMove -n "polyMapSewMove167";
 createNode polyTweakUV -n "polyTweakUV192";
 	rename -uid "B8D20AC5-4081-BAEC-F5DD-52A24370D111";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[16]" -type "float2" -0.49104986 -0.04658404 ;
-	setAttr ".uvtk[17]" -type "float2" -0.49104986 -0.04658404 ;
-	setAttr ".uvtk[18]" -type "float2" -0.49104986 -0.04658404 ;
-	setAttr ".uvtk[19]" -type "float2" -0.49104986 -0.04658404 ;
+	setAttr -s 4 ".uvtk[16:19]" -type "float2" -0.49104986 -0.04658404 -0.49104986
+		 -0.04658404 -0.49104986 -0.04658404 -0.49104986 -0.04658404;
 createNode polyMapSewMove -n "polyMapSewMove168";
 	rename -uid "ABF0DA37-4389-3408-4181-E4ADD80F3B1D";
 	setAttr ".uopa" yes;
@@ -442808,11 +442836,8 @@ createNode polyMapSewMove -n "polyMapSewMove168";
 createNode polyTweakUV -n "polyTweakUV193";
 	rename -uid "98FBF45D-46AD-9EDC-594A-9DB943568796";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[19]" -type "float2" -0.61675012 -0.8296535 ;
-	setAttr ".uvtk[20]" -type "float2" -0.67974734 -0.89265084 ;
-	setAttr ".uvtk[21]" -type "float2" -0.67960232 -0.89279592 ;
-	setAttr ".uvtk[22]" -type "float2" -0.6166051 -0.82979846 ;
+	setAttr -s 4 ".uvtk[19:22]" -type "float2" -0.61675012 -0.8296535 -0.67974734
+		 -0.89265084 -0.67960232 -0.89279592 -0.6166051 -0.82979846;
 createNode polyMapSewMove -n "polyMapSewMove169";
 	rename -uid "75D37FC2-4D8F-BF38-AD4B-F5A6BCB7132D";
 	setAttr ".uopa" yes;
@@ -442820,11 +442845,8 @@ createNode polyMapSewMove -n "polyMapSewMove169";
 createNode polyTweakUV -n "polyTweakUV194";
 	rename -uid "A6B25632-4512-2909-3D4D-B1AEA2708CBF";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[48]" -type "float2" -0.87662339 0.56745207 ;
-	setAttr ".uvtk[49]" -type "float2" -0.93961424 0.50445485 ;
-	setAttr ".uvtk[50]" -type "float2" -0.59901029 0.16388559 ;
-	setAttr ".uvtk[51]" -type "float2" -0.53601944 0.22688282 ;
+	setAttr -s 4 ".uvtk[48:51]" -type "float2" -0.87662339 0.56745207 -0.93961424
+		 0.50445485 -0.59901029 0.16388559 -0.53601944 0.22688282;
 createNode polyMapSewMove -n "polyMapSewMove170";
 	rename -uid "8A71FF2A-4ADF-45C1-4686-B5997382DE7B";
 	setAttr ".uopa" yes;
@@ -442832,11 +442854,8 @@ createNode polyMapSewMove -n "polyMapSewMove170";
 createNode polyTweakUV -n "polyTweakUV195";
 	rename -uid "3931E92B-4644-7EA7-609C-DD9541E995AD";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[44]" -type "float2" -1.0508192 -0.69761586 ;
-	setAttr ".uvtk[45]" -type "float2" -1.1138165 -0.76061308 ;
-	setAttr ".uvtk[46]" -type "float2" -0.77321172 -1.1012175 ;
-	setAttr ".uvtk[47]" -type "float2" -0.71021444 -1.0382202 ;
+	setAttr -s 4 ".uvtk[44:47]" -type "float2" -1.050819159 -0.69761586
+		 -1.1138165 -0.76061308 -0.77321172 -1.10121751 -0.71021444 -1.038220167;
 createNode polyMapSewMove -n "polyMapSewMove171";
 	rename -uid "4821D503-40EB-5A3D-8BF2-8A90F21DE16E";
 	setAttr ".uopa" yes;
@@ -442844,11 +442863,8 @@ createNode polyMapSewMove -n "polyMapSewMove171";
 createNode polyTweakUV -n "polyTweakUV196";
 	rename -uid "8E1B44B3-454E-5DC6-7E78-C7B163568BE7";
 	setAttr ".uopa" yes;
-	setAttr -s 5 ".uvtk";
-	setAttr ".uvtk[40]" -type "float2" -1.1615666 0.81652957 ;
-	setAttr ".uvtk[41]" -type "float2" -1.2217715 0.75353217 ;
-	setAttr ".uvtk[42]" -type "float2" -0.87707698 0.42411727 ;
-	setAttr ".uvtk[43]" -type "float2" -0.81687218 0.48711467 ;
+	setAttr -s 4 ".uvtk[40:43]" -type "float2" -1.16156662 0.81652957 -1.22177148
+		 0.75353217 -0.87707698 0.42411727 -0.81687218 0.48711467;
 createNode polyMapSewMove -n "polyMapSewMove172";
 	rename -uid "86BA0785-467A-F302-4FD9-E9832DA6C56F";
 	setAttr ".uopa" yes;
@@ -444358,6 +444374,2391 @@ createNode polyTweakUV -n "polyTweakUV214";
 		 1.44209945 0.20272726 -0.15920936 -0.97343391 1.48512018 0.15845793 -0.15311937 -1.057633162
 		 1.53154552 0.12919706 -0.14646988 -1.09929049 1.5437901 0.12422877 -0.14198278 0.081233226
 		 -0.19724743 -0.91984278 1.39384305;
+createNode polyPlanarProj -n "polyPlanarProj12";
+	rename -uid "551525DE-44E7-91A0-59FE-819D11BE0D7F";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:641]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".ws" yes;
+	setAttr ".pc" -type "double3" 8.6021065711975098 1.8561574220657349 2.2616217136383057 ;
+	setAttr ".ro" -type "double3" 0 90 0 ;
+	setAttr ".ps" -type "double2" 2.5677907466888428 2.5677907466888428 ;
+	setAttr ".cam" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+createNode polyMapCut -n "polyMapCut120";
+	rename -uid "2D3B0DC0-4EC6-3B4D-E399-FB8DFB628C13";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 15 "e[872]" "e[929]" "e[950]" "e[1032]" "e[1067]" "e[1074]" "e[1081]" "e[1088]" "e[1131]" "e[1142]" "e[1149]" "e[1280:1281]" "e[1284:1288]" "e[1297:1304]" "e[1313:1318]";
+createNode polyMapCut -n "polyMapCut121";
+	rename -uid "1901D9B4-4906-EE8F-E743-859A7D459CAA";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 11 "e[8]" "e[28]" "e[68]" "e[165]" "e[246]" "e[361]" "e[870]" "e[880]" "e[882]" "e[1155]" "e[1158]";
+createNode polyTweakUV -n "polyTweakUV215";
+	rename -uid "7F16F880-4044-0DB0-0617-55BCCBA6B925";
+	setAttr ".uopa" yes;
+	setAttr -s 720 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" 0.20356673 0.10724506 0.20852363 0.10902905
+		 0.17474413 0.10740992 0.16907209 0.1052171 -0.24807379 -0.082887977 -0.25470281 -0.08316645
+		 -0.16640857 -0.09839049 -0.16103685 -0.097945154 0.23649108 0.11975297 0.23476946
+		 0.12091106 0.20374042 0.12430787 0.20524055 0.12259248 -0.085584193 -0.090656981
+		 -0.075180948 -0.08969532 -0.13314724 -0.099293321 -0.14480725 -0.098991305 0.21669561
+		 0.14870918 0.21339619 0.14955744 0.19594723 0.15395933 0.19860357 0.15231636 0.17503297
+		 0.13883156 0.16900647 0.13546538 0.19702655 0.1161305 0.20249099 0.11834535 0.058247924
+		 0.090343356 0.064528286 0.098677337 0.028967977 0.016772211 0.022618622 0.0061335564
+		 -0.45502704 -0.10615188 -0.44498128 -0.10557133 -0.40807515 -0.11847723 -0.41946173
+		 -0.11865175 -0.12196633 -0.10375026 -0.11831173 -0.1013796 -0.18689552 -0.10075372
+		 -0.19178048 -0.10130328 -0.00028461218 0.0051209182 -0.0012732446 0.0024094731 0.024368912
+		 0.037537336 0.024610549 0.040549695 0.22110713 0.14222705 0.22209948 0.14299774 0.19929928
+		 0.1413191 0.19773328 0.13978267 0.16684562 0.15753096 0.16873384 0.15539128 0.19755894
+		 0.13122922 0.19597089 0.1329844 0.073713958 0.14999157 0.068935573 0.15599567 0.016236007
+		 0.09349215 0.025099277 0.08455044 0.025487542 0.028375134 0.020964682 0.025227964
+		 0.041986555 0.061310992 0.046156138 0.064410418 -0.14394385 -0.089498103 -0.15805668
+		 -0.088112324 -0.086324126 -0.1026383 -0.074606061 -0.10417166 -0.33899459 -0.10418969
+		 -0.31702465 -0.10422784 -0.25932312 -0.12503517 -0.28541213 -0.12382627 0.12587965
+		 0.13444757 0.12399328 0.1356349 0.10167092 0.12861846 0.10347015 0.1276665 0.21005875
+		 0.15040323 0.22498673 0.14611039 0.22121876 0.14697009 -0.32733315 -0.1615454 -0.32054621
+		 -0.17000294 -0.2996279 -0.2063455 -0.30192199 -0.19553775 -0.43486878 -0.10505694
+		 -0.44598526 -0.091840863 -0.43660891 -0.091341466 0.13108426 0.12473632 0.13210338
+		 0.12602326 0.10557073 0.11919633 0.1089434 0.11990492 0.22305292 0.14376736 0.23406458
+		 0.14073321 0.23547387 0.14137354 0.074126482 0.10675006 0.071565747 0.10458894 0.080666542
+		 0.12102562 0.083479881 0.12242197 0.016277254 0.022163898 0.0048377216 0.0015518218
+		 -0.0014708042 -0.0016303509 0.13330495 0.12972568 0.13146937 0.13090527 0.10889083
+		 0.1249163 0.11072075 0.12405732 0.22361404 0.11386517 0.22870535 0.1154134 0.19151998
+		 0.11393628 -0.057599664 -0.14532906 -0.054262966 -0.13480312 -0.078165263 -0.188344
+		 -0.082306027 -0.19547755 0.070734322 0.10699558 0.08941412 0.13536012 0.095666409
+		 0.14181733 -0.078250527 -0.18304348 -0.072123528 -0.17403769 -0.09401077 -0.21730435
+		 -0.097378492 -0.22434807 0.15077436 0.12594837 0.14464045 0.12295514 0.18037915 0.10958451
+		 -0.35527873 -0.12532359 -0.34756568 -0.13436788 -0.30427742 -0.15588868 -0.30354664
+		 -0.13970363 -0.27438328 -0.083782047 -0.28087834 -0.08384949 -0.18191904 -0.10015187
+		 0.069416463 0.090412848 0.07007736 0.08832927 0.081891358 0.11025969 0.080479562
+		 0.11174821 -0.0023553669 -0.0001745224 -0.025332838 -0.022822157 -0.027023107 -0.025938511
+		 0.06732595 0.09904284 0.067772269 0.096840724 0.077072263 0.11612971 0.076255143
+		 0.11756892 -0.10713631 -0.095289797 -0.10335344 -0.093646348 -0.17167813 -0.098933071
+		 0.1269514 0.11947811 0.12799394 0.12081045 0.091920972 0.11146104 0.088523149 0.10953603
+		 0.22972119 0.12459832 0.22807741 0.1259191 0.19913048 0.12948507 -0.15216154 -0.060670257
+		 -0.17359746 -0.05007869 -0.23637852 -0.13496315 -0.20572472 -0.14175642 0.064241409
+		 0.16192442 0.098127902 0.17928028 0.094323218 0.18367749 -0.070241243 -0.10120434
+		 -0.089679927 -0.090753973 -0.12036383 -0.1623292 -0.094338953 -0.16846842 0.17431325
+		 0.14894336 0.1761328 0.14680088 0.20222169 0.12602645 0.084248066 0.11537048 0.081753075
+		 0.11321549 0.091985762 0.12690181 0.094838738 0.12852499 -0.04359284 -0.087952629
+		 -0.032916874 -0.087751657 -0.098047078 -0.10141459 -0.18123987 -0.20453739 -0.1559644
+		 -0.20537525 -0.14808843 -0.23373878 -0.17276764 -0.23241204 -0.29503316 -0.10412985
+		 -0.32811007 -0.088495344 -0.30755737 -0.08795014 -0.28160885 -0.1912722 -0.25674573
+		 -0.19619942 -0.24640542 -0.22825897 -0.27029395 -0.22693157 -0.2005291 -0.085264325
+		 -0.21466431 -0.084588021 -0.12146476 -0.099774957 0.20323908 0.15209264 0.20667607
+		 0.15124783 0.21753466 0.1479443 0.21395236 0.14904583 -0.41442794 -0.10414338 -0.42468593
+		 -0.10458845 -0.42719942 -0.090820462 -0.41774368 -0.090269178 0.22483307 0.14530641
+		 0.22396499 0.1445365 0.23694545 0.14208192 0.2384848 0.14286533 0.0064207911 0.016302139
+		 0.011429161 0.019186988 -0.0079916418 -0.0046853572 -0.01471591 -0.0076195896 0.12961876
+		 0.13208431 0.1277557 0.13326459 0.10527098 0.12672926 0.10707694 0.12581059 0.201267
+		 0.15071735 0.21996468 0.14785698 0.082873881 0.12367994 0.076853573 0.11532176 0.1018939
+		 0.1483705 0.10809946 0.15500802 -0.066668183 -0.16481358 -0.061806828 -0.15528136
+		 -0.08639589 -0.2027604 -0.090320885 -0.21007723 0.016020685 -0.0045982003 0.051905572
+		 0.081966221 -0.34056526 -0.1435554 -0.33391842 -0.15267408 -0.30346096 -0.18364984
+		 -0.30424559 -0.17048901 -0.43086511 -0.11905068 -0.46500868 -0.1068179 -0.0047281682
+		 -0.0049200058 -0.0035141408 -0.0026217699 -0.029018909 -0.02901879 -0.031365246 -0.032040939
+		 0.068264961 0.094668411 0.068812191 0.092525765 0.079197049 0.11321962 0.078056991
+		 0.11467946 0.024814308 0.04360804 0.00059354305 0.0079520345 0.12902999 0.12213044
+		 0.13006008 0.12343894 0.098732829 0.1153201 0.10714877 0.11762599 0.19619554 0.13825275
+		 0.22007787 0.14145559 0.05514878 0.1735543 0.059642017 0.16777754 0.090574563 0.18802792
+		 0.086883307 0.19232476 -0.11003318 -0.080608308 -0.1309402 -0.070625126 -0.17615131
+		 -0.14893246 -0.14769179 -0.15581948 0.03405112 0.075554967 0.078562915 0.14391243
+		 0.07922864 0.11106123 0.07668364 0.10890678 0.086301982 0.12386324 0.089136958 0.12535372
+		 0.050215632 0.067529529 0.02984184 0.031602755 -0.25099689 -0.10344738 -0.27302381
+		 -0.1038751 -0.28686786 -0.087246388 -0.26604229 -0.086346507;
+	setAttr ".uvtk[250:499]" -0.23162839 -0.1997872 -0.20647621 -0.20269984 -0.19750237
+		 -0.23106956 -0.22209087 -0.22970623 -0.31140441 -0.12232983 -0.36094517 -0.10404092
+		 0.099872231 0.12958275 0.12209678 0.13682851 0.18807137 0.15918186 0.19067562 0.1573886
+		 0.19330269 0.15564904 0.21351904 0.11078286 0.2185511 0.11232471 0.18597096 0.11175683
+		 -0.29657218 -0.21630484 -0.31331876 -0.17784834 -0.3738299 -0.11864436 -0.38527596
+		 -0.11854708 -0.39668596 -0.11846584 -0.26129788 -0.083422422 -0.26785758 -0.083634079
+		 -0.17684758 -0.099532872 0.11065263 0.12210547 0.13311815 0.1273002 0.20418847 0.14597341
+		 0.20252448 0.14441413 0.20089549 0.14286262 0.23306727 0.1221005 0.23138458 0.12332749
+		 0.20068491 0.12775135 0.077856958 0.11967112 0.069012046 0.10242137 0.028917849 0.052200064
+		 0.033357024 0.055199906 0.037716538 0.058238551 -0.064717531 -0.088923886 -0.054189891
+		 -0.088343039 -0.10976306 -0.10047084 0.2232092 0.14699817 0.20393395 0.14916016 0.233823
+		 0.11697829 0.23666102 0.14414358 0.23271781 0.14470094 0.2288236 0.14535588 -0.074147642
+		 -0.18146056 -0.052262157 -0.12354934 0.046745062 0.047945082 0.041000068 0.037696838
+		 0.035086453 0.027299821 0.16295618 0.13219947 0.15687937 0.1290285 0.045518219 0.073516071
+		 0.0091629922 -0.015405059 0.13847792 0.12004465 0.070463717 0.1166839 0.076817811
+		 0.12277931 0.083132923 0.12901002 -0.47493714 -0.10759515 -0.44230369 -0.11972183
+		 -0.28734854 -0.083821446 -0.47405106 -0.0933007 -0.46469587 -0.092809826 -0.45534268
+		 -0.092326701 0.083421111 0.10874721 0.070790291 0.086275674 0.023509383 0.028779507
+		 0.023809403 0.031653151 0.024098992 0.034572035 -0.11461839 -0.099169269 -0.11089188
+		 -0.097134769 0.001344949 0.010896742 0.024972022 0.046709299 -0.099543869 -0.092215687
+		 -0.021821707 -0.013378575 -0.022751093 -0.016534805 -0.023916453 -0.019684613 0.2190128
+		 0.14068341 0.19468409 0.13672812 0.22645324 0.12729588 0.23018259 0.1391744 0.23142016
+		 0.13963696 0.23271406 0.14015567 -0.26829708 -0.12825793 -0.19505891 -0.039185107
+		 -0.0095024109 0.12002122 -0.0010951161 0.11122155 0.0074940324 0.10238105 0.17061025
+		 0.15324342 0.17247134 0.15109235 0.08346951 0.13775831 0.043061495 0.066506565 0.17792624
+		 0.14466864 0.10983711 0.16586703 0.1058895 0.17036951 0.10198492 0.17484242 0.03402251
+		 0.034908846 0.054151803 0.070665479 -0.022151023 -0.087738246 0.022325099 0.011931613
+		 0.016756743 0.0083253533 0.01091969 0.0048679262 -0.12370831 -0.23508817 -0.13067353
+		 -0.20517606 -0.18061239 -0.12681693 -0.20690852 -0.12653387 -0.23315036 -0.12593991
+		 -0.17220736 -0.08698085 -0.18637156 -0.086047709 -0.38287503 -0.10380995 -0.33728725
+		 -0.12057227 -0.22876379 -0.083982229 -0.38894218 -0.089511961 -0.3688007 -0.089244306
+		 -0.34852397 -0.088916183 -0.27386692 -0.16482139 -0.29885972 -0.16001987 -0.24859267
+		 -0.16877365 -0.22310615 -0.17188007 -0.19746017 -0.17414999 -0.17171052 -0.17558634
+		 -0.14590967 -0.1761924 -0.051062435 -0.12242389 -0.057144463 -0.13250142 -0.045601994
+		 -0.11196649 -0.040770292 -0.10115987 -0.036590844 -0.090034723 -0.033090591 -0.078631163
+		 -0.030274868 -0.06701535 -0.056629181 -0.032821476 -0.042063564 -0.044319391 -0.071407109
+		 -0.021500111 -0.086226821 -0.010333121 -0.10089955 0.00071901083 -0.11521223 0.011699855
+		 -0.12892362 0.022638679 -0.38159442 -0.13007593 -0.39221758 -0.12734812 -0.37148684
+		 -0.13364565 -0.36171734 -0.13776308 -0.35212147 -0.1421724 -0.34255582 -0.14664346
+		 -0.33290142 -0.15096229 -0.30683714 -0.074062794 -0.32498819 -0.074354261 -0.2885682
+		 -0.073670536 -0.27017027 -0.073171794 -0.25163183 -0.072559595 -0.23294336 -0.071826905
+		 -0.2140955 -0.07096681 0.11303228 0.13787925 0.10654664 0.13349915 0.11945617 0.14243191
+		 0.1258226 0.1471402 0.13213664 0.15198863 0.13840193 0.15696216 0.14462376 0.16204637
+		 0.14415979 0.17343128 0.14701766 0.17028165 0.14133477 0.17659581 0.13854569 0.17976427
+		 0.13579541 0.18292546 0.1330868 0.1860708 0.13042331 0.1891923 -0.39449394 -0.077149004
+		 -0.40299726 -0.077260494 -0.38593733 -0.076937914 -0.37731385 -0.076618999 -0.36860937
+		 -0.076184481 -0.35980988 -0.075625479 -0.35090116 -0.074933231 -0.062041432 -0.064522251
+		 -0.064421386 -0.068141133 -0.059722662 -0.06111446 -0.057467878 -0.05787605 -0.055271178
+		 -0.05477123 -0.053122371 -0.051769555 -0.051004171 -0.04884465 -0.03295964 -0.041550696
+		 -0.041028082 -0.043949708 -0.024916172 -0.039155513 -0.01688686 -0.036745757 -0.0088562071
+		 -0.034305155 -0.00080439448 -0.031819984 0.00729388 -0.029279143 0.22313005 0.13437137
+		 0.21884412 0.13424993 0.22741967 0.13449228 0.23172212 0.13462454 0.23605257 0.13478288
+		 0.24041557 0.13497701 0.24481583 0.13521549 0.2455048 0.13554236 0.24709415 0.13552496
+		 0.24395466 0.13561025 0.2424475 0.13573709 0.24098718 0.13593104 0.23957717 0.13619995
+		 0.23822093 0.13655183 0.048980951 0.07851316 0.045742869 0.076143071 0.052205384
+		 0.080894336 0.055413663 0.08328554 0.058603287 0.085685611 0.061772287 0.08809343
+		 0.064890385 0.090524331 0.15576261 0.14748003 0.15346688 0.14896162 0.15807307 0.14602
+		 0.1603983 0.14457978 0.16273659 0.14315799 0.1650877 0.14175308 0.16745073 0.1403629
+		 0.16636294 0.13594149 0.16756666 0.13748246 0.16514397 0.13440642 0.16390729 0.13287245
+		 0.16265035 0.13133526 0.16137028 0.12979044 0.16006404 0.12823384 0.045574009 0.060213938
+		 0.046095133 0.057810336 0.045085609 0.062628634 0.044623375 0.065053351 0.044180274
+		 0.067485586 0.043749809 0.069923997 0.043325961 0.072367162 0.095720112 0.12905557
+		 0.097491443 0.12992658 0.11992192 0.13755463 0.085346639 0.11630726 0.099067867 0.12991588
+		 0.12132972 0.13728927 -0.29178831 -0.22590661 -0.29296136 -0.22560161 -0.30518395
+		 -0.18473727 -0.30354789 -0.18536514 -0.29329878 -0.22498894 -0.30618635 -0.18419695
+		 0.20612186 0.11984569 0.20659107 0.12072626 0.17968673 0.14223272 0.17929637 0.14128381
+		 0.20613992 0.12155223 0.17949539 0.1429438 -0.19559255 -0.1016849 -0.19583958 -0.10207483
+		 0.22506064 0.12848997 -0.12479508 -0.10569064 0.19476491 0.13430899 0.22522551 0.12838969;
+	setAttr ".uvtk[500:719]" 0.036332965 0.036976829 0.037314832 0.037931845 0.2102223
+		 0.1501053 0.025978237 0.014578238 0.20132661 0.15250647 0.21145463 0.14991567 -0.40170908
+		 -0.10356814 -0.40393677 -0.10363406 -0.40806353 -0.089731634 -0.40576482 -0.089729309
+		 -0.40543944 -0.10374999 -0.40963179 -0.089758068 0.003430903 0.014595926 0.0021693707
+		 0.013662472 0.0253672 0.049529418 0.026612699 0.050619721 0.00165236 0.012641385
+		 0.025001973 0.04843317 0.087969899 0.1309889 0.088153362 0.13174105 0.051751316 0.057708025
+		 0.051744699 0.056925654 0.087730229 0.13239563 0.051076353 0.05845952 0.013253629
+		 -0.027390659 0.014839619 -0.026846364 0.1984064 0.1054928 -0.013839066 -0.087857872
+		 0.21564025 0.13414514 0.19972664 0.10579452 -0.33875942 -0.074531287 -0.34177947
+		 -0.074375272 -0.24159834 -0.083054125 -0.23918965 -0.083396345 -0.34388012 -0.074292541
+		 -0.24336284 -0.082686782 0.24815089 0.13543978 0.24854136 0.13550401 0.23806536 0.11856359
+		 0.23764104 0.11814779 0.24829143 0.13553107 0.2377463 0.11893675 -0.046988964 -0.045711085
+		 -0.048542351 -0.046190813 -0.020784914 -0.010358259 -0.01944077 -0.0096142441 -0.04941538
+		 -0.04669784 -0.021327198 -0.01113303 0.14947063 0.16607726 0.14974385 0.16707635
+		 0.11361951 0.16145277 0.11343545 0.16073298 0.14922726 0.16789305 0.11318028 0.16206139
+		 -0.066241622 -0.07100898 -0.066229016 -0.071796164 0.2291804 0.13883933 -0.033161163
+		 -0.034023494 0.23726153 0.13687316 0.22935343 0.13888672 -0.41016081 -0.077283412
+		 -0.41065806 -0.077498019 0.16505229 0.15936941 -0.29273143 -0.083720773 0.12823224
+		 0.1917724 0.16502982 0.15947974 -0.19825697 -0.070105791 -0.19614232 -0.069437146
+		 0.063738942 0.11096805 -0.24807024 -0.085355431 0.10100353 0.12995148 0.064893603
+		 0.11152077 0.066614568 0.091824606 0.067953289 0.092672274 0.18518734 0.16079327
+		 0.056441396 0.072655559 0.15230554 0.14971197 0.18643093 0.16037959 -0.32094646 -0.15500855
+		 -0.32282963 -0.15471518 -0.36218822 -0.11870825 -0.36002511 -0.11881548 -0.32408339
+		 -0.15449935 -0.3636376 -0.11869997 0.16822672 0.13992599 0.16861433 0.13897559 0.20569569
+		 0.14760487 0.20538044 0.14830813 0.16796523 0.13798656 0.20515472 0.1468893 0.044469178
+		 0.075269148 0.043243289 0.074024901 0.067365587 0.10072438 0.068428576 0.10194422
+		 0.042662263 0.072410718 0.067265689 0.099413857 -0.028037906 -0.056211591 -0.02842018
+		 -0.055536032 -0.052805305 -0.11178732 -0.052281857 -0.11261147 -0.029429495 -0.054716229
+		 -0.053982466 -0.11095202 -0.12268358 -0.17612088 -0.12074205 -0.17615241 -0.085422009
+		 -0.19179732 -0.10780975 -0.20393604 -0.063351721 -0.14158171 -0.084569275 -0.19108832
+		 -0.4024201 -0.12591743 -0.40284497 -0.12576044 -0.017540991 0.12868142 -0.45263565
+		 -0.12057024 -0.14044145 0.032426655 -0.016844213 0.12786889 0.046766639 0.056995668
+		 0.046871662 0.055766441 0.12627333 0.11854987 0.071120977 0.085384205 0.15938306
+		 0.12742972 0.12653208 0.11894064 0.22530341 0.14574084 0.22483212 0.14650804 0.23949826
+		 0.14382118 0.039881468 0.06598419 -0.48360318 -0.10838509 -0.48220372 -0.093741536
+		 -0.0054843724 -0.0062625259 0.023315698 0.026982047 0.21835709 0.14021808 0.051328659
+		 0.17851806 -0.23186851 -0.10293722 -0.15703803 -0.12685311 0.16455227 0.1034646 -0.15734971
+		 -0.097771704 0.23957282 0.14343613 -0.1518963 -0.098803192 -0.093133152 -0.09141472
+		 0.083771646 0.19596249 -0.065788925 -0.10570756 -0.13216943 -0.091013879 0.13326502
+		 0.1274818 0.077735364 0.11962073 0.11100793 0.1239253 0.13374263 0.12944625 -0.070908219
+		 -0.1751762 -0.09989202 -0.23571521 0.002802819 -0.025156319 0.13333982 0.11768478
+		 -0.30187598 -0.12340814 -0.36330551 -0.11748266 0.084055364 0.10814002 0.076152027
+		 0.11773794 -0.096670598 -0.09134379 0.087468445 0.10890434 0.19375724 0.13578078
+		 -0.21428415 -0.028948188 -0.29867485 -0.12258899 -0.072556973 -0.1742115 -0.10180065
+		 -0.23664653 -0.07123071 -0.17467874 -0.30096772 -0.12232995 -0.10037556 -0.23648828
+		 0.084603786 0.1072389 0.11133081 0.12309813 0.076290667 0.11869036 0.13396913 0.12850229
+		 -0.21580967 -0.028112531 -0.063676447 -0.10632378 0.13208306 0.11751413 -0.15520638
+		 -0.098247617 -0.0952833 -0.091390342 0.22546613 0.14611265 0.23987955 0.14366227
+		 -0.22971043 -0.10302114 0.0020409524 -0.026103199 -0.48407784 -0.10837889 0.083529711
+		 0.19633853 -0.0055093467 -0.006898582 0.19353217 0.13556398 0.071645439 0.084474906
+		 0.023460716 0.026189409 0.15895301 0.12702173 0.050923944 0.17914933 -0.45309156
+		 -0.12053442 -0.36353767 -0.11690879 -0.14145502 0.033350468 -0.10603267 -0.2037105
+		 -0.15511426 -0.12725675 -0.064216554 -0.14213151 0.19964361 0.15265712 0.057453156
+		 0.07362482 0.08665663 0.11726262 0.15091258 0.15002291 0.038939774 0.065118134 -0.24585941
+		 -0.085155308 -0.13037428 -0.091041982 0.099701703 0.12964344 0.19458479 0.13438493
+		 -0.2933726 -0.083962977 -0.48270088 -0.09385097 0.12805724 0.19190437 0.21817273
+		 0.14012128 -0.033429027 -0.034731403 -0.12490121 -0.10629854 0.237091 0.13693735
+		 0.16307545 0.10332292 -0.011953503 -0.087808147 0.027022272 0.015501142 0.21435738
+		 0.13410383 0.10497266 0.11489109 0.085521758 0.10817612 0.10468036 0.11445528 0.11097306
+		 0.12272086 0.10899228 0.12113262 0.10527354 0.11526772 0.10622102 0.11645686 0.10214847
+		 0.11725587 0.10980898 0.12101489 0.095323861 0.11338878 0.10805643 0.11877534;
+createNode polyMapCut -n "polyMapCut122";
+	rename -uid "70DAC606-4080-A382-F4DD-E585009A827A";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 9 "e[0]" "e[16]" "e[40]" "e[121]" "e[208]" "e[213]" "e[275]" "e[863]" "e[875]";
+createNode polyMapCut -n "polyMapCut123";
+	rename -uid "0A2CE402-4540-504A-4F11-FEAC22B6B0A7";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[897]";
+createNode polyMapSewMove -n "polyMapSewMove181";
+	rename -uid "190361C7-454A-9C8C-3AE2-ED825D824FBE";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 11 "e[872]" "e[950]" "e[1032]" "e[1081]" "e[1088]" "e[1131]" "e[1281]" "e[1284]" "e[1287:1288]" "e[1301:1304]" "e[1313:1314]";
+createNode polyTweakUV -n "polyTweakUV216";
+	rename -uid "54828F20-48E9-5E63-9805-FA83D491C7BF";
+	setAttr ".uopa" yes;
+	setAttr -s 715 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" 0.13440877 -0.10094773 0.13249636 -0.096816488
+		 0.064114116 -0.10372417 0.06785664 -0.10863408 0.24140421 0.060334228 0.24013385
+		 0.056751274 0.28325361 0.065305419 0.28479093 0.067924045 0.11919429 -0.066579022
+		 0.11766556 -0.062204547 0.037688874 -0.066369958 0.040315658 -0.071093209 0.33601063
+		 0.069566108 0.33773696 0.071807332 0.28918177 0.075853072 0.28766334 0.073157258
+		 0.23610294 -0.079754956 0.23515195 -0.082836129 0.27522469 -0.079425044 0.27675664
+		 -0.076498546 -0.031733058 -0.07767076 -0.028465785 -0.083188541 0.049851976 -0.084200121
+		 0.046440333 -0.079359807 -0.1557937 -0.05550123 -0.15131178 -0.053027697 -0.14667502
+		 0.0025615059 -0.15135431 0.0032808743 0.1041166 -0.021287449 0.10362679 -0.012270786
+		 0.0033622235 -0.026088543 0.0035661608 -0.036293276 0.31890184 0.055680521 0.32141119
+		 0.05689884 0.27619189 0.055822842 0.27418059 0.05356985 0.37879395 0.010266077 0.37848771
+		 0.0086691789 0.38385206 -0.015721448 0.38440526 -0.0142482 0.24431109 -0.058078542
+		 0.24321139 -0.060546286 0.28767151 -0.059318699 0.28930575 -0.05703257 -0.04898373
+		 -0.034672625 -0.0469651 -0.040170915 0.027367253 -0.047458 0.024759311 -0.042710669
+		 -0.13319016 -0.030556269 -0.13191065 -0.027564116 -0.12460086 0.014446076 -0.1260983
+		 0.012027558 0.3878119 0.018136751 0.38612378 0.017478582 0.3907854 -0.0071033128
+		 0.39212316 -0.006378267 0.25505877 0.086222805 0.25314128 0.082710408 0.2951287 0.088237442
+		 0.29664856 0.091867216 0.10309392 0.053897493 0.10273208 0.064284243 0.0026625022
+		 0.0600866 0.0036453381 0.048115667 0.35931087 -0.068570264 0.35827184 -0.070326723
+		 0.38550997 -0.067513846 0.38622606 -0.0660033 0.23422861 -0.085938044 0.21218693
+		 -0.08506126 0.21126837 -0.088966556 -0.15130356 0.0090312921 -0.14542797 0.011831876
+		 -0.16493115 0.029201441 -0.17196912 0.030641668 0.10329843 -0.0031729378 0.14900222
+		 6.9316477e-05 0.14974374 0.008165624 0.36798781 -0.056320898 0.3668164 -0.057796575
+		 0.38212293 -0.081259944 0.39274997 -0.055872522 0.2421447 -0.063108094 0.21877605
+		 -0.057060093 0.21789676 -0.060356013 0.38518006 -0.055579089 0.38422734 -0.056082986
+		 0.38167679 -0.070984937 0.38233125 -0.070852004 0.3845908 0.016765263 0.38126552
+		 0.031667978 0.37925762 0.030798703 0.36350083 -0.061687641 0.36244261 -0.063382603
+		 0.38841796 -0.061581485 0.3891446 -0.060154356 0.12671226 -0.083795257 0.12475462
+		 -0.079323031 0.053318284 -0.089057006 -0.1479679 0.072368436 -0.14480826 0.071367912
+		 -0.15529835 0.081186704 -0.15874964 0.083431743 -0.14733496 -0.050072499 -0.13987249
+		 -0.074613102 -0.13796911 -0.069200642 -0.16014746 0.087217249 -0.15765658 0.082418762
+		 -0.16829929 0.085934021 -0.16960499 0.082519375 -0.017802842 -0.10039773 -0.013868444
+		 -0.10637434 0.060443185 -0.098820545 -0.17426255 -0.0036786236 -0.16828084 0.00064497814
+		 -0.18704638 0.04027617 -0.19058332 0.044052303 0.23620102 0.045609258 0.23484322
+		 0.041732699 0.27810156 0.058099352 0.37810802 -0.061358571 0.37723118 -0.062326543
+		 0.3772487 -0.077135548 0.37784857 -0.076057196 0.37836456 0.0069580041 0.37007844
+		 0.020734947 0.36955982 0.018716808 0.38180047 -0.057892904 0.38084364 -0.058695577
+		 0.37956977 -0.073103152 0.38013643 -0.072241023 0.32833177 0.061483033 0.33047456
+		 0.063323416 0.2816292 0.062814616 0.3728376 -0.050431289 0.37159491 -0.051899202
+		 0.37823451 -0.079925507 0.37724459 -0.079664275 0.11295399 -0.048950918 0.11132023
+		 -0.044488318 0.029950399 -0.052194484 -0.16082555 0.078960292 -0.16456062 0.079776101
+		 -0.18265766 0.064009421 -0.17704663 0.069728963 -0.13074562 -0.02464468 -0.12977383
+		 -0.035267539 -0.12920725 -0.030655928 -0.14524746 0.076166682 -0.14925289 0.077300958
+		 -0.15963742 0.078485899 -0.15383235 0.079330198 -0.041042008 -0.05675555 -0.039092995
+		 -0.06233386 0.03509625 -0.061647303 0.38899416 -0.05359713 0.38803393 -0.054097109
+		 0.38406229 -0.070466973 0.38448536 -0.070278563 0.3425132 0.079533942 0.34396458
+		 0.08243271 0.29363775 0.084846921 -0.12187101 0.065830924 -0.12501851 0.077759676
+		 -0.15296715 0.073456742 -0.15168265 0.066235699 0.10191856 0.075008728 0.15638918
+		 0.064466901 0.1573503 0.072896846 -0.12806234 0.026423808 -0.12413307 0.03476572
+		 -0.14861998 0.044722199 -0.14831588 0.038289122 0.24790889 0.072690181 0.24624437
+		 0.069442593 0.29067743 0.07868164 0.23246843 -0.092184253 0.23333377 -0.089055665
+		 0.21024245 -0.092898615 0.20908242 -0.09684933 0.10287023 0.015460011 0.1030664 0.0060562156
+		 0.15055537 0.016315784 0.15142038 0.024541344 0.24011236 -0.068509288 0.24111122
+		 -0.065762207 0.21698856 -0.063684605 0.21603996 -0.067029245 0.38197517 0.015142437
+		 0.38320923 0.015989225 0.37741512 0.029847331 0.37573624 0.028821491 0.36139303 -0.065095909
+		 0.36035001 -0.066825651 0.3869521 -0.064510427 0.38768435 -0.063035645 0.27828646
+		 -0.073657669 0.23708177 -0.076697983 -0.1406768 -0.043083437 -0.14380556 -0.046731837
+		 -0.1362935 -0.063909419 -0.13480428 -0.058754146 -0.15468389 0.078175001 -0.15138125
+		 0.074737824 -0.16223407 0.085503377 -0.16555035 0.08663968 -0.15637296 0.0047887526
+		 -0.16085336 -0.057370603 -0.16262197 0.0038513504 -0.15701979 0.0065013133 -0.17789415
+		 0.03333348 -0.1828554 0.036659829 0.0039904639 -0.046646662 0.10483986 -0.030282803
+		 0.37863612 0.0031379722 0.37841707 0.0051191412 0.36933893 0.01659077 0.36948067
+		 0.014329296 0.3799119 -0.059541523 0.37900096 -0.060429566 0.37843299 -0.075019248
+		 0.37900501 -0.074031606 0.38504046 -0.01285807 0.37928981 0.011760827 0.37037414
+		 -0.053370588 0.36917263 -0.054844819 0.38019407 -0.080528192 0.39479887 -0.053416237
+		 0.29096663 -0.054785065 0.24544448 -0.055709131 -0.12850162 -0.01928962 -0.12963355
+		 -0.021862276 -0.12877795 -0.026069947 -0.12844318 -0.021519549 -0.15341738 0.077949457
+		 -0.15738437 0.078395419 -0.17119169 0.073668815 -0.16538796 0.07657849 -0.12770841
+		 0.0097420178 -0.13463661 -0.033558257 0.38707966 -0.054590486 0.38612962 -0.055082835
+		 0.38296038 -0.07073053 0.38354564 -0.070608892 0.39357424 -0.0056872107 0.38965935
+		 0.018746924 0.098448217 0.097648419 0.10053606 0.086112298 0.15824506 0.081447028
+		 0.15905392 0.090102769;
+	setAttr ".uvtk[250:499]" -0.12174894 0.043951213 -0.12085883 0.054590158 -0.1503619
+		 0.058909409 -0.14930898 0.051390942 0.0038621351 0.036514752 0.10310479 0.043810904
+		 0.38480675 -0.069042407 0.35722792 -0.072091676 0.27056283 -0.088691868 0.27213287
+		 -0.085523225 0.27368498 -0.082434125 0.13058478 -0.092647679 0.12865406 -0.088237055
+		 0.056846522 -0.093930699 -0.15687847 0.029866748 -0.13946855 0.015259381 0.0029773936
+		 0.0044603311 0.0031873807 -0.0057891645 0.0032751784 -0.015948184 0.23884514 0.053109583
+		 0.23753479 0.049398717 0.27991301 0.060421668 0.39082366 -0.05829376 0.36565429 -0.059269316
+		 0.2828846 -0.066359259 0.28446525 -0.063987441 0.28605968 -0.061638661 0.11611971
+		 -0.05780828 0.11455134 -0.053390689 0.032521866 -0.056923211 0.38101155 -0.071133934
+		 0.3832683 -0.056598879 0.3874343 -0.0095742643 0.38844258 -0.0086925514 0.38955903
+		 -0.0078716762 0.33939672 0.074217252 0.34098953 0.076793917 0.2921589 0.081670515
+		 0.23808962 -0.073668279 0.27981883 -0.070906423 0.12277664 -0.074821539 0.21446157
+		 -0.073577948 0.21377248 -0.077358969 0.21301711 -0.081189759 -0.15186623 0.079355054
+		 -0.14253974 0.072059982 -0.1347504 0.0043503605 -0.13837188 0.0031903945 -0.14234534
+		 0.0025604926 -0.025073893 -0.088811107 -0.021529146 -0.094545372 -0.16658506 -0.058477521
+		 -0.16172552 0.0071375929 -0.0097033456 -0.11247951 -0.14712527 -0.091670461 -0.14444277
+		 -0.085829027 -0.14202642 -0.08015091 0.10552432 -0.03897316 0.0047082566 -0.057209253
+		 0.23346159 0.037761621 0.14715415 -0.02388031 0.14785936 -0.016103901 0.14835894
+		 -0.0080036558 0.37663317 -0.078242131 0.376369 -0.063330576 0.38260329 -0.020657159
+		 0.38295984 -0.018925838 0.38337308 -0.017280288 0.32381123 0.058270343 0.32611424
+		 0.059798218 0.37998086 0.01316392 0.38576484 -0.011547968 0.33255166 0.065315731
+		 0.37290055 0.02631877 0.37179524 0.024522092 0.37083954 0.022664931 0.24661452 -0.053445317
+		 0.29265761 -0.052578829 0.10964063 -0.039999761 0.22131985 -0.047520824 0.2204811
+		 -0.050626375 0.21963525 -0.053812049 -0.18806145 0.056799702 -0.16800615 0.081209354
+		 -0.11978641 0.021889683 -0.12156168 0.019440409 -0.1231252 0.016938563 -0.044971205
+		 -0.045680411 -0.04299859 -0.051206596 -0.1363 -0.036506541 -0.12950841 0.0076436363
+		 -0.03714218 -0.067948945 -0.13259614 -0.049222834 -0.13144466 -0.044552036 -0.13051057
+		 -0.039900489 0.39167076 0.019317131 0.39514524 -0.0050248541 0.34534043 0.08548189
+		 0.38834774 0.03372401 0.38580197 0.03313449 0.38344437 0.032448262 -0.15294901 0.080355458
+		 -0.13091904 0.090429403 -0.005826436 0.098081507 -0.0019946322 0.085095383 0.00081279129
+		 0.07242053 0.25133157 0.079303078 0.24959671 0.075970821 0.10285571 0.033993244 0.0034182444
+		 0.025275823 0.24458215 0.066214778 0.15333143 0.039999425 0.15435389 0.048011713
+		 0.15538219 0.056169383 -0.097283252 0.030447654 -0.10083944 0.021099325 -0.094872542
+		 0.040556848 -0.093769021 0.051428672 -0.094148047 0.062921576 -0.096034266 0.07479874
+		 -0.099425361 0.086827137 -0.15396157 0.060292356 -0.15756199 0.062323742 -0.15018722
+		 0.058598988 -0.14644963 0.057465665 -0.14300564 0.057061784 -0.14011851 0.057459109
+		 -0.13800463 0.058597855 -0.1383189 0.065211929 -0.13738966 0.062638395 -0.13943148
+		 0.067785434 -0.14052436 0.070385627 -0.14147455 0.07308618 -0.14210197 0.075911812
+		 -0.14204818 0.078894131 -0.12554821 -0.029986091 -0.12792891 -0.038805433 -0.12253774
+		 -0.022202618 -0.1191325 -0.015068717 -0.11550666 -0.0082458891 -0.11181814 -0.0014519729
+		 -0.10822753 0.0055420361 0.19981536 0.058363877 0.19878662 0.053164151 0.20083606
+		 0.063401245 0.20185447 0.068245165 0.20288375 0.072854213 0.20394206 0.07717409 0.20505688
+		 0.081133626 -0.094366662 -0.10032403 -0.09200912 -0.10744549 -0.096403562 -0.093580611
+		 -0.098218851 -0.087152965 -0.099891827 -0.080988176 -0.10148822 -0.075039156 -0.10306384
+		 -0.069260366 -0.10529767 -0.052882202 -0.10512145 -0.058566391 -0.10560013 -0.047222741
+		 -0.10602634 -0.04157991 -0.10657226 -0.035946913 -0.1072327 -0.030318625 -0.10800082
+		 -0.024688609 0.19190097 0.012910243 0.19082782 0.0068114363 0.1929076 0.018999156
+		 0.19387457 0.025056478 0.19480693 0.031070054 0.1957013 0.037031047 0.19654977 0.042930722
+		 0.3543219 0.035336673 0.35257983 0.033969954 0.35607404 0.036882751 0.35784751 0.038568966
+		 0.35964859 0.040361822 0.36147952 0.042232975 0.36334133 0.044158399 0.36878288 0.049238201
+		 0.36687487 0.047586121 0.37070549 0.05088478 0.37263215 0.052514102 0.37455052 0.054115437
+		 0.37644613 0.05567915 0.37830341 0.057196163 0.18091214 -0.094228365 0.18069971 -0.098456822
+		 0.18109214 -0.08999262 0.18123752 -0.08575096 0.18133771 -0.081510596 0.18139249
+		 -0.077274747 0.18140072 -0.073045768 0.18178952 -0.061507024 0.181566 -0.065412074
+		 0.18198586 -0.057619452 0.18215185 -0.05375091 0.18228352 -0.049903251 0.18237603
+		 -0.046076991 0.18242192 -0.042271413 0.38892877 -0.029857479 0.38799447 -0.030691259
+		 0.38988495 -0.029034577 0.39086336 -0.028219379 0.39186352 -0.027408071 0.39288491
+		 -0.026596375 0.39395428 -0.025796615 0.31421202 -0.078061849 0.31289095 -0.08041364
+		 0.31551367 -0.075719133 0.31679881 -0.073384136 0.31807053 -0.071056411 0.31933171
+		 -0.068734303 0.32058585 -0.066415481 0.32468492 -0.060997508 0.32324117 -0.062985249
+		 0.32614571 -0.059051432 0.32762718 -0.057145827 0.32913381 -0.055281289 0.3306703
+		 -0.053459637 0.33224195 -0.0516847 0.38256073 -0.038624756 0.38177747 -0.039894201
+		 0.38336128 -0.037384406 0.38417739 -0.036170408 0.38500816 -0.03498029 0.38585275
+		 -0.033811428 0.38671052 -0.032660611 0.38459229 -0.070191406 0.38470238 -0.070198856
+		 0.37316817 -0.063435741 0.38939834 -0.053366967 0.38462931 -0.069599561 0.35680252
+		 -0.072783671 -0.14824885 0.032817602 -0.14843285 0.03279829 -0.13370404 0.019699927
+		 -0.13314193 0.020217713 -0.14887521 0.03303206 -0.13418055 0.019255396 0.044191569
+		 -0.076132633 0.043046623 -0.075136282 -0.034617655 -0.072869249 -0.033982061 -0.073809512
+		 0.041935951 -0.073955663 -0.034759395 -0.071686871 0.27251887 0.051784959 0.27230066
+		 0.051421728 0.10816779 -0.035674639 0.31687379 0.054816924 0.022781093 -0.039126642
+		 0.10831591 -0.036541916;
+	setAttr ".uvtk[500:714]" 0.39308459 0.019616257 0.31283265 -0.037628151 0.29953468
+		 -0.033255436 0.39031553 0.034048408 0.23146194 -0.094146557 0.20815247 -0.099689312
+		 0.10249767 0.025740739 0.10255596 0.024758574 0.15233248 0.032510936 0.15249053 0.033410132
+		 0.10266393 0.023817118 0.15218893 0.031615287 0.38125753 0.014632937 0.380871 0.01430599
+		 0.38655722 -0.010441922 0.38690501 -0.010035887 0.38050538 0.013894241 0.38623101
+		 -0.010894082 -0.13844293 -0.039511628 -0.13818195 -0.039195962 -0.13154778 0.0058632456
+		 -0.13182157 0.0057564937 -0.13795558 -0.038933642 -0.13131538 0.0059714876 0.37962997
+		 0.058272578 0.28024536 -0.021921359 0.24131513 -0.0081175901 0.34634322 0.087908275
+		 0.18052435 -0.10160925 0.13591796 -0.10412525 0.19796491 0.049123671 0.19755685 0.048303958
+		 0.24258444 0.063428156 0.24264535 0.064054482 0.19719046 0.047464363 0.24229661 0.062840514
+		 0.18136978 -0.069876231 0.18136281 -0.069080718 0.12077197 -0.070603259 0.12128547
+		 -0.071447439 0.18139029 -0.068284996 0.12030008 -0.069737591 0.36549193 0.046363659
+		 0.36511493 0.046011098 0.37417912 0.027856059 0.37461591 0.028105415 0.36475056 0.04563836
+		 0.37378424 0.027530592 -0.10433768 -0.06479723 -0.10479306 -0.063925453 -0.13384897
+		 -0.053742774 -0.13392627 -0.05431629 -0.10505964 -0.062964506 -0.13373142 -0.053172894
+		 0.3512798 0.033088908 0.35097533 0.032875061 0.22207868 -0.044694476 0.36988586 0.012537207
+		 0.18241453 -0.039507098 0.22190297 -0.04540991 0.18986052 0.0016734265 0.18985122
+		 0.00097500905 -0.050944187 -0.029318996 0.23229128 0.034376383 -0.10871894 -0.019959636
+		 -0.051263846 -0.030261405 0.20609155 0.084056132 0.058377557 -0.015292592 0.0048700161
+		 0.00047266111 0.15965232 0.097565122 -0.089671165 -0.11383858 -0.14963141 -0.096902616
+		 0.39450806 -0.025332503 0.35339761 -0.053821497 0.33313626 -0.048207201 0.39627528
+		 -0.0046531297 0.31220877 -0.081601039 0.26955694 -0.090774842 -0.1047187 0.013424572
+		 -0.10504989 0.012750622 0.0025344118 0.014643308 0.0025441572 0.01563644 -0.10526539
+		 0.012123104 0.0026077554 0.01368707 0.3209933 -0.065671779 0.32185882 -0.06459678
+		 0.28131986 -0.068534844 0.28065449 -0.069430985 0.32276529 -0.063647412 0.28198409
+		 -0.067746557 0.38768476 -0.031035952 0.38735265 -0.031419806 0.38253331 -0.057196245
+		 0.38306981 -0.056722544 0.3870104 -0.031678073 0.38195217 -0.057755612 -0.13689876
+		 0.059962146 -0.13685408 0.060172908 -0.1422109 0.074377157 -0.14217407 0.07420627
+		 -0.13686255 0.060366146 -0.14234465 0.07454107 -0.10386954 0.097525217 -0.13251731
+		 0.081489973 -0.15120408 0.097597338 -0.13974684 0.10256598 -0.16052151 0.064420499
+		 -0.16159186 0.091451026 -0.12927443 -0.047948368 -0.12941471 -0.048773415 -0.11782312
+		 0.024276908 0.0056308769 -0.066963859 -0.1410282 0.081680082 -0.11794823 0.024009105
+		 0.38131934 -0.040916339 0.38110745 -0.041076317 0.37373948 -0.049129717 0.37599999
+		 -0.063787632 0.33306587 -0.050797768 0.37334347 -0.04984688 0.23956454 -0.070082642
+		 0.23909664 -0.071924426 0.21490937 -0.070926405 -0.17230496 -0.0586344 0.1064027
+		 -0.046716399 0.14655814 -0.030559637 0.37884837 0.0018340759 0.38240492 -0.021795616
+		 0.24733818 -0.052154012 -0.12743443 -0.017289169 0.095921427 0.10807762 -0.010146461
+		 0.10998295 0.07087341 -0.11253518 0.28573924 0.069821946 0.21536928 -0.069315828
+		 0.28677469 0.071494006 0.33475673 0.067990474 -0.12820151 -0.017660685 0.297809 0.094931848
+		 0.25713301 0.089179881 0.36549234 -0.059488349 0.38098669 -0.071145833 0.38925725
+		 -0.05993364 0.36375391 -0.061286025 -0.14866257 0.078648798 -0.14633223 0.080174796
+		 -0.16684172 0.009987887 -0.00606554 -0.11765012 -0.19350201 0.04776483 -0.18031046
+		 -0.0092628039 0.37638289 -0.078681596 0.38021868 -0.072148293 0.33402318 0.066931315
+		 0.37692338 -0.079559699 0.29372704 -0.051225938 -0.1708262 0.083427034 -0.19258845
+		 0.048889156 -0.14870241 0.078775041 -0.14597636 0.08034759 -0.14848271 0.07867872
+		 -0.19293159 0.048125383 -0.14602345 0.080758862 0.37596589 -0.078974441 0.38996834
+		 -0.059121877 0.38058919 -0.071564607 0.36459386 -0.060392015 -0.17110369 0.083625518
+		 0.18463784 -0.0086319484 0.12571388 -0.014356442 0.28622323 0.070631705 0.33439738
+		 0.06746047 0.23925394 -0.070998348 0.21510965 -0.070122696 -0.03861738 0.025344368
+		 -0.088919938 0.060814969 0.10642638 -0.047579177 -0.12815562 -0.017156847 0.37895858
+		 0.0012437664 0.29404444 -0.050574504 0.37563539 -0.064137511 0.38231915 -0.022248864
+		 0.33366448 -0.050107338 -0.12730035 -0.017035551 0.0056302808 -0.067848511 -0.18082646
+		 -0.0097618103 -0.14103407 0.081994258 0.022546191 -0.03812737 0.23214501 0.03376928
+		 0.14652726 -0.031323381 -0.10870153 -0.01918418 0.24755609 -0.051450856 0.36999887
+		 0.012034398 0.31649488 0.054623134 0.18243378 -0.038740493 0.39732456 -0.050529167
+		 0.37651896 -0.07925345 0.39775378 -0.04979825 0.38381785 -0.081678152 0.38308471
+		 -0.081675902 0.39697266 -0.050924122 0.39586991 -0.052174926 0.38116235 -0.08087603
+		 0.39177161 -0.057087541 0.37921792 -0.080212511 0.39375901 -0.054648735 0.38554138
+		 -0.071209513 0.38602233 -0.072067551 0.38420182 -0.080911137 0.38415152 -0.081132539
+		 0.38542759 -0.075065292 0.38513035 -0.076545261 0.38572419 -0.073572807 0.38483012
+		 -0.07801307 0.38452291 -0.079468511 -0.19515461 0.047106139;
+createNode polyPlanarProj -n "polyPlanarProj13";
+	rename -uid "710A51A2-49D1-8841-F43E-5F979CFD2671";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:641]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".ws" yes;
+	setAttr ".pc" -type "double3" 8.5750956535339355 1.8561574220657349 4.8304495811462402 ;
+	setAttr ".ro" -type "double3" 0 90 0 ;
+	setAttr ".ps" -type "double2" 2.5677907466888428 2.5677907466888428 ;
+	setAttr ".cam" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+createNode polyMapCut -n "polyMapCut124";
+	rename -uid "B663E43B-481D-F419-3106-E5930213DB11";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 9 "e[929]" "e[1067]" "e[1074]" "e[1142]" "e[1149]" "e[1280]" "e[1285:1286]" "e[1297:1300]" "e[1315:1318]";
+createNode polyTweakUV -n "polyTweakUV217";
+	rename -uid "2A1F59CA-4E0F-AB89-7747-4892974B8A83";
+	setAttr ".uopa" yes;
+	setAttr -s 694 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" -0.34917879 -0.050293799 -0.33580086
+		 -0.053785007 -0.22282784 -0.061825678 -0.23762099 -0.059495553 -0.15902553 0.030674521
+		 -0.15511505 0.039584015 -0.26119661 0.011166403 -0.26496345 0.0038544717 -0.25083864
+		 -0.079281174 -0.24513404 -0.083422713 -0.12189905 -0.081401914 -0.12891202 -0.078367561
+		 -0.38393658 -0.0071829949 -0.38067448 -0.012845434 -0.26530856 -0.016165122 -0.26772618
+		 -0.0093053076 -0.42350581 -0.014678769 -0.42958122 -0.010025294 -0.45015815 0.0037585539
+		 -0.44486356 -0.00088828616 -0.020091221 -0.06164638 -0.03782744 -0.058928296 -0.16408078
+		 -0.071654424 -0.14946258 -0.074186839 0.21186446 -0.06045796 0.23682691 -0.071187049
+		 0.2749759 -0.091268912 0.24802366 -0.079610072 0.074151948 0.10843567 0.069869652
+		 0.097114183 0.11740492 0.084987395 0.12490548 0.097324051 -0.36366868 0.040721212
+		 -0.36694175 0.03439239 -0.24507914 0.040723946 -0.24066423 0.048268635 -0.48844764
+		 0.032946561 -0.48931238 0.034132484 -0.50582445 0.036229383 -0.50499421 0.03591777
+		 -0.40061739 -0.05074453 -0.40140584 -0.046184745 -0.43022743 -0.032722376 -0.43069777
+		 -0.037533846 0.057023246 -0.091527246 0.048521571 -0.087581359 -0.094160423 -0.093503043
+		 -0.087271735 -0.096424863 0.37323678 -0.13168719 0.3840977 -0.13960579 0.44223642
+		 -0.15702774 0.42852283 -0.15055743 -0.46618399 0.016138654 -0.47027218 0.018819869
+		 -0.48740664 0.028641026 -0.48343927 0.02695379 -0.14664334 -0.036735263 -0.14895409
+		 -0.028083641 -0.25619131 -0.043621805 -0.25412589 -0.050550442 0.083805338 0.019982293
+		 0.094237342 0.0098722717 0.12540644 -0.0084423367 0.11525927 0.0020677489 -0.48101178
+		 0.020753596 -0.48457232 0.023206595 -0.47866067 0.042920206 -0.47665 0.040767346
+		 -0.43573293 -0.0053958837 -0.41431487 -0.019002724 -0.42278183 -0.01391881 0.22864155
+		 -0.017676998 0.20421018 -0.029755604 0.23553966 -0.09891285 0.26791289 -0.091037646
+		 0.065853491 0.085713923 0.030844271 0.10876498 0.026854523 0.097226061 -0.46986714
+		 0.0016714358 -0.46794787 0.0038983547 -0.46712288 0.031594399 -0.46967468 0.031831536
+		 -0.40240619 -0.041622993 -0.37239313 -0.059841 -0.37445033 -0.054526504 -0.49968985
+		 0.036293153 -0.50194418 0.037300054 -0.48933813 0.048701409 -0.48794591 0.048277948
+		 -0.47436652 0.021466821 -0.46437529 0.013705011 -0.46856132 0.01702559 -0.46803164
+		 0.01051757 -0.4709985 0.013189111 -0.46905318 0.035248939 -0.46613488 0.033676509
+		 -0.29584849 -0.064705104 -0.28255561 -0.068452977 -0.17872088 -0.069141731 0.3253969
+		 -0.16489413 0.35269177 -0.17253855 0.3631624 -0.19074419 0.34051263 -0.18259552 0.26231337
+		 -0.08122471 0.18763627 -0.058309287 0.21293877 -0.06651935 0.23608182 -0.12588575
+		 0.2567313 -0.13563046 0.2709581 -0.15961912 0.24420275 -0.15354773 -0.091105744 -0.05133621
+		 -0.10893004 -0.049098279 -0.20808648 -0.064216994 0.33178401 0.031419236 0.306301
+		 0.018137097 0.37736034 -0.07569541 0.41795492 -0.07308498 -0.14295995 0.066731133
+		 -0.13871799 0.075938798 -0.2493128 0.033259336 -0.50661612 0.034198347 -0.50660348
+		 0.032319758 -0.48565578 0.038278613 -0.48704413 0.040737484 -0.49018386 0.035140548
+		 -0.48021451 0.034654651 -0.48038587 0.036633495 -0.50581181 0.038105939 -0.50605601
+		 0.03768969 -0.49019238 0.046861205 -0.49090588 0.048285667 -0.37654296 0.015935864
+		 -0.37976274 0.0098975087 -0.25734723 0.018495601 -0.48031247 -0.0045267018 -0.47745764
+		 -0.0033074291 -0.47738531 0.032915507 -0.48003146 0.033219699 -0.22812508 -0.096072994
+		 -0.22248654 -0.10034158 -0.10105668 -0.09051834 0.47888577 -0.13749889 0.4919939
+		 -0.12740198 0.45288169 -0.11441804 0.44725657 -0.13323942 0.39479506 -0.1474773 0.33245456
+		 -0.12044093 0.34335136 -0.12807474 0.42889798 -0.17192367 0.44188964 -0.16438225
+		 0.42640162 -0.18149063 0.41985428 -0.19485834 0.022683382 -0.075402349 0.013954394
+		 -0.071235992 -0.11491977 -0.084449194 -0.49216202 0.030463371 -0.49382812 0.032150123
+		 -0.48399916 0.046815995 -0.48279467 0.046262417 -0.37115353 -0.029923614 -0.36809295
+		 -0.035670485 -0.25835645 -0.036730107 0.18002011 -0.10704817 0.18963404 -0.1129594
+		 0.20556642 -0.1518288 0.20029594 -0.14681903 0.10521184 0.00029260851 0.048443101
+		 0.020744696 0.057521123 0.010004592 0.15920688 -0.067827068 0.16119738 -0.079727188
+		 0.18579455 -0.13002828 0.18180062 -0.12450543 -0.15665518 -0.0024583433 -0.15936463
+		 0.0060280408 -0.26293001 -0.023014266 -0.44821033 0.0038267444 -0.44194686 -0.00078254752
+		 -0.43120953 -0.0088497046 -0.43956912 -0.0037823562 0.058807213 0.062914483 0.062148198
+		 0.074292786 0.023095343 0.08567778 0.01958704 0.074125178 -0.40499294 -0.032514092
+		 -0.40360633 -0.037065532 -0.37657496 -0.049271543 -0.37874189 -0.044075478 -0.48258796
+		 0.026638966 -0.47847024 0.024074052 -0.47272724 0.020354271 -0.47687218 0.023675952
+		 -0.47418967 0.015770081 -0.47754174 0.018282596 -0.4743422 0.038780812 -0.4717975
+		 0.036945704 -0.43968308 -0.0055755917 -0.41751844 -0.019363392 0.31448567 -0.099471934
+		 0.28822958 -0.090631798 0.23821338 -0.074402004 0.2634474 -0.082001358 0.27802825
+		 -0.14569822 0.30069494 -0.15564534 0.31816816 -0.17455432 0.29529834 -0.16681865
+		 0.22192658 -0.067217141 0.18753971 -0.04897048 0.28015673 0.0059140367 0.25410596
+		 -0.0058851782 0.30239403 -0.084633365 0.33887267 -0.079553619 0.13244285 0.10965244
+		 0.078669384 0.11961887 -0.49194413 0.036519442 -0.49106157 0.035945956 -0.48064384
+		 0.038525615 -0.48099396 0.040281329 -0.50630128 0.0369041 -0.50650322 0.035737459
+		 -0.48827446 0.04302511 -0.4893243 0.045087848 -0.50423932 0.035415452 -0.48758942
+		 0.031603161 -0.47471738 -0.0019063028 -0.47215748 -0.0002612751 -0.47222602 0.032172356
+		 -0.4747901 0.032549445 -0.43139189 -0.042393472 -0.40005401 -0.055295583 0.41539395
+		 -0.1634489 0.40525556 -0.15539196 0.35412955 -0.13564107 0.36477458 -0.14320096 0.45429432
+		 -0.1557804 0.46649134 -0.14667304 0.44011033 -0.15064123 0.43317151 -0.16674367 0.41489434
+		 -0.14397767 0.36228395 -0.12364239 -0.49563339 0.033696596 -0.49758628 0.035084639
+		 -0.4865784 0.047822598 -0.485255 0.0473384 -0.47953135 0.025212947 -0.46209729 0.013428148
+		 0.12900271 -0.016766895 0.11677919 -0.0086378399 0.066967681 -0.00075320341 0.076787129
+		 -0.011528783;
+	setAttr ".uvtk[250:499]" 0.16537823 -0.090356246 0.17197444 -0.099452883 0.19514348
+		 -0.14138344 0.18994822 -0.13565816 0.10587277 0.013354613 0.07386978 0.030525282
+		 -0.48028916 0.045241896 -0.48822176 0.025656436 -0.46659467 0.017487533 -0.46103466
+		 0.012944702 -0.45555276 0.0083689736 -0.32246375 -0.057362944 -0.3091484 -0.061004952
+		 -0.1933869 -0.066659257 0.20553733 -0.10836841 0.18128903 -0.04228979 0.096169487
+		 0.048620809 0.1029269 0.060549136 0.11004122 0.072701924 -0.15114611 0.048559029
+		 -0.14709935 0.057606135 -0.25339359 0.025855336 -0.46459752 0.03167114 -0.46648344
+		 0.0063726031 -0.42998752 -0.018689897 -0.42989248 -0.023292061 -0.42996541 -0.027971677
+		 -0.23944645 -0.087605171 -0.23377745 -0.091824234 -0.1079741 -0.087493978 -0.49074015
+		 0.049083117 -0.5043419 0.038079295 -0.49970305 0.033231508 -0.49553511 0.0317959
+		 -0.49143788 0.030260365 -0.37745225 -0.018519264 -0.37427661 -0.024209812 -0.26060745
+		 -0.029864993 -0.41162905 -0.024087247 -0.43463442 -0.010308021 -0.26926333 -0.072239295
+		 -0.38888767 -0.034402903 -0.39734954 -0.029241592 -0.40583125 -0.024108816 0.38680589
+		 -0.19886789 0.38290274 -0.17720488 0.35981834 -0.12167671 0.3310132 -0.11228813 0.30268335
+		 -0.102163 -0.055567503 -0.056282859 -0.0733224 -0.053741854 0.16398992 -0.036641773
+		 0.19674702 -0.054129135 -0.12680641 -0.04705837 0.11160968 -0.031445194 0.13696577
+		 -0.040795054 0.16231103 -0.049742159 0.084100917 0.13097307 0.13997437 0.12195406
+		 -0.13436918 0.085230418 0.043995209 0.14336643 0.039090872 0.13151166 0.034984171
+		 0.12024329 -0.48414159 0.03568745 -0.50645006 0.030161981 -0.50872117 0.035838556
+		 -0.50769407 0.036208134 -0.50672626 0.03633244 -0.37015852 0.02816591 -0.37334985
+		 0.022019897 -0.48673695 0.030121271 -0.50356364 0.034739267 -0.3830331 0.0038905921
+		 -0.48020303 0.02856366 -0.48012441 0.030584339 -0.48012769 0.032626871 -0.39972696
+		 -0.059827588 -0.43232059 -0.047288831 -0.21685134 -0.10461443 -0.36686936 -0.076129496
+		 -0.36857763 -0.070643425 -0.37042764 -0.065214008 0.45741737 -0.094081774 0.50591958
+		 -0.11729101 0.48327124 -0.17733505 0.46967614 -0.17022291 0.45597613 -0.16352382
+		 0.039964318 -0.083579063 0.031351976 -0.079518706 0.3513025 -0.1153975 0.40140605
+		 -0.13718006 0.0051621962 -0.067027614 0.29923499 -0.096639261 0.31037772 -0.10476898
+		 0.32145667 -0.11268829 -0.45800546 0.010693173 -0.4756794 0.023431662 -0.36510611
+		 -0.041464295 -0.4516665 0.0039581317 -0.45593512 0.0071493057 -0.460168 0.010406624
+		 0.21123625 -0.1562728 0.20103164 -0.11684863 0.16015728 -0.034272846 0.14789702 -0.026703585
+		 0.13629754 -0.01806562 -0.15141606 -0.019497473 -0.15399478 -0.01096125 0.064386502
+		 0.041418377 0.097241417 0.0253038 -0.1620876 0.014512817 0.023258928 0.052745331
+		 0.031337328 0.042133752 0.039721489 0.031459048 0.14454199 -0.035952043 0.14137389
+		 -0.022585448 0.14944984 -0.048470076 0.15608998 -0.059900299 0.1642492 -0.070044667
+		 0.17368586 -0.078873947 0.18420519 -0.086346038 0.24339341 -0.11488701 0.21894456
+		 -0.10369578 0.26874617 -0.12556365 0.2952826 -0.13539776 0.32317054 -0.14398445 0.35238266
+		 -0.15093413 0.38267338 -0.15599039 0.44441724 -0.15770099 0.42864573 -0.15896371
+		 0.46000278 -0.15590397 0.47547388 -0.15389702 0.49094045 -0.151904 0.50646365 -0.15027145
+		 0.5221591 -0.1496053 0.23428796 0.0693978 0.24834529 0.082873799 0.21875156 0.056103107
+		 0.20248963 0.042906959 0.18607642 0.029752094 0.16996016 0.016617958 0.15448405 0.0035241884
+		 -0.046404362 0.035693083 -0.051930785 0.046044935 -0.04086221 0.025307428 -0.035338197
+		 0.014852266 -0.029882707 0.0042892857 -0.02455245 -0.0064273644 -0.019425437 -0.017353941
+		 0.031051852 -0.036154743 0.0081504844 -0.03195386 0.053736452 -0.040600773 0.07625474
+		 -0.045181748 0.098645315 -0.049814668 0.1209406 -0.054432672 0.14317121 -0.058978744
+		 0.18526699 -0.074966311 0.17487963 -0.068594255 0.19562449 -0.081221491 0.20594512
+		 -0.087370932 0.21621789 -0.093431734 0.22642924 -0.099424228 0.23656259 -0.10537163
+		 -0.03328586 0.12168537 -0.028778113 0.13302371 -0.037558082 0.11050431 -0.041627768
+		 0.099413671 -0.045498669 0.088389315 -0.049167991 0.077422179 -0.052627683 0.066506989
+		 -0.45242566 0.0406988 -0.45176652 0.044621963 -0.45311308 0.036798779 -0.45383686
+		 0.032906946 -0.45460147 0.029011089 -0.45540765 0.025100414 -0.45625407 0.021163434
+		 -0.44948059 0.0090412414 -0.4536173 0.013342526 -0.44537202 0.0047281212 -0.44128761
+		 0.00040197745 -0.43722221 -0.0039380137 -0.43316525 -0.0082910303 -0.42910478 -0.012655847
+		 -0.4041872 -0.026049376 -0.41485545 -0.021234442 -0.39358783 -0.030901305 -0.38303313
+		 -0.035786625 -0.37251329 -0.040705021 -0.36202505 -0.04566085 -0.35156882 -0.050660487
+		 -0.33407894 -0.065229267 -0.3378163 -0.060121149 -0.33040422 -0.07040292 -0.32678819
+		 -0.075642161 -0.3232342 -0.08094734 -0.31975114 -0.086321771 -0.31635374 -0.091767877
+		 -0.50243378 0.032439027 -0.50586987 0.033473287 -0.49906266 0.031290922 -0.4957518
+		 0.030045751 -0.492497 0.028721098 -0.48929092 0.027333293 -0.48612452 0.025897656
+		 -0.47521949 0.016908981 -0.47920564 0.020856831 -0.4712618 0.012953404 -0.46733665
+		 0.0089849895 -0.46345893 0.0049941582 -0.45965078 0.00096756406 -0.45594189 -0.0031082612
+		 -0.45391601 -0.013658311 -0.45328707 -0.0097376676 -0.45481336 -0.017566826 -0.45599952
+		 -0.021432009 -0.457479 -0.025219496 -0.45924056 -0.02890059 -0.46125653 -0.032453474
+		 -0.51231337 0.03206018 -0.51302874 0.030937437 -0.51156223 0.032928351 -0.51079941
+		 0.033536289 -0.51004845 0.033892129 -0.50932902 0.034014378 -0.50865579 0.03392664
+		 -0.48223689 0.046265993 -0.48091152 0.04608256 -0.49045038 0.028591696 -0.49149653
+		 0.029672239 -0.48044097 0.045563731 -0.48922077 0.027032796 0.17835988 -0.11967847
+		 0.17889084 -0.11911228 0.16102649 -0.055036318 0.160311 -0.056043636 0.18046488 -0.1183931
+		 0.16237618 -0.054079067 -0.13969962 -0.075899936 -0.13603996 -0.076113142 -0.0044342168
+		 -0.063788697 -0.0075075207 -0.063630268 -0.13317381 -0.076544374 -0.002739839 -0.064347252
+		 -0.23700921 0.054336723 -0.2366982 0.055420037 -0.2121316 -0.1088615 -0.36104733
+		 0.045760829 -0.082088038 -0.098576345 -0.21254407 -0.10788354;
+	setAttr ".uvtk[500:693]" -0.4555347 0.009032975 -0.45386976 0.0079769464 -0.44726196
+		 0.00095605664 -0.44865659 0.0017704344 -0.45181316 0.0064983633 -0.44549838 -0.00012036785
+		 0.056585927 0.051019121 0.056085084 0.052103039 0.016403403 0.062928073 0.016718742
+		 0.061621133 0.056252513 0.053116973 0.016770717 0.064239323 -0.48504502 0.028136585
+		 -0.48592412 0.028738651 -0.50293636 0.034175765 -0.50191307 0.033937018 -0.48626488
+		 0.029229496 -0.50322568 0.034310382 0.33789277 -0.10620659 0.34029984 -0.10711284
+		 0.38803995 -0.13019779 0.38574493 -0.12944189 0.34189618 -0.10807459 0.38962042 -0.13091365
+		 -0.42613748 -0.015858103 -0.42485198 -0.016762037 -0.36177915 -0.046962868 -0.36289361
+		 -0.045953359 -0.42289895 -0.017666359 -0.35966808 -0.047657486 -0.056091964 0.054000672
+		 -0.056039691 0.056018416 -0.16240291 0.022418063 -0.16139458 0.020324241 -0.05519402
+		 0.058015231 -0.16177265 0.024395738 -0.34372765 -0.054452803 -0.34183413 -0.055414584
+		 -0.25680384 -0.075661108 -0.25938961 -0.075070843 -0.34059328 -0.056411386 -0.25497359
+		 -0.076318949 -0.45667037 0.01650174 -0.45708144 0.017365858 -0.48029113 0.02664775
+		 -0.47972444 0.025973711 -0.4569357 0.01816918 -0.48030964 0.02714495 0.16055138 -0.062439293
+		 0.16419627 -0.062874421 0.28790486 -0.088677607 0.28518689 -0.087898336 0.16688605
+		 -0.063637897 0.28982854 -0.089597695 -0.45126903 0.04758561 -0.45128721 0.048297439
+		 -0.36585724 -0.081229717 -0.4813849 0.041426513 -0.3139596 -0.095793813 -0.365796
+		 -0.080003351 -0.024689481 0.14279297 -0.024412557 0.14400378 0.064904049 -0.09550117
+		 -0.13065092 0.093051352 0.24496026 -0.11032483 0.065202549 -0.094665632 -0.015384329
+		 -0.026704717 -0.013991221 -0.027963061 0.087159768 -0.021932531 0.085492805 -0.020779181
+		 -0.011452514 -0.028694291 0.089624122 -0.022968758 -0.48442495 0.025091622 -0.48293591
+		 0.024260078 -0.47183987 0.02155266 -0.47330981 0.022305075 -0.48125637 0.02285609
+		 -0.47015351 0.020356752 0.13997664 -0.01005643 0.14036562 -0.00906449 0.090067282
+		 0.037352163 0.09027721 0.03634556 0.14137723 -0.0081145708 0.090516046 0.038274363
+		 -0.45476961 -0.0044592898 -0.45339996 -0.0065214317 -0.43058088 -0.014576137 -0.43197191
+		 -0.012901604 -0.45313174 -0.0084350687 -0.43010721 -0.016092595 -0.50719571 0.033826564
+		 -0.5081476 0.033862684 -0.50569785 0.038261894 -0.50489926 0.038205151 -0.50848204
+		 0.033743922 -0.50577402 0.038154606 0.41031158 -0.15881267 0.41269851 -0.15913913
+		 0.41479278 -0.17712465 0.41261303 -0.17726317 0.41444075 -0.15931562 0.41635752 -0.17691138
+		 0.19444419 -0.09199515 0.19577076 -0.09247914 0.21487059 -0.1178805 0.21327956 -0.11793701
+		 0.19752909 -0.093483284 0.21690817 -0.11811975 0.25911155 0.095266096 0.25993899
+		 0.096393339 0.49609986 -0.18458608 0.14671187 0.13303742 0.53645921 -0.15056083 0.49530652
+		 -0.18418112 -0.51335323 0.030252371 -0.51369566 0.029861007 -0.48325169 -0.0054428857
+		 -0.5062983 0.029084001 -0.46239376 -0.034212735 -0.48150808 -0.0049258154 -0.40582809
+		 -0.029964384 -0.4086667 -0.026654478 -0.3828814 -0.038102504 0.14408101 -0.024973322
+		 0.088640645 0.1405867 0.04865595 0.15390371 -0.49249217 0.036728982 -0.50939971 0.03546245
+		 -0.39968136 -0.062522501 0.42387176 -0.1706585 0.14021052 -0.023008157 0.17164387
+		 -0.040118176 -0.24938534 -0.057693377 -0.26745379 -0.0010469351 -0.38022894 -0.04055332
+		 -0.26920086 -0.0051379595 -0.38632184 -0.0030775461 0.37378299 -0.1497412 -0.25265467
+		 -0.05580179 -0.14622328 -0.043768194 -0.46623927 0.0067241513 -0.49079785 0.049107376
+		 -0.46564594 0.033459309 -0.46744052 0.0098420409 0.41053843 -0.20583126 0.21797676
+		 -0.16150877 0.17495872 -0.041805942 -0.14170203 -0.04551911 0.45725834 -0.072158128
+		 0.35330987 0.045211632 -0.48353165 0.034630481 -0.49097121 0.048396949 -0.38550884
+		 -0.00055951811 -0.48088303 0.033266518 -0.43304434 -0.050347503 0.51949453 -0.10830618
+		 0.4604708 -0.074159414 0.41335356 -0.20531419 0.21522833 -0.16179606 0.41233075 -0.20589402
+		 0.45997822 -0.072455317 0.21621282 -0.16194013 -0.482833 0.033349995 -0.46415481
+		 0.032560054 -0.49130651 0.048937265 -0.46631482 0.0082976865 0.52011436 -0.10746159
+		 -0.25157583 -0.057036594 -0.1442568 -0.044969793 -0.26877677 -0.0030135009 -0.38629198
+		 -0.0018224809 -0.40682724 -0.028359558 -0.38119739 -0.039298829 0.14195897 -0.023834337
+		 0.17310359 -0.040759344 0.089092687 0.14171538 0.37438488 -0.1506528 -0.49282321
+		 0.036879156 -0.43367904 -0.051733669 -0.50628716 0.028094832 -0.50977087 0.035419594
+		 -0.46362132 -0.035415884 0.42445755 -0.17145273 0.14729802 0.13412961 0.35478306
+		 0.046384159 0.53733802 -0.15033546 -0.081401929 -0.099420227 -0.13017426 0.094223686
+		 0.04907655 0.15513854 0.24555184 -0.11128154 -0.39990488 -0.063843101 -0.4815394
+		 0.04176778 -0.36078453 0.04675873 -0.31382513 -0.096970409;
+createNode polyPlanarProj -n "polyPlanarProj14";
+	rename -uid "3851CDA7-4B21-1B52-9692-2790ED0ACF94";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:641]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".ws" yes;
+	setAttr ".pc" -type "double3" 2.5592864751815796 1.8561574220657349 4.8987083435058594 ;
+	setAttr ".ro" -type "double3" 0 90 0 ;
+	setAttr ".ps" -type "double2" 2.5677907466888428 2.5677907466888428 ;
+	setAttr ".cam" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+createNode polyMapCut -n "polyMapCut125";
+	rename -uid "7ADBD2EA-4882-DAD0-89DD-77B539B73952";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 11 "e[872]" "e[950]" "e[1032]" "e[1081]" "e[1088]" "e[1131]" "e[1281]" "e[1284]" "e[1287:1288]" "e[1301:1304]" "e[1313:1314]";
+createNode polyTweakUV -n "polyTweakUV218";
+	rename -uid "2354EDF6-43AD-843B-8A6A-7D9B39B048D5";
+	setAttr ".uopa" yes;
+	setAttr -s 694 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" -0.39502388 0.031295374 -0.3889977
+		 0.028551772 -0.28805271 0.020036038 -0.29456308 0.021607127 0.00022932328 -0.038624711
+		 -0.0028239284 -0.030472672 -0.12229587 -0.048604377 -0.11916532 -0.05618209 -0.33975101
+		 0.0098654777 -0.32681307 0.0068554133 -0.22214296 0.0084675215 -0.23569658 0.010368969
+		 -0.22112527 -0.070352256 -0.22466502 -0.076346695 -0.12673834 -0.076333053 -0.12206115
+		 -0.069477983 -0.45279419 0.047547787 -0.45519695 0.050868005 -0.47629142 0.056823432
+		 -0.47435394 0.05319348 -0.15147761 0.033980366 -0.15926859 0.034595545 -0.26158759
+		 0.013927456 -0.25485027 0.012450483 -0.0004890915 0.076780193 0.0080807414 0.068288684
+		 0.02813857 0.081482582 0.022385171 0.096126556 0.22709629 -0.054525822 0.23716 -0.062701732
+		 0.29270536 -0.10714962 0.27770358 -0.099076882 -0.24421027 -0.01795632 -0.24021478
+		 -0.024968777 -0.13421896 -0.017842658 -0.13697121 -0.0099785365 -0.37212062 -0.0010744929
+		 -0.37655351 0.0013133287 -0.40437847 0.0084152222 -0.39984488 0.006703347 -0.41364229
+		 0.020836383 -0.42014319 0.024308354 -0.44584802 0.028933346 -0.43996134 0.025330365
+		 -0.035048284 0.020729896 -0.050729491 0.022449818 -0.16723831 0.0010562502 -0.15330759
+		 -0.00066656247 0.10086327 0.01081269 0.12024572 0.0023297109 0.14194806 -0.024172097
+		 0.11931088 -0.011532873 -0.36339837 -0.022201121 -0.36259043 -0.019349962 -0.3892425
+		 -0.0065683424 -0.38981003 -0.0087764263 -0.044268109 -0.099987566 -0.037641801 -0.092147887
+		 -0.14542821 -0.10297018 -0.15012732 -0.10947335 0.26686102 -0.12158348 0.26353413
+		 -0.13011257 0.34764642 -0.16631384 0.34909433 -0.15897782 -0.48086807 0.038964242
+		 -0.48299441 0.039666533 -0.45758176 0.036772639 -0.45738694 0.038340926 -0.45756558
+		 0.054148018 -0.45010531 0.049469948 -0.45378059 0.053069621 0.40212828 -0.18298709
+		 0.41752559 -0.18368495 0.43148655 -0.20316839 0.41900712 -0.20159256 0.24722961 -0.071023434
+		 0.20045656 -0.030551735 0.20709187 -0.038520489 -0.45954758 0.032594323 -0.4637627
+		 0.033585012 -0.44991225 0.043656915 -0.4469395 0.043548316 -0.42666191 0.027737617
+		 -0.40173724 0.020761609 -0.41039109 0.024445653 -0.42911232 0.012676895 -0.42773965
+		 0.014476299 -0.4356035 0.035995066 -0.43897787 0.035730779 -0.36179781 -0.016445398
+		 -0.33769032 -0.033368468 -0.33566976 -0.029407561 -0.47298035 0.036215752 -0.47485852
+		 0.036943823 -0.45654735 0.042200655 -0.45604971 0.043153644 -0.37067649 0.020314887
+		 -0.3644771 0.017571285 -0.26827359 0.01542687 0.1920404 -0.016842976 0.18242277 -0.030609623
+		 0.22180122 -0.10707022 0.23754984 -0.10113861 0.016750479 0.060062524 -0.008725022
+		 0.064417005 0.0004376974 0.060077962 0.24583763 0.036188737 0.229963 0.022855416
+		 0.29490429 -0.086513117 0.31700391 -0.083807126 -0.1824086 0.036478277 -0.19005719
+		 0.03705683 -0.28150335 0.018482324 0.34370309 -0.16655841 0.35773975 -0.17284939
+		 0.38312644 -0.19633138 0.37195057 -0.19438851 -0.011594597 -0.0057708994 -0.014346901
+		 0.0025412999 -0.13135955 -0.025626218 -0.43391192 0.02361238 -0.43591735 0.024670213
+		 -0.43121687 0.040825963 -0.43067557 0.040161759 -0.3810313 0.0036938488 -0.34808424
+		 -0.0060788691 -0.35291559 -0.0029238164 -0.42651024 0.018337667 -0.42832884 0.019779354
+		 -0.42989498 0.037853837 -0.42990121 0.037008137 -0.22833075 -0.04535896 -0.22444227
+		 -0.051973887 -0.12538251 -0.040994827 -0.44359124 0.027647734 -0.44741455 0.029059052
+		 -0.43825856 0.042805046 -0.43543899 0.042467147 -0.28761497 -0.0022178777 -0.27440193
+		 -0.0052482374 -0.18108061 0.0028481744 0.2622847 -0.12459584 0.28385323 -0.13650891
+		 0.31970435 -0.17481279 0.29877871 -0.16567457 0.13954906 -0.0061270632 0.10110464
+		 0.02295595 0.11959835 0.017058663 0.18516918 -0.073575035 0.20247132 -0.086996093
+		 0.23638517 -0.13771753 0.21589786 -0.12868167 -0.097812749 0.028244372 -0.11353363
+		 0.030349966 -0.20852593 0.0065699778 -0.43408892 0.0051056445 -0.43296131 0.0070538521
+		 -0.4494558 0.034553796 -0.45305225 0.034006864 -0.23535737 -0.0942652 -0.23893233
+		 -0.10021258 -0.14074394 -0.096410997 0.42612988 -0.14707841 0.42224711 -0.13783768
+		 0.36695594 -0.12705703 0.38021833 -0.14197913 0.26040885 -0.13855354 0.20231551 -0.095629305
+		 0.19636685 -0.10436797 0.44480115 -0.17553273 0.44014317 -0.16983882 0.42444068 -0.18181098
+		 0.44056708 -0.19415462 -0.017907683 -0.068715699 -0.011333648 -0.06094075 -0.13140544
+		 -0.083100624 -0.46219271 0.060617805 -0.45989799 0.05739519 -0.45748663 0.056653053
+		 -0.46123487 0.060208797 0.26760048 -0.087943897 0.25735983 -0.079449892 0.21376476
+		 -0.04660001 0.22047928 -0.054790135 -0.43975553 0.034494787 -0.43319917 0.031130552
+		 -0.41900718 0.02814436 -0.42757645 0.03185305 -0.36026016 -0.010463119 -0.36102116
+		 -0.013484627 -0.33360404 -0.025468767 -0.33148062 -0.021545947 -0.47680032 0.037627995
+		 -0.47880349 0.038293183 -0.45717025 0.039766073 -0.45690194 0.041056156 -0.47243875
+		 0.049579382 -0.45036098 0.044179559 0.034388423 0.04425358 0.025519099 0.052061908
+		 0.0094431881 0.055738322 0.018303955 0.051397555 0.21584624 0.0096721202 0.20322412
+		 -0.0034926087 0.25505263 -0.095539287 0.27420551 -0.090555027 0.016812081 0.11108232
+		 -0.0089532482 0.085583918 0.37222773 -0.177542 0.3870334 -0.18089956 0.40675443 -0.19992363
+		 0.39476794 -0.19817066 0.26286489 -0.090830103 0.21697873 -0.046544582 -0.39017025
+		 0.008402735 -0.38556594 0.0060595572 -0.35774425 0.0002746582 -0.36256033 0.0035090744
+		 -0.43014416 0.021147341 -0.43199489 0.022430837 -0.43025786 0.039436638 -0.42999783
+		 0.038663059 -0.39534757 0.0049411058 -0.36771885 -0.0034619272 -0.45135966 0.030347586
+		 -0.45540884 0.031521559 -0.44400287 0.0433532 -0.44111058 0.043102711 -0.4340992
+		 0.021681696 -0.40715811 0.01731658 0.17772084 -0.023181375 0.15872744 -0.01461171
+		 0.13801078 0.011247627 0.15634665 0.005502753 0.22125894 -0.099939778 0.24122232
+		 -0.11246313 0.27800041 -0.15634823 0.25716954 -0.14698437 0.096885763 0.001131013
+		 0.0814448 0.019368464 -0.43174562 0.0089654326 -0.43045527 0.010839701 -0.44240382
+		 0.035396665 -0.44589555 0.035001606 -0.390385 -0.010979533 -0.36422005 -0.025001884
+		 0.25494209 -0.15508799 0.25752977 -0.14688589 0.19046479 -0.11329171 0.18460566 -0.12240712;
+	setAttr ".uvtk[250:499]" 0.43500966 -0.16306911 0.43048829 -0.15549292 0.39427656
+		 -0.15584528 0.40912849 -0.16895103 0.35069782 -0.15142585 0.27034956 -0.11298525
+		 -0.45780283 0.035038382 -0.48518357 0.04042542 -0.48219082 0.067807227 -0.48021385
+		 0.064130485 -0.47824606 0.06046927 -0.3829335 0.025805965 -0.37682742 0.023060217
+		 -0.27491117 0.016945716 0.44418341 -0.2046575 0.43321925 -0.18265569 0.33908492 -0.12956508
+		 0.32336289 -0.12246121 0.30791277 -0.1149682 -0.0058212075 -0.022278849 -0.0087488974
+		 -0.01404465 -0.12840894 -0.033339627 -0.4528546 0.043547064 -0.46804965 0.034526825
+		 -0.46356955 0.039470375 -0.45765966 0.03600347 -0.45175037 0.032490909 -0.31381446
+		 0.0038369149 -0.30075082 0.00081169233 -0.19484112 0.0046916567 -0.43226421 0.036189735
+		 -0.42636237 0.016233414 -0.3876214 1.3500452e-05 -0.38814443 -0.0021653771 -0.38868591
+		 -0.0043619871 -0.22821952 -0.082331359 -0.23178507 -0.088304736 -0.13607165 -0.089790441
+		 -0.44789872 0.040752739 -0.47055191 0.045981348 -0.35822475 0.014831111 -0.4391757
+		 0.03868705 -0.44281006 0.042266399 -0.44645146 0.045865357 0.20799178 -0.11314192
+		 0.17478351 -0.045059815 0.046706766 0.039394494 0.040293783 0.053120725 0.034103632
+		 0.067148261 -0.16701749 0.035230484 -0.17472954 0.03586423 -0.017302427 0.094756067
+		 0.011367762 0.12635362 -0.19767573 0.037587103 -0.037367143 0.077299535 -0.027601007
+		 0.073050439 -0.018063251 0.068746984 0.20658869 -0.038830098 0.24814042 -0.082497254
+		 -0.016996596 0.010892089 0.18076357 -0.0073559936 0.18724498 -0.0149465 0.19384593
+		 -0.022692535 -0.43186361 0.04142192 -0.43802613 0.025577784 -0.4181962 0.013171077
+		 -0.41355515 0.011657625 -0.40894878 0.01006943 -0.23622784 -0.031866256 -0.23226257
+		 -0.038659547 -0.36333427 -0.0058393776 -0.39088663 0.0031355023 -0.22060868 -0.058512397
+		 -0.33365446 -0.015193403 -0.33844647 -0.012222737 -0.34325841 -0.0091816187 -0.40068889
+		 0.013743609 -0.42827025 0.01798588 -0.26110503 -0.008275602 -0.37562147 0.0098739862
+		 -0.38434654 0.013466328 -0.39305347 0.017098963 0.34051687 -0.18369472 0.30659992
+		 -0.14796712 0.21083325 -0.062034592 0.1877479 -0.04940556 0.16477138 -0.036791533
+		 -0.066415586 0.024282273 -0.08210852 0.026217397 0.062022589 0.028042607 0.074687742
+		 0.013816599 -0.12927905 0.0325188 0.045148902 0.041332476 0.063877665 0.035076674
+		 0.082530096 0.028956529 -0.36505422 -0.027755111 -0.39096445 -0.013171881 -0.24250528
+		 -0.10614599 -0.3436026 -0.045465201 -0.34164426 -0.041387171 -0.33967763 -0.037358612
+		 0.35455078 -0.11019625 0.41911179 -0.12764032 0.34414667 -0.18749435 0.34518331 -0.18051662
+		 0.34634537 -0.17347617 -0.031048577 -0.084321737 -0.024475049 -0.076510198 0.27395755
+		 -0.10433762 0.35246617 -0.1436273 -0.004738668 -0.053191073 0.22045109 -0.070518717
+		 0.2143603 -0.078702182 0.20831388 -0.087073952 0.43005818 -0.16912776 0.43065649
+		 -0.16797775 0.4296456 -0.16955805 0.42944032 -0.16946971 0.42950112 -0.16908908 0.42989856
+		 -0.16864073 0.43072158 -0.16837323 0.14772524 0.082330346 0.151711 0.10088456 0.14400686
+		 0.06428355 0.14077863 0.046610087 0.13824476 0.029201418 0.13658771 0.011989489 0.13594964
+		 -0.0050458759 0.17382623 -0.050661817 0.1545902 -0.03604807 0.19388133 -0.064882532
+		 0.21473092 -0.07871075 0.23634881 -0.092142716 0.25872937 -0.10517515 0.28186494
+		 -0.11778177 0.33427292 -0.14494826 0.31951386 -0.13761355 0.34951454 -0.15130641
+		 0.36521822 -0.15661253 0.38136178 -0.16080476 0.3979283 -0.16381863 0.41490382 -0.1655747
+		 0.11526745 -0.054550026 0.12227949 -0.045968898 0.10821944 -0.063222557 0.10111659
+		 -0.071998522 0.093931027 -0.080888927 0.086633258 -0.089906812 0.079187803 -0.099067152
+		 -0.091802992 0.062171843 -0.10102765 0.062966198 -0.082733907 0.061219271 -0.073813483
+		 0.060160067 -0.065035202 0.059038993 -0.056395687 0.057893422 -0.047893621 0.056754138
+		 -0.0054992829 0.049350079 -0.022868875 0.052934881 0.011872048 0.045869734 0.029244862
+		 0.042501267 0.046622716 0.039249297 0.064007066 0.036119077 0.081403293 0.033115622
+		 0.10582419 0.013503455 0.10214254 0.021985583 0.10963466 0.0049899779 0.11356767
+		 -0.0035598315 0.11761599 -0.012152229 0.1217716 -0.020791747 0.1260262 -0.02948568
+		 -0.32088059 -0.0091774166 -0.3256622 -0.0044566393 -0.31611544 -0.01388666 -0.31136599
+		 -0.018590868 -0.30663484 -0.023297787 -0.30192339 -0.028017044 -0.29723376 -0.032760892
+		 -0.29791954 -0.046741311 -0.29546756 -0.041853163 -0.30038676 -0.051639084 -0.30286673
+		 -0.056547169 -0.30535775 -0.061466787 -0.30785885 -0.066398412 -0.31037006 -0.071343452
+		 -0.44203541 0.048211157 -0.44687307 0.051558554 -0.43721148 0.044845879 -0.4323976
+		 0.04146558 -0.42759091 0.038073421 -0.42278644 0.034672111 -0.41798037 0.031263828
+		 -0.39280033 0.021198541 -0.4032706 0.024751335 -0.38233322 0.017638296 -0.37186277
+		 0.014071614 -0.36138585 0.010499895 -0.35090011 0.0069231093 -0.340404 0.0033408105
+		 -0.40806833 0.0046357214 -0.40757075 0.0063663125 -0.40857345 0.0028993487 -0.40908229
+		 0.0011612475 -0.40959132 -0.0005736351 -0.41009805 -0.0023006797 -0.41060001 -0.0040157437
+		 -0.48094758 0.054418355 -0.48254928 0.057333589 -0.47928974 0.051544696 -0.47758099
+		 0.048705697 -0.4758276 0.045894265 -0.47403535 0.043101251 -0.47221103 0.040316373
+		 -0.46195221 0.032827288 -0.4667432 0.035563678 -0.45717648 0.030100018 -0.45242599
+		 0.027372152 -0.44771171 0.024632663 -0.44304395 0.021870315 -0.43843451 0.019075781
+		 -0.42702875 0.014524937 -0.43062699 0.015598446 -0.42348039 0.013379455 -0.41997391
+		 0.012176037 -0.41650307 0.010927349 -0.41306144 0.0096436143 -0.4096472 0.0083332658
+		 -0.45421079 0.033877701 -0.45677331 0.033926338 -0.48671231 0.041324109 -0.4345654
+		 0.004248023 -0.45755339 0.03453353 -0.48612055 0.040875405 0.45586437 -0.20523518
+		 0.45648211 -0.20583868 0.44828182 -0.1793941 0.44821984 -0.17918733 0.456083 -0.20599043
+		 0.44761533 -0.1797128 -0.25030497 0.011485096 -0.24774319 0.011600461 -0.14385411
+		 0.0337989 -0.14593324 0.033551808 -0.24387166 0.011518952 -0.14104703 0.033593204
+		 -0.13906053 -0.00369877 -0.14031222 -0.0025538839 -0.24863908 -0.011324707 -0.24732062
+		 -0.012409095 -0.14277866 -0.0019062199 -0.25088003 -0.010579947;
+	setAttr ".uvtk[500:693]" -0.36556137 -0.029393286 -0.36580744 -0.030427694
+		 -0.46442279 0.063407749 -0.34497407 -0.048352391 -0.46342221 0.062515616 -0.46396855
+		 0.06273973 0.27711302 -0.09689717 0.27728111 -0.096083626 0.22633174 -0.062831104
+		 0.22562763 -0.063787848 0.27666503 -0.095331654 0.22621778 -0.061888065 -0.35981506
+		 -0.0086578727 -0.35988241 -0.0078713 -0.38745466 0.0016853511 -0.38735995 0.0011456311
+		 -0.3608619 -0.0071567893 -0.38848493 0.0021386743 0.042220019 0.0375176 0.043477677
+		 0.036633961 0.053538889 0.026224319 0.052575499 0.027416173 0.045364223 0.03564667
+		 0.055236071 0.025047306 -0.31221208 -0.074965477 -0.31269643 -0.075979501 -0.40020263
+		 0.034042463 -0.2452375 -0.11067692 -0.45050293 0.054050267 -0.3997016 0.03343077
+		 0.12761979 -0.039471634 0.12906602 -0.037890859 0.0022635106 -0.046209939 0.0018464271
+		 -0.048252054 0.12940267 -0.036324181 0.0024264101 -0.044379182 -0.41435984 0.028698117
+		 -0.41299531 0.02804479 -0.35170805 0.012446329 -0.35354427 0.012808338 -0.41096824
+		 0.027351707 -0.34906599 0.01202397 -0.2936734 -0.038266305 -0.29332584 -0.037283186
+		 -0.32969269 -0.0179649 -0.32996717 -0.018816084 -0.2937263 -0.03634626 -0.33029145
+		 -0.017261773 -0.041319109 0.05587646 -0.039243199 0.055988993 0.027151611 0.047324412
+		 0.025682773 0.047771387 -0.036211528 0.055754032 0.029319726 0.046694331 -0.32925484
+		 -0.00091528893 -0.33065894 -5.5193901e-05 -0.36751956 0.0066183507 -0.36613721 0.0059028566
+		 -0.33272722 0.0007160306 -0.36949417 0.0073909163 0.099130712 0.029158022 0.098022573
+		 0.030093279 -0.019930456 0.018961336 -0.019123826 0.017889645 0.095956974 0.030697431
+		 -0.021567021 0.019630816 0.072827034 -0.10683301 0.072223119 -0.10793078 -0.046645202
+		 0.081344426 0.17959613 -0.1303775 -0.10895995 0.063480765 -0.04605303 0.080898404
+		 -0.41087517 -0.0049468875 -0.41120055 -0.0058356822 -0.48375949 0.071049392 -0.39132398
+		 -0.014528781 -0.48334858 0.058817744 -0.48345092 0.070149809 0.43132287 -0.16611734
+		 0.43127531 -0.16603461 0.35414249 -0.13596101 0.35418302 -0.13653453 0.43042308 -0.16604713
+		 0.35325867 -0.13548429 -0.47160208 0.039445937 -0.47035676 0.037919044 -0.46855843
+		 0.042696238 -0.46953449 0.044026762 -0.46835425 0.03644082 -0.46694934 0.041448861
+		 -0.40736654 0.00702703 -0.40733439 0.0074286163 -0.42560133 0.017361343 -0.42604375
+		 0.016610801 -0.40812466 0.007738471 -0.42622823 0.018087298 0.13610235 -0.019939974
+		 0.13678566 -0.021386638 0.1704592 -0.059968963 0.17024426 -0.058915451 0.13813819
+		 -0.022717491 0.17136745 -0.061044708 0.43199247 -0.16846192 0.43207759 -0.16877908
+		 0.26381868 0.049446076 0.4171229 -0.11735399 0.15584882 0.11798858 0.26220578 0.048450857
+		 0.30662018 -0.13026358 0.3051551 -0.12956549 0.23344019 -0.0742874 0.23496118 -0.07502006
+		 0.30322152 -0.12869383 0.23150378 -0.073340222 -0.4326964 0.016214758 -0.43424308
+		 0.016721129 -0.44033611 0.026383191 -0.43897244 0.025923491 -0.43609166 0.017650694
+		 -0.44211096 0.027046263 -0.44341689 0.036359757 -0.44674578 0.038790584 -0.43657067
+		 0.036162049 -0.024523985 0.10319304 0.19727713 -0.032352563 0.17512462 -0.00082773715
+		 -0.39304182 0.0098110437 -0.42115024 0.014091671 -0.39685962 0.011595219 0.19402021
+		 -0.030759152 0.25297409 -0.16207294 0.34330446 -0.19374834 -0.29969832 0.022866424
+		 -0.11705216 -0.061212488 -0.43341359 0.034391493 -0.1192071 -0.065291949 -0.21856532
+		 -0.065994769 0.17202923 0.00062882155 -0.15367128 -0.11433233 -0.050714053 -0.10620782
+		 -0.46867278 0.034653336 -0.43211523 0.036203861 -0.45592341 0.043237418 -0.47255081
+		 0.03604269 0.19744755 -0.11908817 0.33868521 -0.087407723 0.0065429453 0.14032817
+		 -0.20397791 0.037990239 0.36208802 -0.19254404 0.33160061 -0.15906502 -0.43211177
+		 0.041705102 -0.42983106 0.036894888 -0.21781358 -0.063313968 -0.43451825 0.042353183
+		 -0.42465878 0.015658885 0.32842141 -0.15772416 0.35938126 -0.1916337 0.19837122 -0.12037303
+		 0.34198314 -0.089829341 0.19737048 -0.11969842 0.36091751 -0.19221449 0.34098428
+		 -0.088078156 -0.43289146 0.042182267 -0.45489931 0.043486655 -0.43031064 0.036433399
+		 -0.47109491 0.035376757 0.33029622 -0.15841545 -0.15423436 -0.1154338 -0.20476487
+		 0.038350012 -0.11751284 -0.063173003 -0.21779534 -0.06466198 -0.44540206 0.037556082
+		 -0.43533465 0.035312951 0.25266081 -0.16301535 0.0064083878 0.14143181 0.1958856
+		 -0.031613287 0.17393866 -6.2711537e-05 -0.39478114 0.010583282 -0.42280823 0.014692545
+		 0.41714412 -0.11671211 0.34315163 -0.19451584 0.15605046 0.11951911 -0.46388328 0.063429385
+		 -0.3915827 -0.015377581 -0.43523696 0.0031905472 -0.48374507 0.059706479 -0.024973076
+		 0.1038996 0.17909986 -0.13140506 -0.050602235 -0.10738301 -0.10957751 0.063841283
+		 -0.30017343 0.023430895 -0.24568012 -0.1116663 -0.34549329 -0.04938823 -0.45097649
+		 0.054677874;
+createNode polyPlanarProj -n "polyPlanarProj15";
+	rename -uid "DB37ADC4-4D49-1C46-422D-D59EA65C3B3E";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:641]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".ws" yes;
+	setAttr ".pc" -type "double3" 2.6798365116119385 1.8561574220657349 2.1922538280487061 ;
+	setAttr ".ro" -type "double3" 0 90 0 ;
+	setAttr ".ps" -type "double2" 2.5677907466888428 2.5677907466888428 ;
+	setAttr ".cam" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+createNode polyMapCut -n "polyMapCut126";
+	rename -uid "37817FFD-4CBD-B4B7-7105-69901DEDD84D";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 9 "e[929]" "e[1067]" "e[1074]" "e[1142]" "e[1149]" "e[1280]" "e[1285:1286]" "e[1297:1300]" "e[1315:1318]";
+createNode polyTweakUV -n "polyTweakUV219";
+	rename -uid "3A985EB8-4A92-0CB7-63E1-6AA20742901E";
+	setAttr ".uopa" yes;
+	setAttr -s 694 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" -0.10583499 -0.049673431 -0.10680285
+		 -0.053143345 -0.083596677 -0.062751934 -0.08400771 -0.060456447 -0.090345174 0.026303604
+		 -0.10273197 0.03498143 -0.11650504 0.0088898055 -0.10621837 0.0016982672 -0.10748473
+		 -0.078357235 -0.10139683 -0.08242555 -0.068203352 -0.081779659 -0.075552851 -0.07883513
+		 -0.12187751 -0.0069028027 -0.11926164 -0.012541462 -0.093686789 -0.017944742 -0.095496327
+		 -0.011220237 -0.24006613 -0.010250565 -0.23770072 -0.0056601968 -0.30039391 0.0096228756
+		 -0.30392829 0.0050421096 -0.057283472 -0.063049182 -0.058370937 -0.060447477 -0.082345635
+		 -0.07233566 -0.082095772 -0.074789107 0.073280938 -0.0647543 0.072411425 -0.075226888
+		 0.18067323 -0.096280485 0.18465017 -0.08481428 -0.10869081 0.098661453 -0.087200552
+		 0.08776845 0.034507174 0.075430647 0.011085107 0.087382093 -0.19884925 0.041278839
+		 -0.18819545 0.03484688 -0.15653773 0.038084865 -0.16614468 0.04557395 -0.28465882
+		 0.038049936 -0.2936829 0.039403886 -0.35167569 0.043449022 -0.34229419 0.042914398
+		 -0.24183811 -0.04562708 -0.24276094 -0.041171424 -0.31494692 -0.026139461 -0.31520128
+		 -0.030823998 0.0056652585 -0.092380166 -0.0031480636 -0.088441432 -0.039075837 -0.093526125
+		 -0.031815428 -0.096360683 0.10694955 -0.13492194 0.11831521 -0.14293432 0.22867642
+		 -0.1612424 0.2138568 -0.15471992 -0.23956256 0.020447532 -0.24332182 0.023187013
+		 -0.30069017 0.034610458 -0.29713216 0.03283114 -0.066716515 -0.039251439 -0.068298541
+		 -0.030843906 -0.086999446 -0.044868667 -0.085536867 -0.051663451 0.027187783 0.013261572
+		 0.036750156 0.0034939223 0.16070221 -0.015428532 0.15193979 -0.0052339938 -0.42477193
+		 0.029694233 -0.42259365 0.032186393 -0.44781387 0.052290443 -0.45104685 0.050168756
+		 -0.23540746 -0.0010887343 -0.20398773 -0.01542034 -0.20121701 -0.010388751 0.31945473
+		 -0.026156414 0.32963133 -0.037966538 0.38817745 -0.10551342 0.38200617 -0.097953886
+		 -0.065457486 0.076781407 -0.13187726 0.099813491 -0.11245389 0.088664159 -0.44196808
+		 0.010813568 -0.44018182 0.012953851 -0.46727166 0.041107152 -0.46960777 0.041432355
+		 -0.24388941 -0.036709126 -0.20588531 -0.055686109 -0.2082281 -0.050461344 -0.42529514
+		 0.045488186 -0.4273158 0.046602137 -0.44745776 0.057928566 -0.44619852 0.057502422
+		 -0.24708445 0.025897445 -0.20718919 0.017259758 -0.21088739 0.020630429 -0.43479231
+		 0.019413892 -0.4320108 0.022072677 -0.45912421 0.044579837 -0.46138608 0.04296032
+		 -0.10987696 -0.06397225 -0.11092189 -0.067678764 -0.08261475 -0.069896579 0.33591425
+		 -0.17214885 0.32847387 -0.18004927 0.35060781 -0.19911119 0.36729825 -0.19061908
+		 0.072037585 -0.085030466 0.014774221 -0.061685979 0.016501505 -0.069675997 0.38586223
+		 -0.13310772 0.37188351 -0.14270759 0.41548002 -0.16624519 0.42769778 -0.15953627
+		 -0.061756451 -0.053238213 -0.062961034 -0.051130772 -0.083232909 -0.065095961 0.28317207
+		 0.021403313 0.29270631 0.0085163191 0.37479264 -0.084577128 0.37600911 -0.083010778
+		 -0.13954665 0.061394032 -0.15166689 0.070333257 -0.14674224 0.030691423 -0.45959935
+		 0.044765182 -0.4652715 0.043177344 -0.47405359 0.047940377 -0.47027931 0.05028737
+		 -0.30271471 0.040590882 -0.26488519 0.038989991 -0.27599889 0.041139193 -0.43632767
+		 0.047798581 -0.44215947 0.047561713 -0.45812583 0.056158546 -0.45378897 0.057525728
+		 -0.1558875 0.016222009 -0.14510737 0.010162126 -0.12670191 0.01611002 -0.45150998
+		 0.0047846176 -0.44892555 0.006001655 -0.47663862 0.04267383 -0.47904769 0.043035839
+		 -0.083185524 -0.094815895 -0.077119201 -0.098979965 -0.046330612 -0.090629339 0.39119941
+		 -0.14521337 0.40528202 -0.13551879 0.36984432 -0.12402406 0.36324674 -0.14235175
+		 0.12948154 -0.15095901 0.068331718 -0.12317105 0.079930484 -0.13092911 0.33703798
+		 -0.1790593 0.35109299 -0.17143559 0.33846235 -0.18990526 0.3304196 -0.20334551 -0.030016679
+		 -0.076429427 -0.039111514 -0.072356522 -0.0608855 -0.084737599 -0.41875416 0.039325126
+		 -0.42016414 0.041083463 -0.44259468 0.055991087 -0.44148293 0.055385355 -0.11163571
+		 -0.029498778 -0.1091927 -0.035191018 -0.08855918 -0.038110245 0.3688072 -0.11457905
+		 0.37705833 -0.1204994 0.42894059 -0.15785101 0.42478979 -0.15280035 0.046828289 -0.0057579763
+		 -0.025278497 0.014809445 -0.017386962 0.004450934 0.35246408 -0.075692281 0.35340858
+		 -0.087506622 0.41364866 -0.13621712 0.41068667 -0.13080692 -0.073818713 -0.0059438832
+		 -0.075803071 0.0023046848 -0.091917127 -0.024660014 -0.23099311 0.0080281608 -0.23317619
+		 0.0034703654 -0.19840597 -0.0053687301 -0.19552593 -0.00034752814 -0.021014411 0.054775897
+		 -0.043413628 0.065761581 -0.092819005 0.077500239 -0.072950512 0.066328302 -0.24671276
+		 -0.027783774 -0.24521096 -0.032245718 -0.21063133 -0.045293324 -0.2130688 -0.040181361
+		 -0.25463313 0.031216621 -0.25085396 0.028574675 -0.2145613 0.024013015 -0.2182108
+		 0.027392894 -0.42944852 0.024659071 -0.4270488 0.02719197 -0.45397791 0.048179004
+		 -0.45666033 0.04631767 -0.30757374 0.00042555155 -0.24251451 -0.014866494 0.072399385
+		 -0.10289863 0.072063752 -0.094230384 0.018189628 -0.077364936 0.019830961 -0.084791839
+		 0.35836768 -0.15270224 0.34611714 -0.1627036 0.38430542 -0.182206 0.40070337 -0.1740112
+		 0.18948381 -0.072615191 0.074758537 -0.053544633 0.30147094 -0.0032944526 0.31021982
+		 -0.014703799 0.37781143 -0.092028826 0.37541592 -0.087599561 -0.01231443 0.099296331
+		 -0.12996526 0.10939741 -0.32080624 0.04236073 -0.31175569 0.041586675 -0.28719702
+		 0.043210857 -0.29848668 0.045153566 -0.44800907 0.046979405 -0.45383498 0.046043701
+		 -0.46637905 0.05247644 -0.46232912 0.054454897 -0.3329882 0.042204238 -0.27564147
+		 0.036548734 -0.44643143 0.007372383 -0.44408464 0.0089593269 -0.47193688 0.04183415
+		 -0.4742749 0.042260144 -0.31567279 -0.035548713 -0.24113213 -0.050068758 0.1509078
+		 -0.16742405 0.14037441 -0.15908909 0.091376126 -0.13866487 0.10265671 -0.14642775
+		 0.36454523 -0.16294208 0.37778318 -0.15407851 0.35496485 -0.15939692 0.346699 -0.17526862
+		 0.19908796 -0.14814815 0.0954566 -0.12683958 -0.42172036 0.042708732 -0.4234294 0.044183619
+		 -0.44495663 0.057041261 -0.44374785 0.056542967 -0.29363087 0.031006522 -0.23580156
+		 0.017682772 0.068724215 -0.022219587 0.057466753 -0.014379133 -0.0091529097 -0.0059285052
+		 -0.00057403883 -0.016334403;
+	setAttr ".uvtk[250:499]" 0.35652751 -0.098050565 0.36200845 -0.10702077 0.42077136
+		 -0.14738658 0.41671753 -0.14172399 0.14391159 0.0057349354 0.018099744 0.023451872
+		 -0.44420573 0.054534201 -0.42051187 0.034681801 -0.29032075 0.023183348 -0.29360077
+		 0.018691335 -0.29695511 0.014171842 -0.10780945 -0.056695186 -0.1088365 -0.0603076
+		 -0.082908243 -0.067480445 0.39669579 -0.11479726 0.34123605 -0.050313823 0.10598135
+		 0.04008019 0.081844039 0.051690403 0.05805476 0.063505203 -0.11507131 0.043719679
+		 -0.12734662 0.052522779 -0.13678856 0.023372367 -0.46493936 0.041034225 -0.43881452
+		 0.015347186 -0.31530911 -0.012441359 -0.3150214 -0.016939752 -0.31489381 -0.02150806
+		 -0.095318764 -0.086528972 -0.089249939 -0.090661541 -0.053596836 -0.087693274 -0.44872338
+		 0.058313761 -0.42948639 0.047501363 -0.31173512 0.039535679 -0.3079879 0.037978388
+		 -0.30430704 0.036331393 -0.11667837 -0.018182687 -0.11413391 -0.023832761 -0.090203017
+		 -0.031377934 -0.24505635 -0.019514792 -0.31134957 -0.0042310022 -0.11196283 -0.071417138
+		 -0.21225928 -0.030644082 -0.2094921 -0.025545232 -0.20673971 -0.020471029 0.33505189
+		 -0.20763788 0.32421947 -0.18482959 0.17264526 -0.12613142 0.17482524 -0.11691651
+		 0.17744641 -0.10698095 -0.059472281 -0.057926171 -0.06059726 -0.055513255 0.076977253
+		 -0.04151725 0.19523834 -0.05972933 -0.064221285 -0.049219627 0.0094215432 -0.035630159
+		 0.011225657 -0.04468935 0.013013798 -0.053365488 -0.15032829 0.12029803 -0.035740126
+		 0.11115015 -0.1637127 0.079334989 -0.18908329 0.13315782 -0.17051096 0.12174875 -0.15116997
+		 0.11089283 -0.47773227 0.045473311 -0.47083762 0.041337587 -0.38024089 0.043815829
+		 -0.37065381 0.043918736 -0.36113021 0.043790229 -0.17746063 0.028543755 -0.16668099
+		 0.022342697 -0.26663005 0.034917027 -0.32376194 0.041335769 -0.13436829 0.0041461997
+		 -0.23202364 0.032456875 -0.24290071 0.034612298 -0.2538535 0.03680253 -0.24065627
+		 -0.0544874 -0.3163712 -0.040300842 -0.071035773 -0.10313673 -0.19945924 -0.07168334
+		 -0.20147689 -0.066298388 -0.20362754 -0.06096568 0.37514949 -0.10435179 0.42022371
+		 -0.12596415 0.27282608 -0.18211749 0.25822484 -0.17474642 0.24348682 -0.16785774
+		 -0.012035267 -0.084472895 -0.020991553 -0.080469131 0.083897889 -0.11861216 0.1844226
+		 -0.14141214 -0.048278343 -0.068255886 0.032815535 -0.09927839 0.044751775 -0.10739458
+		 0.056598313 -0.1153425 -0.23203476 0.014895957 -0.29018137 0.02914945 -0.10681829
+		 -0.040923823 -0.19592033 0.0073885731 -0.19971378 0.010616314 -0.20346637 0.01391558
+		 0.43356812 -0.16241059 0.38693744 -0.12438433 0.19109939 -0.04035484 0.18032573 -0.033076037
+		 0.17017739 -0.024740685 -0.07003209 -0.022500802 -0.071883708 -0.014206428 0.0094483932
+		 0.03398633 0.13661705 0.017365225 -0.077803463 0.010555575 -0.047032077 0.045669734
+		 -0.040077787 0.035437167 -0.032835796 0.025141962 0.29370421 -0.044033639 0.29163313
+		 -0.030901898 0.29750532 -0.056274705 0.30302131 -0.067371599 0.31000191 -0.077141032
+		 0.31819087 -0.085576504 0.32738256 -0.092658371 0.32033807 -0.12081991 0.3282885
+		 -0.10960028 0.31332856 -0.13160145 0.30757922 -0.14156944 0.30328101 -0.15026215
+		 0.30039781 -0.1572347 0.29863346 -0.16221079 0.33046347 -0.16361561 0.31363595 -0.16491118
+		 0.34707606 -0.16188887 0.36355215 -0.16005078 0.37999654 -0.15832219 0.39647162 -0.1570653
+		 0.41308981 -0.15685996 0.19281672 0.059172772 0.1745647 0.072249159 0.2095422 0.046246234
+		 0.22548799 0.033385336 0.24123394 0.020532608 0.25723377 0.0076674372 0.27383643
+		 -0.0051892828 -0.067020826 0.030137479 -0.071828932 0.040139437 -0.062207986 0.020104185
+		 -0.057425875 0.010003703 -0.05272143 -0.00020252494 -0.048151653 -0.010560531 -0.043789189
+		 -0.02112644 -0.035304558 -0.039177977 -0.037595224 -0.035178564 -0.033226598 -0.043427669
+		 -0.031313613 -0.047819637 -0.029530451 -0.05227413 -0.027847216 -0.056727279 -0.026236165
+		 -0.061124146 -0.0040210946 -0.076797903 -0.01476805 -0.070525751 0.0066703716 -0.082987785
+		 0.01729371 -0.08910805 0.027834911 -0.0951792 0.038272042 -0.10122567 0.048575949
+		 -0.10727733 -0.17456807 0.11323231 -0.19052126 0.12410116 -0.15842839 0.10247293
+		 -0.14212193 0.091771737 -0.12564392 0.081115976 -0.10898735 0.070504799 -0.092139393
+		 0.059938494 -0.25114197 0.044000097 -0.26281312 0.048105896 -0.23948251 0.039937384
+		 -0.22784556 0.03590031 -0.21623833 0.031875327 -0.20466273 0.02785036 -0.19311647
+		 0.023813607 -0.17473118 0.011514079 -0.17846794 0.01585893 -0.17101683 0.0071653537
+		 -0.16732205 0.0028106836 -0.16364034 -0.0015505734 -0.15996252 -0.0059175696 -0.15627308
+		 -0.010287661 -0.15709437 -0.023600452 -0.15506582 -0.018823855 -0.15919282 -0.028415523
+		 -0.16133662 -0.033261765 -0.1635135 -0.038138591 -0.16571881 -0.043049335 -0.16795392
+		 -0.048000298 -0.16282363 -0.062386863 -0.1667247 -0.057351731 -0.15898021 -0.067482427
+		 -0.15518863 -0.072637424 -0.15145168 -0.077851996 -0.14777634 -0.083127961 -0.14417759
+		 -0.08846651 -0.36773118 0.040333368 -0.37082264 0.041512616 -0.36470434 0.039052851
+		 -0.36173791 0.037687398 -0.35882646 0.036253728 -0.35596216 0.034767337 -0.35313582
+		 0.033243187 -0.35652044 0.024287464 -0.35353056 0.028174253 -0.35953209 0.020393379
+		 -0.36257169 0.016487755 -0.36565191 0.012562521 -0.36879411 0.0086062029 -0.37202618
+		 0.004606612 -0.3766208 -0.0056833886 -0.37613872 -0.0018650251 -0.37736186 -0.0094819032
+		 -0.37837997 -0.013229754 -0.37967801 -0.016893949 -0.38124198 -0.020447399 -0.38304293
+		 -0.023872253 -0.41746026 0.041648187 -0.42496267 0.040827699 -0.40993828 0.042231478
+		 -0.40241712 0.042572685 -0.3949202 0.042679884 -0.38746342 0.042571284 -0.38005787
+		 0.042269684 -0.44094512 0.055388454 -0.44053718 0.055194173 -0.41825807 0.037403081
+		 -0.41820362 0.038507763 -0.44220579 0.054847453 -0.41948682 0.035851631 0.40813637
+		 -0.12605751 0.40777373 -0.12548518 0.35443062 -0.062950954 0.35457665 -0.063955173
+		 0.40708673 -0.12475763 0.35353202 -0.062001698 -0.081948608 -0.07644701 -0.081598133
+		 -0.076650739 -0.056087803 -0.065099791 -0.056536239 -0.064957067 -0.08001855 -0.077066362
+		 -0.054605912 -0.065628096 -0.17359252 0.051613331 -0.17535599 0.052707285 -0.064953879
+		 -0.10725354 -0.20707013 0.046423197 -0.02633895 -0.09844619 -0.066365734 -0.10630594;
+	setAttr ".uvtk[500:693]" -0.22976007 0.013204318 -0.22895832 0.012133103 -0.1928706
+		 0.0043570213 -0.19324063 0.005176615 -0.22888292 0.010651957 -0.19338639 0.0032853452
+		 0.0023593744 0.043280125 0.00096551934 0.044329524 -0.053837884 0.055495318 -0.052638043
+		 0.054230567 -0.0011937185 0.04531008 -0.055831421 0.056765083 -0.25688562 0.032765687
+		 -0.25871417 0.033404768 -0.31577125 0.040607609 -0.3137238 0.04031051 -0.26153642
+		 0.033942401 -0.318791 0.040807433 0.073212445 -0.10950992 0.073277354 -0.1104013
+		 0.17088936 -0.13451952 0.17096339 -0.13377172 0.0739609 -0.11135158 0.17156671 -0.13522911
+		 -0.15357186 -0.013486762 -0.1532876 -0.014387716 -0.10497448 -0.046360008 -0.10507044
+		 -0.045362055 -0.15360622 -0.015285872 -0.10513076 -0.047049277 -0.07545355 0.047829747
+		 -0.076605767 0.049785197 -0.079711527 0.018249676 -0.07867834 0.016193762 -0.078887135
+		 0.051720202 -0.081562132 0.02018638 -0.16966905 -0.051754974 -0.16998054 -0.052706562
+		 -0.11271927 -0.074794099 -0.11273107 -0.074209526 -0.16961767 -0.053691499 -0.1118919
+		 -0.075444207 -0.18122192 0.019056493 -0.18245889 0.019933993 -0.22213908 0.030426651
+		 -0.22071736 0.029733419 -0.18446432 0.020752946 -0.22442548 0.030950487 -0.025002588
+		 -0.064486966 -0.024500478 -0.064916983 0.021727938 -0.09135741 0.021417458 -0.090584397
+		 -0.023052383 -0.065667078 0.022726614 -0.092272401 -0.27153587 0.051222414 -0.27374685
+		 0.051977396 -0.1972513 -0.076685719 -0.30675894 0.046441548 -0.14162691 -0.092406377
+		 -0.19816516 -0.075482152 -0.20381249 0.13341311 -0.20580234 0.13454995 0.014214653
+		 -0.096383691 -0.17370339 0.086889461 0.057050593 -0.1123687 0.012859541 -0.095549524
+		 -0.040389732 -0.030174457 -0.040010288 -0.031390332 0.0076724449 -0.026409019 0.0070340196
+		 -0.025288215 -0.039743587 -0.032089584 0.0078913728 -0.027415086 -0.35161981 0.032392867
+		 -0.35123655 0.03154207 -0.28763679 0.027211579 -0.28806049 0.027977563 -0.35202026
+		 0.030147411 -0.28827387 0.026022376 0.2910974 -0.01856159 0.29068232 -0.017583061
+		 0.1296901 0.02910465 0.13081723 0.02812469 0.28943783 -0.016646136 0.12772183 0.030001938
+		 -0.37312585 0.0032818918 -0.37501168 0.0012688064 -0.31489825 -0.008420907 -0.31346917
+		 -0.0067803822 -0.37602964 -0.00059461175 -0.31553647 -0.0099010691 -0.37201715 0.041926302
+		 -0.3738623 0.042031832 -0.43203354 0.047811575 -0.42998645 0.047671326 -0.37636656
+		 0.041981168 -0.43534598 0.047798671 0.29731882 -0.16489223 0.29754359 -0.16520789
+		 0.32272506 -0.18454507 0.3227005 -0.1846973 0.29844987 -0.16537228 0.32347023 -0.184311
+		 0.33651936 -0.09799692 0.33678746 -0.098462671 0.3980999 -0.12528825 0.39757472 -0.12535775
+		 0.33641243 -0.099456578 0.39781213 -0.12552732 0.15615784 0.084252372 0.15471481
+		 0.085343748 0.28748739 -0.1897119 -0.056873251 0.12179349 0.42818344 -0.1582354 0.28572464
+		 -0.18926039 -0.42961484 0.040337838 -0.43176374 0.040052332 -0.45326179 0.003808443
+		 -0.47323254 0.040425576 -0.38406223 -0.025566991 -0.45257959 0.0043579079 -0.2476102
+		 -0.025282077 -0.24721609 -0.022019349 -0.21425368 -0.034297697 0.079709589 -0.030138839
+		 -0.16843332 0.12952605 -0.20483632 0.1432685 -0.32640389 0.042699166 -0.38633704
+		 0.043617047 -0.24052079 -0.057111762 0.15969573 -0.17492917 0.079057515 -0.028231435
+		 0.20122562 -0.045952968 -0.084368438 -0.058671705 -0.099288791 -0.003118861 -0.2147349
+		 -0.036713656 -0.096599489 -0.0071311183 -0.12378879 -0.0028088572 0.11218381 -0.15315866
+		 -0.08451727 -0.056814782 -0.065845691 -0.046084635 -0.4386121 0.015696052 -0.44877604
+		 0.058336142 -0.4617058 0.042730603 -0.43556294 0.018749181 0.32306957 -0.21511391
+		 0.43605489 -0.16799879 0.20121966 -0.047598533 -0.065312646 -0.047783513 0.37882614
+		 -0.083214983 0.27276194 0.034900185 -0.47916815 0.044470821 -0.45327783 0.057632957
+		 -0.1264623 -0.00030456809 -0.479821 0.043111298 -0.31694952 -0.043264952 0.43477261
+		 -0.11760184 0.37877387 -0.085222527 0.32287967 -0.21445468 0.43655062 -0.16834176
+		 0.32272261 -0.215121 0.37923676 -0.083586082 0.43656427 -0.16848052 -0.48076758 0.043238584
+		 -0.46325934 0.041826043 -0.45049617 0.05816761 -0.43747997 0.017233197 0.43639362
+		 -0.11682597 -0.08441177 -0.058025412 -0.065503739 -0.047254819 -0.097384065 -0.0050493963
+		 -0.12471171 -0.0015607658 -0.24766962 -0.023704104 -0.21482231 -0.035478197 0.079806268
+		 -0.029031031 0.20165186 -0.046571009 -0.17022784 0.13061383 0.11372642 -0.15410027
+		 -0.3289603 0.042906769 -0.31658784 -0.044609245 -0.47554621 0.039614029 -0.3889578
+		 0.04364983 -0.38449952 -0.026721325 0.16122024 -0.17576292 -0.058550645 0.12284349
+		 0.27196777 0.036054488 0.43003738 -0.15807942 -0.024713714 -0.099266469 -0.17557301
+		 0.088012591 -0.20665736 0.14444664 0.058549121 -0.11335282 -0.23976858 -0.058403604
+		 -0.30910167 0.046822838 -0.20898496 0.047457755 -0.1405191 -0.093556091;
+createNode polyPlanarProj -n "polyPlanarProj16";
+	rename -uid "9C82CAD3-41AD-37F3-DDCE-FBB87451ED10";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "f[0:1010]";
+	setAttr ".ix" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+	setAttr ".ws" yes;
+	setAttr ".pc" -type "double3" 5.6008036136627197 3.3861416578292847 3.5745739936828613 ;
+	setAttr ".ro" -type "double3" 0 90 0 ;
+	setAttr ".ps" -type "double2" 3.3322916030883789 3.3322916030883789 ;
+	setAttr ".cam" -type "matrix" 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1;
+createNode polyMapCut -n "polyMapCut127";
+	rename -uid "A2BFAEEA-4E46-E3DC-3CB9-B3832A9791EA";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 22 "e[1007]" "e[1011]" "e[1018]" "e[1057]" "e[1061]" "e[1068]" "e[1082]" "e[1086]" "e[1104]" "e[1108]" "e[1156]" "e[1175]" "e[1211]" "e[1546]" "e[1550]" "e[1553]" "e[1608]" "e[1617]" "e[1748]" "e[1752]" "e[1755]" "e[1821]";
+createNode polyMapCut -n "polyMapCut128";
+	rename -uid "65DB7FC1-407E-E609-34EF-1A8128BD271D";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 16 "e[1668]" "e[1690]" "e[1709]" "e[1731]" "e[1774]" "e[1828]" "e[1830]" "e[1832]" "e[1834]" "e[1836]" "e[1838]" "e[1840:1841]" "e[1844]" "e[1846]" "e[1853]" "e[1856:1857]";
+createNode polyMapCut -n "polyMapCut129";
+	rename -uid "1E52A642-4881-F50A-AA62-809AA43CD004";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 16 "e[1668]" "e[1690]" "e[1709]" "e[1731]" "e[1774]" "e[1828]" "e[1830]" "e[1832]" "e[1834]" "e[1836]" "e[1838]" "e[1840:1841]" "e[1844]" "e[1846]" "e[1853]" "e[1856:1857]";
+createNode polyMapCut -n "polyMapCut130";
+	rename -uid "2194F804-4B4C-8ECA-DE4A-9F83FAF9996C";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 16 "e[1452]" "e[1469]" "e[1479]" "e[1509]" "e[1534]" "e[1576]" "e[1621]" "e[1624:1625]" "e[1628]" "e[1630]" "e[1634]" "e[1636]" "e[1638:1639]" "e[1648:1649]" "e[1652]" "e[1819]";
+createNode polyTweakUV -n "polyTweakUV220";
+	rename -uid "9B1FC735-49CF-5258-E621-5F9790E90BCF";
+	setAttr ".uopa" yes;
+	setAttr -s 1082 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" 0.77197856 0.061595201 0.77000225 0.03853178
+		 0.81866378 0.025230229 0.82028759 0.047436357 -0.079014003 -0.28562629 -0.078592181
+		 -0.2724151 -0.0046213269 -0.25590554 -0.0049539804 -0.26923263 0.32142848 0.21188766
+		 0.40947074 0.2011863 0.4572109 0.15103483 0.36959827 0.15517426 0.10909161 0.082557797
+		 0.11388397 0.061095834 0.25389764 0.1092453 0.25058714 0.13246471 0.3060292 -0.016159117
+		 0.30471039 -0.041484743 0.212466 -0.059315264 0.21501625 -0.032173544 0.60933018
+		 0.14572167 0.66807175 0.12290776 0.67032331 0.14663553 0.61140287 0.1698752 0.54232532
+		 0.095661342 0.54377502 0.12056553 0.47975522 0.14053923 0.4785158 0.11500269 0.71642214
+		 0.0074663758 0.66108567 0.027083814 0.65980405 0.0029697418 0.71515346 -0.016325653
+		 0.35460567 -0.075197726 0.41566646 -0.092053086 0.5360558 -0.05635643 0.47544479
+		 -0.03771925 -0.067199826 -0.17550054 0.050234437 -0.13783184 -0.016868263 -0.12925458
+		 -0.13692337 -0.16966408 0.030817628 -0.24075246 -0.040730715 -0.23323655 -0.15106416
+		 -0.26742288 -0.074534535 -0.27405086 -0.28712398 -0.28378487 -0.19432384 -0.29015169
+		 -0.19500065 -0.30321705 -0.28810978 -0.29685131 -0.13402754 -0.24659225 -0.19224602
+		 -0.23813231 -0.19189417 -0.22522993 -0.13397324 -0.23367754 0.049256563 0.35180342
+		 0.11120075 0.31598049 0.021396279 0.33793753 -0.040301621 0.37119311 0.26201302 0.32060516
+		 0.17080843 0.34893608 0.1212557 0.39470398 0.20559078 0.36355799 0.53467453 0.19982678
+		 0.4762212 0.22794306 0.57307225 0.19997364 0.62930679 0.17644668 -0.27455473 -0.049011469
+		 -0.15402409 0.00093388557 -0.15973604 0.020350486 -0.28037626 -0.030266225 -0.37353092
+		 -0.15255177 -0.37924024 -0.13392714 -0.49156648 -0.17886066 -0.48589879 -0.19749549
+		 -0.0064899921 -0.029486954 -0.13123307 -0.077468485 -0.12553731 -0.097173244 -0.001095742
+		 -0.049940109 0.58301699 0.038202703 0.48995066 0.031734228 0.49025285 0.055577695
+		 0.58343959 0.061501324 0.67595249 -0.023329943 0.67706817 -0.00066262484 0.77168036
+		 0.0047581792 0.77106255 -0.01688993 0.39348525 -0.075007915 0.48583776 -0.062446505
+		 0.48417377 -0.085615247 0.39185297 -0.098810822 0.82243365 0.069410145 0.86695874
+		 0.05302155 0.86976981 0.073414683 0.82472378 0.091321647 0.77653396 0.1074295 0.77911562
+		 0.13019395 0.72845125 0.14850384 0.72582471 0.12529778 0.72352844 0.10190898 0.66610307
+		 0.099038124 0.72136122 0.078461826 0.58942151 -0.10884607 0.64961082 -0.10774365
+		 0.75303996 -0.091961622 0.69699866 -0.088557661 0.64701068 -0.085346222 0.76497597
+		 -0.05468601 0.71420521 -0.040199697 0.59224516 -0.073855579 0.47639328 -0.10734466
+		 0.29874563 -0.12736446 0.36034787 -0.14005572 -0.13531464 -0.29874706 -0.19370443
+		 -0.27711809 -0.13481563 -0.28562021 0.28127235 0.15764993 0.30816984 0.076313734
+		 0.21989989 0.069271654 0.19503462 0.16444802 0.14616239 0.23915368 0.069597006 0.25466478
+		 0.030823827 0.31046087 0.086120963 0.29645151 0.17503291 0.27587342 0.20102692 0.29533029
+		 0.2635749 0.25818723 0.24721217 0.15544778 0.40824503 0.19787371 0.40893093 0.22479081
+		 0.24346787 0.17849898 -0.02829662 0.052092552 -0.14827549 -0.018577993 -0.022845894
+		 0.031783283 0.3978309 0.021393448 0.48923504 0.0080299079 0.39724338 -0.0029043853
+		 0.54920053 0.19490737 0.55131996 0.21958214 0.48681018 0.24261791 0.48446712 0.21718907
+		 0.48270604 0.19164026 0.40796071 0.17118418 0.48106763 0.16612047 0.54544574 0.14539176
+		 0.60563642 0.09721595 0.60735089 0.12152767 0.47747263 0.089432836 0.40808129 0.093139529
+		 0.40821677 0.067478478 0.47647467 0.063908517 0.53964585 0.045802891 0.53840238 0.020853043
+		 0.60000122 -0.00046348572 0.60119975 0.024025857 0.60256982 0.048460364 0.66261542
+		 0.051124036 0.60399336 0.072881699 0.76591778 -0.031296611 0.81521511 -0.064234197
+		 0.81553417 -0.041780353 0.81630671 -0.019392192 0.8632338 -0.032280266 0.86344117
+		 -0.010747015 0.8172124 0.0029733181 0.76843059 0.015315533 0.71952343 0.054864943
+		 0.7178098 0.031224847 0.41458344 -0.019521534 0.47556451 0.038336337 0.35241342 -0.0046730042
+		 0.2281605 -0.046811402 0.16403788 -0.037878335 0.037391752 -0.079665124 0.10432422
+		 -0.088570982 0.17030329 -0.098890781 0.11765575 -0.14940032 0.23460877 -0.11269027
+		 -0.25387806 -0.20922345 -0.32309687 -0.21057138 -0.43767351 -0.25558862 -0.37105826
+		 -0.24802747 -0.29809439 -0.24770796 -0.39870256 -0.27767706 -0.29644251 -0.27744839
+		 -0.22543913 -0.2561374 -0.11223429 -0.22119588 0.070651472 -0.1979636 0.0015782118
+		 -0.1860092 -0.38480383 -0.26929903 -0.3832044 -0.25592414 -0.28513145 -0.25767225
+		 -0.28614134 -0.27070597 -0.28309417 -0.23161571 -0.19266593 -0.25110948 -0.28414363
+		 -0.24463068 -0.078225315 -0.25929731 -0.13445222 -0.27256435 -0.13417828 -0.25954393
+		 -0.091020167 0.40842503 -0.16677046 0.4209801 -0.20750636 0.46265411 -0.12683922
+		 0.45718116 -0.044408023 0.44247866 -0.06558615 0.5057227 0.0071419477 0.48192632
+		 0.03701973 0.42288196 0.082786322 0.37209374 0.22948062 0.30890352 0.13854474 0.33151317
+		 0.29528475 0.32555586 0.2362895 0.36497086 0.3217186 0.31101322 0.38631296 0.28614885
+		 0.45151687 0.25561517 0.61378604 0.1938743 0.51256585 0.22711354 0.41593945 0.25675434
+		 0.38286221 0.25202018 0.32112843 0.28476888 0.68210411 0.15276283 0.82744718 0.11301154
+		 0.7289201 0.13145864 0.63679451 0.14028084 0.67526597 0.10146415 0.58090156 0.095562339
+		 0.5466314 0.14874041 0.49815494 0.18727708 0.35251385 0.23983413 0.44250512 0.22172946
+		 -0.3849591 -0.1154272 -0.26299945 -0.086814165 -0.26879102 -0.067856729 -0.25150296
+		 -0.12492943 -0.13688409 -0.057789683 -0.2572639 -0.10584038 0.26018959 0.063102663
+		 0.40794849 0.11886805 0.25700063 0.086226583 0.11875626 0.039567232 -0.017354906
+		 0.011394858 -0.011957198 -0.00903368 0.77368915 0.048028111 0.86527348 0.031957388
+		 0.77263224 0.026328087 0.67785412 0.022120893 0.58137685 -0.0082303584 0.58241415
+		 0.014924258 0.77057225 -0.038620949 0.86391032 -0.05385536 0.77045298 -0.060406029
+		 0.57854849 -0.054357737 0.48717564 -0.039064795;
+	setAttr ".uvtk[250:499]" 0.58017391 -0.031352401 0.30285788 -0.066585511 0.39618796
+		 -0.027047217 0.39504927 -0.051127613 0.86395115 0.01071614 0.77406013 0.08461684
+		 -0.0055035949 -0.28274992 -0.079489529 -0.29890662 0.48858976 0.091772139 0.39690131
+		 0.083537638 0.23406488 0.22511303 0.40784934 0.14494675 0.1041252 0.10396713 0.2167896
+		 -0.0048407614 0.30729604 0.0092225969 0.67267895 0.17032027 0.54717219 0.17021179
+		 0.54090548 0.070756018 0.65860164 -0.021170259 0.76695871 -0.0079382062 0.2911101
+		 -0.059607863 -0.085865587 -0.1229459 -0.20582539 -0.16663536 -0.18403751 -0.21257982
+		 -0.20132279 -0.28317794 -0.14087313 -0.29381925 -0.38814729 -0.29615366 -0.38621926
+		 -0.28262174 -0.077599108 -0.23328295 -0.077901423 -0.24624594 -0.019729733 0.34871715
+		 -0.095729589 0.38370621 -0.0053235292 0.39260876 0.080287814 0.45095676 0.15721273
+		 0.41073585 0.35412639 0.29033524 0.58844674 0.17318767 -0.39647722 -0.078842074 -0.39072466
+		 -0.097039044 -0.48033774 -0.2161555 -0.36787108 -0.17124981 0.12841177 -0.0034624934
+		 0.12350827 0.018038094 0.67902291 0.067979515 0.67865008 0.044926822 0.67487633 -0.045995712
+		 0.29862571 -0.11635947 0.30097234 -0.091611147 0.87001824 0.094988227 0.66422778
+		 0.075133443 0.86250758 -0.075131416 0.53214592 -0.11681241 0.18320417 -0.16309166
+		 0.24762893 -0.17384559 -0.080000341 -0.31227756 -0.0060515404 -0.29637149 -0.13592321
+		 -0.31191087 -0.19315344 -0.26408818 0.10803401 0.17662096 0.29114389 0.27486837 0.099160314
+		 0.12522542 -0.033857703 0.072324991 -0.14259952 -0.038153917 0.30803919 0.034733832
+		 0.21841681 0.022438794 0.39830583 0.045735329 0.48839498 -0.015607953 0.41214767
+		 0.25239378 0.41007873 0.04236418 0.2918435 0.0027219653 -0.48290783 -0.2838088 0.13743031
+		 -0.20813134 -0.43654108 -0.28493398 -0.42632592 -0.23409452 -0.38053292 -0.22927892
+		 -0.38200903 -0.24262121 -0.2820009 -0.21858591 -0.37830836 -0.21598022 -0.003929913
+		 -0.22955211 -0.0035348535 -0.21651375 -0.0042351484 -0.24265715 -0.13823688 0.51735276
+		 0.77199435 0.099027216 -0.50298083 -0.14212701 -0.50870717 -0.12409079 -0.49725801
+		 -0.16039181 -0.36222214 -0.19006211 -0.474832 -0.23485491 -0.24579296 -0.14404958
+		 0.26330799 0.040284216 0.77503955 0.069633126 0.67341727 -0.06866917 0.57670128 -0.077301621
+		 0.20644259 -0.11307347 0.20294654 -0.13954428 0.20981443 -0.086401939 -0.14075518
+		 -0.30653405 -0.14018095 -0.30856657 -0.19563842 -0.30724236 -0.19623375 -0.3052589
+		 -0.13831878 -0.3098523 -0.19374573 -0.30847892 -0.13571399 -0.30984151 -0.19109988
+		 -0.30841812 -0.13449562 -0.29778892 -0.13734508 -0.2977618 -0.19291413 -0.2967 -0.19006091
+		 -0.29677075 -0.13954228 -0.29903862 -0.19506168 -0.2979261 -0.14045179 -0.30106655
+		 -0.1959672 -0.29990685 -0.45235872 -0.28973159 -0.4518972 -0.29172191 -0.53661394
+		 -0.29762176 -0.53711981 -0.29564101 -0.45014095 -0.29296356 -0.53479016 -0.29885197
+		 -0.44750738 -0.29287475 -0.53214049 -0.29876536 -0.44531733 -0.28120825 -0.44839776
+		 -0.28115815 -0.53298801 -0.28698602 -0.52984822 -0.28700703 -0.45072973 -0.28240183
+		 -0.53537184 -0.28825471 -0.45176786 -0.28439492 -0.53645003 -0.29027057 -0.34132189
+		 -0.20409861 -0.3404651 -0.20687789 -0.22372729 -0.16213915 -0.22461155 -0.15932032
+		 -0.33961028 -0.20890194 -0.2228432 -0.1642018 -0.33875859 -0.2096186 -0.22196013
+		 -0.16495702 -0.34614342 -0.19082233 -0.34527555 -0.19162071 -0.22866601 -0.1467393
+		 -0.22955275 -0.14593944 -0.3444092 -0.19370994 -0.22778013 -0.14883143 -0.34354389
+		 -0.19654644 -0.22689447 -0.15166944 0.14686298 -0.026477396 0.14766759 -0.029579461
+		 0.28013378 0.011318386 0.27921632 0.0141958 0.14847511 -0.031914055 0.28104746 0.0092744231
+		 0.14928409 -0.032930315 0.2817218 0.0081911683 0.14244094 -0.011422217 0.14323094
+		 -0.012548983 0.27526817 0.0277403 0.27449286 0.028902829 0.14402506 -0.014956534
+		 0.27607641 0.025328815 0.14482436 -0.018098414 0.27692056 0.022220492 0.66489017
+		 -0.09597066 0.66439128 -0.099335968 0.5656516 -0.10811576 0.56619132 -0.10475314
+		 0.66385686 -0.1019271 0.56509191 -0.11071786 0.66329181 -0.10319281 0.56451565 -0.11200997
+		 0.66725814 -0.079556644 0.66694325 -0.080962598 0.56858534 -0.089829683 0.56902164
+		 -0.088454068 0.66658849 -0.083650202 0.56812543 -0.092488021 0.66619086 -0.087072074
+		 0.56764185 -0.095884979 0.28788978 -0.14988634 0.28736293 -0.15343407 0.18671191
+		 -0.18247983 0.18741369 -0.17866799 0.28682137 -0.15621677 0.18612456 -0.18552619
+		 0.28626555 -0.1576826 0.18559718 -0.18725398 0.29047471 -0.1322884 0.29005361 -0.13389289
+		 0.19103777 -0.16150013 0.19200206 -0.15964437 0.28961658 -0.13677841 0.1901356 -0.16463959
+		 0.28916389 -0.14040142 0.18934858 -0.16851985 -0.25640589 -0.29569438 -0.25584793
+		 -0.29763934 -0.35057288 -0.2917918 -0.35106808 -0.28982928 -0.25394022 -0.29883155
+		 -0.34873688 -0.29299527 -0.25128144 -0.29872629 -0.34610999 -0.29289407 -0.24996519
+		 -0.28741625 -0.25290555 -0.28731143 -0.34736067 -0.28138581 -0.34436321 -0.28147393
+		 -0.25509661 -0.28850105 -0.34961993 -0.28259379 -0.25603944 -0.29044616 -0.35059637
+		 -0.28455308 -0.10456675 -0.11441937 -0.10368368 -0.11732134 0.020004123 -0.072633326
+		 0.0191392 -0.069648564 -0.10279998 -0.11946553 0.020871431 -0.074855685 -0.10191649
+		 -0.12030092 0.021740317 -0.075763792 -0.10947528 -0.10058904 -0.10859379 -0.1014764
+		 0.015211999 -0.056288421 0.014356911 -0.055296481 -0.10771194 -0.10365114 0.016068995
+		 -0.058565259 -0.10682899 -0.10656822 0.016928643 -0.061582536 0.47575164 -0.11379308
+		 0.4754101 -0.11718878 0.38270748 -0.13255095 0.38309246 -0.12907448 0.47505933 -0.11982897
+		 0.38230675 -0.13526908 0.47470009 -0.12116298 0.38189322 -0.13667944 0.47761822 -0.097316325
+		 0.47733128 -0.098711342 0.38485229 -0.11364111 0.38517565 -0.11216226 0.47703159
+		 -0.10139179 0.38451487 -0.11640447 0.4767189 -0.1048142 0.38416255 -0.1199086 0.86924899
+		 -0.0706397 0.87131006 -0.067157507 0.8705259 -0.081543118 0.86864781 -0.079233646
+		 0.87255383 -0.06453833 0.87173772 -0.083069682 0.87257051 -0.063325405 0.87178355
+		 -0.083348334 -0.067106962 -0.29207325 -0.066778958 -0.28649497;
+	setAttr ".uvtk[500:749]" -0.45510995 -0.24792287 -0.45725849 -0.24034232 0.39280692
+		 0.033566117 0.39283335 0.043099523 0.76770276 -0.086672574 0.76869494 -0.077769339
+		 -0.08559829 -0.29604477 -0.47194123 -0.30058488 0.073875308 -0.23481351 -0.010981441
+		 -0.28270447 -0.06212455 -0.29556292 0.040197253 -0.25011015 -0.060931623 -0.28312108
+		 -0.45209214 -0.25349259 -0.45923072 -0.23445705 0.39932355 0.030945957 0.39920175
+		 0.052460432 0.76607883 -0.093489498 0.76867944 -0.070127577 0.39803517 0.030807555
+		 0.3959817 0.031341314 -0.064697683 -0.29550472 -0.066542327 -0.29415944 -0.065926254
+		 -0.28443813 -0.063784361 -0.2831302 -0.45318666 -0.25275367 -0.45421109 -0.2507129
+		 -0.45802632 -0.23744977 -0.45866513 -0.2353082 0.39820862 0.050653994 0.39588606
+		 0.047308803 0.76878697 -0.074293256 0.76877469 -0.07156083 0.76670295 -0.092441112
+		 0.76725322 -0.089984119 0.090604126 0.13857424 0.23041186 0.36565429 0.15227956 0.41243494
+		 -0.043069184 0.084070086 0.23153472 0.36807752 0.15323532 0.41468382 0.23266482 0.36835676
+		 0.15420413 0.41478312 0.094742686 0.12753791 0.093375772 0.12937462 -0.040131837
+		 0.075369835 -0.038670957 0.07378608 0.091996521 0.13335854 -0.041597992 0.079102874
+		 0.30867457 0.055512309 0.30861616 0.061980218 0.39798951 0.070793271 0.39820993 0.06461972
+		 0.30851817 0.067199677 0.3977167 0.07571727 0.3083775 0.07025376 0.39738667 0.078474283
+		 0.30844736 0.040781081 0.30855393 0.043832153 0.39850986 0.053516597 0.39860523 0.050750434
+		 0.30862987 0.049047887 0.39838135 0.058444947 -0.40027285 -0.21557307 -0.18328947
+		 0.41877788 -0.11298949 0.38324434 -0.30543625 -0.21858256 -0.18128294 0.42163193
+		 -0.11089164 0.38588148 -0.17805046 0.42237514 -0.10754704 0.38634777 -0.39252502
+		 -0.22064555 -0.39662778 -0.22079898 -0.30155772 -0.22373959 -0.29722166 -0.22351593
+		 -0.39953053 -0.2188096 -0.3046307 -0.22179991 -0.10221511 -0.23343255 0.05162096
+		 0.25505829 0.090652704 0.17591882 0.090706587 0.17199874 0.053829074 0.2575509 0.092760324
+		 0.17860562 0.057304978 0.25785679 0.096116185 0.17914659 -0.093427479 -0.23827431
+		 -0.097932577 -0.23851767 -0.023879588 -0.22169302 -0.019387364 -0.22146401 -0.10117
+		 -0.23660007 -0.027136385 -0.21977103 -0.40595427 -0.070641428 -0.066381872 0.50898361
+		 -0.13700587 0.52053654 -0.1366334 0.51731753 -0.066258788 0.51089579 -0.13724852
+		 0.52249664 -0.066114843 0.51065087 -0.13741237 0.52228832 -0.40151417 -0.079167813
+		 -0.40299538 -0.07816577 -0.51491702 -0.12375966 -0.51324785 -0.12461045 -0.40447587
+		 -0.07501775 -0.51652414 -0.12076917 0.678693 0.084825039 0.67821789 0.090664029 0.77604842
+		 0.09026432 0.77672845 0.084717333 0.67765057 0.095227659 0.77517343 0.094432294 0.67700464
+		 0.097596705 0.7741583 0.096299827 0.67956918 0.071908832 0.67935699 0.074356675 0.77700293
+		 0.074606538 0.77683783 0.072384894 0.67906994 0.078969896 0.7769835 0.079032123 -0.21679378
+		 -0.22533934 -0.0380885 0.34951818 0.012155533 0.3116312 -0.15936369 -0.233871 -0.03574717
+		 0.35188299 0.014546335 0.31392294 -0.032161891 0.3520968 0.018164992 0.314071 -0.20769179
+		 -0.23016226 -0.2122916 -0.23040751 -0.15464771 -0.23893124 -0.15000802 -0.23868108
+		 -0.21564448 -0.22849494 -0.15806735 -0.23702301 -0.16923013 0.030751586 0.076555967
+		 0.45333195 0.0047736764 0.48494643 -0.28993568 -0.021035224 0.077294827 0.45544058
+		 0.0052657127 0.48693502 0.078046381 0.45540094 0.0057840943 0.48677158 -0.16472888
+		 0.021121621 -0.16622758 0.022486866 -0.28693143 -0.028914928 -0.28542885 -0.030092269
+		 -0.16772813 0.02600199 -0.28843385 -0.025591016 0.49013746 0.073620319 0.48988861
+		 0.079666257 0.5827108 0.084481359 0.58310288 0.078605294 0.48959309 0.084462166 0.58224273
+		 0.089093804 0.48925138 0.087091148 0.58169526 0.09152174 0.49062562 0.060136497 0.49050277
+		 0.062772632 0.58367705 0.068069339 0.58386999 0.065579712 0.49034125 0.067572713
+		 0.5834232 0.072717309 0.4065125 0.25188643 0.40372491 0.25055093 0.40426925 0.23296118
+		 0.40645334 0.23015445 0.39911759 0.24787802 0.39916739 0.23846257 0.39267263 0.24538898
+		 0.31716815 0.31348652 0.2400203 0.1822176 0.22037971 0.062000126 0.2196995 0.029944062
+		 -0.21866959 0.46265531 -0.45210025 -0.22364829 -0.46527493 -0.22766274 0.87355471
+		 0.093957663 0.87367135 0.073528767 0.87370837 0.092702925 0.87191111 0.089143157
+		 0.86873609 0.084008992 0.31581417 0.31295955 0.31448933 0.31030768 0.23648134 0.19434458
+		 0.23771587 0.1888504 0.23888937 0.18448585 0.22020364 0.058534175 0.22003424 0.052887172
+		 0.21991718 0.045978189 0.2197969 0.039071083 0.2197386 0.033421159 -0.22184944 0.46143878
+		 -0.22377294 0.45802408 -0.47201127 -0.22200131 -0.47163129 -0.22543599 -0.46908075
+		 -0.22762752 0.87367821 0.075072885 0.87180418 0.078850448 -0.4708083 -0.23440155
+		 -0.44234419 -0.23187086 -0.45066154 -0.28801611 -0.47964555 -0.29030597 -0.53685361
+		 -0.30970156 -0.52209675 -0.23868765 -0.44017601 -0.28885269 -0.44146314 -0.28994429
+		 -0.43139994 -0.22922859 -0.43004173 -0.23025526 -0.44301212 -0.29076958 -0.43306243
+		 -0.2284901 -0.44467998 -0.29124704 -0.43488932 -0.22811371 -0.44445437 -0.2912972
+		 -0.44619364 -0.29132801 -0.43665034 -0.22816266 -0.43469334 -0.22808102 -0.44775733
+		 -0.29084557 -0.4384914 -0.22875555 -0.44890818 -0.28998911 -0.43995196 -0.22971144
+		 -0.4755615 -0.29394692 -0.47585323 -0.29389739 -0.53538096 -0.31528175 -0.53512776
+		 -0.31527066 -0.51777321 -0.23445939 -0.51755917 -0.23442568 -0.46464247 -0.23057666
+		 -0.46489158 -0.23063856 -0.47872385 -0.29257035 -0.46957472 -0.28633234 -0.47236684
+		 -0.29107386 -0.53238642 -0.31150436 -0.53301102 -0.31408164 -0.53702617 -0.31256559
+		 -0.50580466 -0.24090724 -0.51220334 -0.23671004 -0.52109873 -0.23619911 -0.46901703
+		 -0.23197132 -0.45589605 -0.23845534 -0.46008864 -0.23349606 -0.47334597 -0.29239398
+		 -0.47454733 -0.29335371 -0.47690585 -0.29399806 -0.47802463 -0.29349652 -0.53615165
+		 -0.31487948 -0.53683376 -0.31392035 -0.53309774 -0.31462762 -0.53424436 -0.31516021
+		 -0.51420462 -0.23558606 -0.51607805 -0.23485695 -0.51910001 -0.23449853;
+	setAttr ".uvtk[750:999]" -0.52033269 -0.2351397 -0.46149042 -0.23215997 -0.46312973
+		 -0.23118979 -0.46641451 -0.23052967 -0.46794039 -0.23104057 -0.52278256 -0.2788642
+		 -0.51956367 -0.28170359 -0.60546303 -0.20080635 -0.5119853 -0.25988171 -0.59283644
+		 -0.21652913 -0.59868443 -0.19768339 -0.5833897 -0.2133655 -0.58942944 -0.19456834
+		 -0.53185403 -0.31321788 -0.59391677 -0.2389822 -0.52689481 -0.29469609 -0.58041525
+		 -0.25553939 -0.58676553 -0.23585007 -0.57079506 -0.25227934 -0.57722163 -0.23266515
+		 -0.50404173 -0.24083897 -0.50118792 -0.24385168 -0.61550772 -0.1645115 -0.49570811
+		 -0.22183864 -0.60435832 -0.17914081 -0.60976911 -0.16155848 -0.59534484 -0.17604771
+		 -0.60116363 -0.15814558 -0.57280999 -0.3036598 -0.58018404 -0.30817312 -0.5763768
+		 -0.30909961 -0.56957746 -0.30389005 -0.5847764 -0.31255689 -0.57936889 -0.31461623
+		 -0.58028001 -0.31813675 -0.57743931 -0.31740364 -0.58031511 -0.28757638 -0.58879709
+		 -0.29080477 -0.58832705 -0.29415756 -0.57993281 -0.29087469 -0.59606504 -0.29367569
+		 -0.58098966 -0.312904 -0.57995242 -0.31047755 -0.58129942 -0.31201655 -0.20892382
+		 0.51730829 -0.21568489 0.51496947 -0.62886429 -0.15739942 -0.62063622 -0.15470347
+		 -0.22127676 0.51228303 -0.50342876 -0.2187202 -0.22412878 0.50989449 -0.22392732
+		 0.50504607 -0.61365247 -0.16054761 -0.62200034 -0.16331735 -0.61645579 -0.16317251
+		 -0.60837805 -0.16025496 -0.6269992 -0.16563442 -0.49831888 -0.22670181 -0.50477582
+		 -0.22297889 -0.50046897 -0.22308913 -0.56422991 -0.27221709 -0.53561831 -0.32133535
+		 -0.58254123 -0.31608856 -0.57726437 -0.29908505 -0.54624152 -0.3032977 -0.57346272
+		 -0.30996823 -0.53368437 -0.29574469 -0.57834619 -0.28296468 -0.58215588 -0.31752309
+		 -0.57715285 -0.30961078 -0.57559323 -0.30193636 -0.57956803 -0.28468996 -0.22219229
+		 0.5130018 -0.21902615 0.51350504 -0.50759578 -0.22066607 -0.2154811 0.51228368 -0.20307344
+		 0.51822513 -0.20544058 0.51975858 -0.20752549 0.51962888 -0.61811978 -0.15849674
+		 -0.54222333 -0.29980472 -0.54675347 -0.3026045 -0.21399212 0.51511604 -0.2094171
+		 0.51732361 -0.53582704 -0.32258308 -0.57367891 -0.27610412 -0.58527744 -0.30275166
+		 -0.58336329 -0.30588895 -0.59135121 -0.30616784 -0.58256239 -0.31744114 -0.58697891
+		 -0.28639144 -0.57320702 -0.31088775 -0.58814967 -0.28799701 -0.57679105 -0.31046999
+		 -0.21421742 0.5179944 -0.21962738 0.51557171 -0.2118724 0.51848876 -0.21694982 0.51621407
+		 -0.62648284 -0.16109872 -0.63148391 -0.16342771 0.15939867 -0.07042253 0.14114487
+		 -0.074297428 0.14456475 -0.044502854 0.16269398 -0.040609717 0.13031542 -0.077249229
+		 0.074033737 -0.21737218 0.059719205 -0.22808081 0.059469223 -0.21650863 0.16579938
+		 -0.010578096 0.14761961 -0.015011311 0.15037334 0.014258623 0.16839242 0.019950062
+		 0.13659537 -0.018692315 0.074200869 -0.19281992 0.059275985 -0.20460299 0.059052944
+		 -0.19247139 0.096435666 -0.21037149 0.076119781 -0.21849826 0.076516271 -0.2144632
+		 0.096756577 -0.2064248 0.060064316 -0.22933546 0.05391109 -0.23999321 0.037296176
+		 -0.24893463 0.036881328 -0.24725184 0.10326576 -0.18749908 0.083598018 -0.19534117
+		 0.086892962 -0.19266984 0.10606515 -0.18496108 0.071752787 -0.20046535 0.056954741
+		 -0.23789951 0.038848042 -0.24109206 0.040432453 -0.2421056 0.12214065 0.087958217
+		 0.1299026 0.07762444 0.12943351 0.025444508 0.048803329 -0.18810046 0.14439332 0.06614086
+		 0.14130425 0.031466126 0.1597991 0.052543372 0.15890384 0.044610947 0.052031279 -0.19360878
+		 0.066050291 -0.19617076 0.13472986 0.011672974 0.054800034 -0.19390526 0.14306128
+		 0.021316797 0.14568281 0.018119454 0.16113639 0.030111432 0.16328728 0.025761127
+		 0.060062051 -0.25035894 0.060051799 -0.26112884 0.15108788 -0.12952295 0.15543568
+		 -0.099983364 0.059869051 -0.23939264 0.14592063 -0.15868437 0.038531899 -0.25008905
+		 0.037485361 -0.24158865 0.036971331 -0.24302155 0.099150777 -0.19558284 0.097169995
+		 -0.21332034 0.098505378 -0.21481127 0.10067427 -0.19129562 0.16219175 0.05905965
+		 0.1647954 0.063359559 0.15923429 0.036661267 0.16915202 0.069082856 0.12965262 0.097965717
+		 0.12621939 0.094866276 0.12372947 0.092006981 0.049684644 -0.19138296 0.059240699
+		 -0.23848531 0.077994347 -0.22349164 0.15156245 0.074894786 0.13703978 0.085698068
+		 0.13712442 -0.10433656 0.12627172 -0.10744643 0.13247252 -0.13470626 0.12711704 -0.16561347
+		 0.075018525 -0.24991781 0.11638486 -0.16887936 0.076769948 -0.2216965 0.059521556
+		 -0.2343291 0.080779314 -0.19917366 0.068220854 -0.20514038 0.079155326 -0.20349392
+		 0.065923452 -0.21032745 0.13149583 0.081386328 0.1458894 0.069957942 0.13398194 0.083576858
+		 0.14815426 0.072289258 0.062549233 -0.1945156 0.14122546 0.025948018 0.14352697 -0.080010951
+		 0.24573946 -0.059018672 0.12898517 -0.10445723 0.025995314 -0.12577832 0.34680605
+		 -0.04068315 0.23194623 -0.083434314 0.44556749 -0.025636852 0.33726209 -0.060820013
+		 0.54447609 -0.010422587 0.4438597 -0.037551314 0.0013006926 -0.2723 0.092098236 -0.25930876
+		 0.19872326 -0.21216324 0.30555856 -0.18052045 0.55744523 -0.11866102 0.48645556 -0.12801298
+		 0.4270975 -0.14604321 0.097280264 -0.24341732 0.16741031 -0.20552379 0.27700233 -0.16881499
+		 0.46710104 -0.12948644 0.37354589 -0.14598557 0.37216091 -0.14235979 0.46617359 -0.12574247
+		 0.4240675 -0.14225599 0.3075186 -0.17572287 0.16935009 -0.20041072 0.27518439 -0.16497004
+		 0.20077455 -0.20677581 0.55138803 -0.11465594 0.48192632 -0.12385637 0.49179578 -0.023609221
+		 0.099106908 -0.23748967 0.0086575747 -0.26497716 0.096781075 -0.25244454 0.087140918
+		 -0.10337594 0.4663592 -0.12708345 0.37243676 -0.14367294 0.4665429 -0.12825078 0.37271535
+		 -0.14481643 0.46672642 -0.12910679 0.37299424 -0.14565063 0.46691185 -0.12954175
+		 0.37327164 -0.14606398 0.27554649 -0.16633055 0.27590948 -0.16752011 0.27627331 -0.16839895
+		 0.27663779 -0.16885459 0.30712724 -0.17727351 0.42397064 -0.14362547 0.30673635 -0.17864859
+		 0.42430544 -0.144811 0.30634505 -0.17971292 0.4250105 -0.14567527 0.30595267 -0.18035924
+		 0.42598397 -0.14610901 0.48206007 -0.12527305 0.48267084 -0.12652105 0.48368627 -0.12746096;
+	setAttr ".uvtk[1000:1081]" 0.48499453 -0.12798172 0.1696136 -0.20205173 0.16947579
+		 -0.20350254 0.16899544 -0.20462975 0.16826719 -0.20532602 0.096623182 -0.25440869
+		 0.095983624 -0.256199 0.09493643 -0.2576786 0.093594491 -0.25873819 0.2003662 -0.20845324
+		 0.19995618 -0.20995072 0.1995452 -0.21113327 0.19913405 -0.21189329 0.55175203 -0.11604384
+		 0.55263966 -0.11725709 0.55397046 -0.11816594 0.5556227 -0.11865935 0.098749101 -0.23927248
+		 0.098389149 -0.24087963 0.09802556 -0.24217343 0.097656548 -0.24304301 0.0080768466
+		 -0.26697907 0.00694561 -0.26884288 0.005348742 -0.27042398 0.0034134984 -0.27160344
+		 0.12241685 0.083486497 -0.028240979 -0.21660972 0.1447196 0.061224461 0.13021731
+		 0.073009729 -0.20880574 0.51375264 -0.51802111 -0.11655813 -0.22352368 0.45333129
+		 -0.50795108 -0.2170576 -0.22101957 0.50747794 -0.2153427 0.510517 0.31322488 0.30645955
+		 0.0043025017 0.48171788 0.075828195 0.44998831 0.011844456 0.30815291 -0.038294733
+		 0.34594268 -0.066485465 0.50582868 0.051562071 0.25132817 -0.11292863 0.37934434
+		 -0.18316948 0.41474468 0.15133536 0.40894949 0.22929481 0.36199975 0.060625553 -0.19122502
+		 0.1295315 0.019665003 0.13935161 0.0084956586 0.069845438 -0.19535479 0.13156509
+		 0.014892668 0.061412215 -0.223986 0.053490162 -0.23747635 0.053892493 -0.23652902
+		 0.075627565 -0.25925323 0.076017022 -0.19682056 0.05525136 -0.23648757 0.056656361
+		 -0.24037799 0.054763556 -0.24064192 0.13372266 -0.047562391 0.073916435 -0.20541659
+		 0.12159312 -0.13801172 0.074605346 -0.23966077 0.074296832 -0.22877285 -0.63387465
+		 -0.15969741 -0.50364316 -0.22363248 -0.49435481 -0.22525173 -0.62139487 -0.16555151
+		 -0.50169444 -0.22654429 -0.58264399 -0.31652376 -0.59530318 -0.29719433 -0.59571922
+		 -0.29076687 -0.57957965 -0.31134295 -0.59479183 -0.28897825 -0.58183694 -0.279201
+		 -0.58885932 -0.3096531 -0.5812186 -0.31709388 -0.50946558 -0.26303738 -0.61079264
+		 -0.18221959 -0.5998109 -0.21966776 -0.52567196 -0.29772356 -0.58783853 -0.25863886;
+createNode polyMapCut -n "polyMapCut131";
+	rename -uid "39546C7F-4700-1273-E733-56BF2F903E0F";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 8 "e[1032]" "e[1036]" "e[1043]" "e[1126]" "e[1130]" "e[1138]" "e[1194]" "e[1812]";
+createNode polyTweakUV -n "polyTweakUV221";
+	rename -uid "9A8AA423-4C4B-03B2-7673-B5A2E73EC50D";
+	setAttr ".uopa" yes;
+	setAttr -s 1090 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" 0.086184561 0.048109412 0.087749302
+		 0.046972573 0.10500044 0.058209181 0.10412723 0.059733391 0.041985154 -0.011458024
+		 0.042363882 -0.011523128 0.031392753 -0.022182614 0.030600369 -0.022387847 -0.034945905
+		 0.14032418 -0.0080171227 0.11724734 0.017018914 0.15752953 -0.0094014406 0.18741363
+		 0.076375067 -0.074562401 0.076301217 -0.074166536 0.070741683 -0.088313937 0.070400149
+		 -0.089590073 0.080122113 -0.097224623 0.076117635 -0.091254056 0.04965055 -0.11351106
+		 0.052717924 -0.12162104 0.052296281 -0.018916249 0.05901444 0.0077078342 0.056646645
+		 0.0084128976 0.049850166 -0.018660784 0.056207478 -0.047236979 0.05412662 -0.047786176
+		 0.054347754 -0.076469898 0.056695163 -0.074905217 0.075943053 0.027792215 0.066489935
+		 0.005662024 0.067899406 0.0052820444 0.077143729 0.027147889 0.076390147 -0.019207388
+		 0.078432739 0.00084975362 0.074912608 0.0026885271 0.072226524 -0.019272983 0.080734432
+		 -0.030478209 0.081803918 -0.032632202 0.082012147 -0.041860491 0.08249712 -0.035477906
+		 0.063375771 0.00051450729 0.069755197 -0.010226429 0.065227926 -0.013660848 0.05738312
+		 -0.0038662255 0.061876059 -0.027061477 0.059882402 -0.01751408 0.060167849 -0.017354876
+		 0.062570095 -0.026967928 0.053510308 -0.010118186 0.059278309 -0.017636478 0.059270322
+		 -0.017500743 0.053897798 -0.0099925846 -0.10846072 0.035308719 -0.093224406 0.07624346
+		 -0.12136114 0.089125037 -0.13905585 0.050993443 -0.033134699 -0.046334863 -0.063451231
+		 -0.039897263 -0.085769951 -0.099021435 -0.048074901 -0.10216945 0.025627494 0.052874386
+		 0.014033139 0.023733497 0.035466671 0.015631139 0.047222018 0.041239917 0.082432508
+		 -0.036470771 0.082714826 -0.048095107 0.08296895 -0.047810733 0.082685143 -0.036019772
+		 0.079629451 -0.027457476 0.079781622 -0.027358055 0.076545775 -0.019757837 0.076356381
+		 -0.019550562 0.080189139 -0.060340852 0.082015008 -0.048297405 0.081910133 -0.048149109
+		 0.080153853 -0.060017407 0.13327169 -0.012654275 0.1231333 -0.044371754 0.12801111
+		 -0.047849715 0.13790846 -0.014997095 0.12636822 0.020115346 0.12986988 0.018764257
+		 0.13097239 0.043629467 0.12819952 0.043471813 0.090693533 -0.056914687 0.1066516
+		 -0.031200886 0.10321367 -0.028153896 0.087251902 -0.052801669 0.10276181 0.061424434
+		 0.12566221 0.063211381 0.12443775 0.065824091 0.10124695 0.063211501 0.08249557 0.050648928
+		 0.08036685 0.052063763 0.064629614 0.033101618 0.067095757 0.031960785 0.069254816
+		 0.030976772 0.061103582 0.007119894 0.071288347 0.030045033 0.099128187 0.034145623
+		 0.10815579 0.029353768 0.11239952 0.041962862 0.10491896 0.044114947 0.09128809 0.037767172
+		 0.091452777 0.043169022 0.078056097 0.026560128 0.082219839 0.023249567 0.080976784
+		 0.019387901 0.078543305 -0.0016514659 0.079924166 0.014780134 0.0528391 -0.0099982321
+		 0.059643924 -0.017611489 0.052852929 -0.010141686 -0.035453081 0.21901864 0.0086545944
+		 0.28749794 -0.016870379 0.3297703 -0.062989593 0.24675053 -0.088853657 0.18183285
+		 -0.11200452 0.19680029 -0.12278384 0.13801658 -0.10646743 0.13026386 -0.07960552
+		 0.1157828 -0.065037668 0.061632812 -0.05206728 0.099030733 0.070115954 -0.09065485
+		 0.058628887 -0.10507149 0.055930585 -0.10876477 0.069974542 -0.091680884 0.080720097
+		 -0.060934514 0.082483947 -0.048263967 0.080528975 -0.060929328 0.10718662 -0.074252903
+		 0.1186403 -0.040992111 0.10252213 -0.069767118 0.046656609 -0.049203217 0.04383105
+		 -0.049583077 0.04287371 -0.082731545 0.046308607 -0.08125484 0.049173623 -0.079654276
+		 0.061065018 -0.10155141 0.051923662 -0.078057528 0.051787853 -0.048294842 0.05671376
+		 -0.019263804 0.054645538 -0.019135654 0.058812231 -0.073398113 0.067613691 -0.092227101
+		 0.069870651 -0.089314163 0.06086728 -0.071924329 0.060082436 -0.046125889 0.06188637
+		 -0.045569777 0.063650012 -0.019448459 0.062151611 -0.019446492 0.060458541 -0.0194152
+		 0.064835966 0.006101191 0.058705747 -0.019368827 0.090806484 0.044055104 0.10574657
+		 0.052624106 0.10604984 0.054023206 0.10593575 0.0553689 0.12238663 0.056894779 0.12393528
+		 0.058178961 0.10570741 0.0567711 0.088956356 0.04595238 0.073018551 0.029236317 0.074629188
+		 0.028469324 0.070194304 -0.042001188 0.062806994 -0.070540547 0.071925819 -0.063221812
+		 0.076814294 -0.055786788 0.077268124 -0.067190081 0.080340147 -0.056447655 0.081027508
+		 -0.048781484 0.079822481 -0.03552258 0.079190731 -0.019601405 0.079510391 -0.019079953
+		 0.0803895 -0.029617548 0.079643816 -0.026531309 0.076200277 -0.016350329 0.078757197
+		 -0.024392068 0.074908674 -0.028955281 0.071308374 -0.029921234 0.068509877 -0.025068223
+		 0.070826709 -0.023762286 0.074783981 -0.021876395 0.073819518 -0.0072279274 0.078229666
+		 -0.020216972 0.057711303 -0.03257212 0.055970013 -0.032669067 0.060441077 -0.027185425
+		 0.061185181 -0.027158439 0.058933914 -0.027180269 0.059342504 -0.017672256 0.059724808
+		 -0.027210504 0.042789578 -0.01148434 0.052989602 -0.010193691 0.053198457 -0.010201454
+		 -0.16536194 0.0042577982 -0.19674921 0.022161603 -0.24557462 -0.027661622 -0.20359311
+		 -0.056989074 -0.16389889 -0.077177227 -0.21326718 -0.15473908 -0.16359702 -0.16719449
+		 -0.12370044 -0.092332184 -0.096498191 -0.028730094 -0.048978925 0.008526504 -0.077906311
+		 0.021014571 -0.014412642 -0.098446846 -0.023977786 -0.15911686 0.016089201 -0.14014453
+		 0.018257618 -0.092042387 0.021278143 -0.050735176 0.047080874 -0.018276691 0.028101265
+		 -0.01517576 0.0045329332 -0.0095060468 -0.010742664 0.034804821 -0.02075851 -0.0020421147
+		 0.063088834 0.063602746 0.099305212 0.065214455 0.085768104 0.079489946 0.064930201
+		 0.10212272 0.096182406 0.12241405 0.077088058 0.16232735 0.041876495 0.12668711 0.018041134
+		 0.097000897 -0.024756551 0.082490027 0.0015087128 0.06617105 0.079975277 -0.027103543
+		 0.08201611 -0.037036538 0.08221367 -0.036822319 0.081715256 -0.037222296 0.082135111
+		 -0.048357129 0.081852704 -0.037174612 0.071390599 -0.085805118 0.06550467 -0.09516418
+		 0.071092039 -0.087109745 0.076251537 -0.073662311 0.080374002 -0.060808063 0.080270112
+		 -0.060623646 0.13593936 0.044393063 0.12562954 0.061263561 0.13353646 0.044049501
+		 0.13359684 0.017408252 0.12476891 -0.007949084 0.12884891 -0.01027593 0.12513953
+		 0.043513119 0.11986762 0.055569887 0.1217804 0.043857753 0.11728829 -0.0032571256
+		 0.11040157 -0.03440249;
+	setAttr ".uvtk[250:499]" 0.12087184 -0.0055894554 0.072638273 -0.085463583
+		 0.098322809 -0.065403283 0.094297349 -0.061076164 0.12522316 0.05963546 0.084517181
+		 0.049294472 0.030026197 -0.022461832 0.041644573 -0.011351004 0.056000352 0.20129281
+		 0.033622444 0.24481022 -0.06234175 0.16155589 0.063343704 -0.098290384 0.076510489
+		 -0.074866831 0.056499481 -0.1298452 0.084256887 -0.10325292 0.054174662 0.0091640353
+		 0.049386978 -0.048791051 0.058248758 -0.046686947 0.069229484 0.0049242973 0.090068698
+		 0.044969141 0.07714504 -0.038592786 0.081774682 -0.04621619 0.08145234 -0.036174148
+		 0.079467952 -0.028906226 0.06356883 -0.01496926 0.054494679 -0.0065606534 0.061338842
+		 -0.032283664 0.059292972 -0.032541007 0.043700039 -0.011234716 0.043241382 -0.011406288
+		 -0.13355064 0.094311774 -0.15862012 0.060177803 -0.12963694 -0.014441311 -0.11451334
+		 -0.17265797 -0.068292618 -0.16901553 -0.0035389662 -0.050290108 0.042329252 0.077618003
+		 0.080399752 -0.026159734 0.080179393 -0.026736021 0.076250792 -0.019245028 0.079492003
+		 -0.027479589 0.076260298 -0.07248643 0.076247752 -0.073109299 0.14151669 0.014660001
+		 0.13738149 0.016119242 0.12286747 0.021552324 0.066357851 -0.074249655 0.069273949
+		 -0.079744816 0.12379205 0.068153381 0.063099265 0.0065671206 0.11799532 0.054589629
+		 0.08877492 0.03296572 0.07736367 -0.0039788485 0.075356424 0.010111928 0.041338623
+		 -0.011138305 0.029463589 -0.022530228 0.05292052 -0.0098075569 0.059466898 -0.017681926
+		 -0.089045584 0.26918381 -0.037145615 0.047349274 0.076693088 -0.075025707 0.08096531
+		 -0.060859084 0.082298607 -0.048362106 0.088914156 -0.10938615 0.060436964 -0.13804248
+		 0.11205286 -0.078765213 0.1143434 -0.03763327 0.052851975 -0.11209363 0.071807653
+		 -0.086622179 0.072473586 -0.077120483 0.072124302 -0.021436244 0.069595337 0.0058405101
+		 0.057159305 -0.027154744 0.045921385 -0.029638067 0.052945971 -0.032746509 0.054590523
+		 -0.032679945 0.058110237 -0.027156919 0.051057518 -0.032974377 0.032999158 -0.021687716
+		 0.033779025 -0.021406725 0.032152116 -0.021986485 -0.2627072 -0.13058537 0.1112932
+		 0.092002213 0.076925009 -0.019610763 0.077111095 -0.019203812 0.076708496 -0.019809395
+		 0.079403728 -0.027352899 0.076119632 -0.018876612 0.081610352 -0.037227929 0.071570754
+		 -0.084665596 0.13822711 0.044977367 0.11962229 0.023150057 0.11391985 -0.0009150207
+		 0.044470549 -0.097764194 0.04240799 -0.090235174 0.046716094 -0.10547879 0.040976703
+		 -0.0096403956 0.041031659 -0.0095557272 0.053144217 -0.0083969235 0.053072453 -0.0084741712
+		 0.041090846 -0.009469837 0.053208113 -0.0083185434 0.04115361 -0.009382695 0.053263605
+		 -0.0082396269 0.040941179 -0.010058239 0.040888667 -0.0099906921 0.052889049 -0.0088008046
+		 0.0528934 -0.0088655353 0.040930092 -0.009913072 0.052924037 -0.0087331831 0.040975928
+		 -0.0098339915 0.053006172 -0.0086603165 0.0669837 -0.030797362 0.067278862 -0.03072989
+		 0.06853646 -0.021137863 0.068272948 -0.021132648 0.067570031 -0.030663073 0.06878221
+		 -0.021146655 0.067728996 -0.030629516 0.068953156 -0.021175295 0.065444052 -0.031136841
+		 0.065756023 -0.03106609 0.066855848 -0.02119936 0.066498876 -0.021237224 0.066064656
+		 -0.030995905 0.067207098 -0.021165982 0.066370189 -0.03092593 0.067552686 -0.021135122
+		 0.07932061 -0.02675885 0.079333872 -0.026800603 0.081405818 -0.036694914 0.081408888
+		 -0.036650985 0.079349309 -0.026850432 0.081403434 -0.036746979 0.07936734 -0.026909977
+		 0.081401914 -0.036807954 0.079298794 -0.026852429 0.079298526 -0.026829869 0.081431359
+		 -0.036625892 0.081438243 -0.03660354 0.079300255 -0.026810676 0.081425369 -0.036649525
+		 0.07930401 -0.026794851 0.081420243 -0.036677152 0.07698366 -0.069445282 0.077003628
+		 -0.06934756 0.07049799 -0.081507981 0.070632041 -0.081520438 0.077020377 -0.069263726
+		 0.070368707 -0.081564903 0.077034712 -0.069194317 0.070478708 -0.081269622 0.076834232
+		 -0.070122898 0.076865911 -0.069992363 0.071090698 -0.081947327 0.071110606 -0.082204044
+		 0.076893389 -0.069868475 0.071046263 -0.081721306 0.076916158 -0.069754153 0.070974439
+		 -0.081535518 0.1105696 0.028845817 0.1103543 0.028959095 0.10399097 0.0071437657
+		 0.10432827 0.0068500638 0.11016631 0.029045224 0.10366744 0.0074279904 0.11000133
+		 0.029103816 0.10335463 0.0077039599 0.11221111 0.027789593 0.11184889 0.027982771
+		 0.10591525 0.0054526627 0.10632855 0.0051190555 0.11152011 0.028161973 0.10552043
+		 0.0057778955 0.11122656 0.028323472 0.10514319 0.0060943365 0.057928264 -0.056040019
+		 0.05766952 -0.05538094 0.037275791 -0.063941151 0.037406683 -0.064861268 0.057427526
+		 -0.054739028 0.037157893 -0.063038498 0.057202756 -0.054115444 0.037053108 -0.062157124
+		 0.059749067 -0.060067505 0.059376717 -0.059308946 0.038189173 -0.069307715 0.038397789
+		 -0.070319414 0.059021473 -0.058563262 0.037990689 -0.06830591 0.058682621 -0.057830453
+		 0.037803054 -0.067312449 0.061746061 -0.016438603 0.061872244 -0.016369522 0.066505194
+		 -0.025956243 0.066307008 -0.026010454 0.061949968 -0.016303837 0.066651285 -0.02591297
+		 0.062027693 -0.016237289 0.066749573 -0.025876164 0.061283648 -0.016771913 0.061354041
+		 -0.016717076 0.065600693 -0.02621077 0.065427721 -0.026255369 0.061426163 -0.016660184
+		 0.065778852 -0.02616404 0.061551452 -0.016595483 0.065962851 -0.026115298 0.0817644
+		 -0.047010899 0.081756294 -0.047023237 0.080262959 -0.05798462 0.080272049 -0.058004141
+		 0.081748158 -0.047044426 0.080252081 -0.057976723 0.081740171 -0.047075033 0.080239505
+		 -0.057981789 0.081802279 -0.047108442 0.081793576 -0.04709965 0.080285311 -0.058258951
+		 0.080287546 -0.058310956 0.081784725 -0.047096163 0.080281466 -0.058212847 0.081775635
+		 -0.047099352 0.080275863 -0.058173478 0.093181968 -0.018172115 0.092773557 -0.017775834
+		 0.077155948 -0.038725048 0.077526033 -0.039260775 0.092375934 -0.017386287 0.07680279
+		 -0.038199484 0.091988921 -0.017003596 0.076464117 -0.03768304 0.095526099 -0.020443857
+		 0.095054388 -0.020011902 0.079244733 -0.041725934 0.079684556 -0.04230383 0.094596863
+		 -0.019587159 0.078820646 -0.041156858 0.094153166 -0.019169539 0.078412533 -0.040596783
+		 0.11347085 0.051972359 0.11449945 0.051556885 0.11299676 0.053169936 0.11280751 0.053067684
+		 0.11568564 0.051245421 0.11319178 0.053247929 0.11690557 0.050991178 0.11342233 0.053324044
+		 0.028101087 -0.022386789 0.028099477 -0.022426575;
+	setAttr ".uvtk[500:749]" 0.075814664 -0.017291784 0.075803995 -0.017471373
+		 0.074746937 -0.081153452 0.073865891 -0.08263135 0.11243129 0.046475559 0.11279112
+		 0.046536744 0.041864157 -0.0076650083 0.059631884 -0.022087812 0.018934727 -0.053447872
+		 0.028893828 -0.021765053 0.028339386 -0.02226162 0.018656015 -0.048277587 0.028235376
+		 -0.022431076 0.075861245 -0.017248631 0.075825006 -0.017827392 0.075243711 -0.083536267
+		 0.072770327 -0.084350467 0.11328119 0.045529634 0.11334574 0.046813875 0.075304121
+		 -0.082837343 0.074827373 -0.081520438 0.028238893 -0.022312701 0.028160095 -0.022353768
+		 0.028124571 -0.022431105 0.028160214 -0.022433788 0.075842649 -0.017260075 0.075827122
+		 -0.017275035 0.075809538 -0.01758945 0.075816542 -0.017706931 0.073058218 -0.08392632
+		 0.073451459 -0.083330691 0.11289537 0.046622157 0.11308622 0.04671064 0.11292553
+		 0.0459418 0.11263263 0.046256244 0.077161252 -0.074967325 -0.025246531 -0.16751468
+		 -0.070753396 -0.17777795 0.081462026 -0.060519069 -0.025043249 -0.16595519 -0.070337325
+		 -0.1761651 -0.024843365 -0.16441512 -0.069930792 -0.17456615 0.076859266 -0.07517001
+		 0.076952636 -0.075116605 0.081266642 -0.060752451 0.081175119 -0.060851455 0.077052981
+		 -0.075049162 0.081362277 -0.060641706 0.097284436 -0.11962858 0.015844345 0.29578909
+		 0.040128589 0.25125921 0.12100446 -0.086307943 0.014521956 0.29423597 0.038990915
+		 0.25005156 0.013240576 0.29268727 0.037907839 0.24884862 0.093240619 -0.11477974
+		 0.094554543 -0.11639309 0.1179055 -0.083913177 0.11641562 -0.082714081 0.095902324
+		 -0.11800972 0.11943197 -0.085111469 0.048266053 -0.033199981 -0.20461929 0.027412355
+		 -0.16524547 0.063687861 0.056649745 -0.026990771 -0.20318109 0.026528299 -0.16399479
+		 0.063021362 -0.20172781 0.025593102 -0.16275203 0.062364519 0.049478769 -0.033133134
+		 0.049046695 -0.033168808 0.057253718 -0.027023509 0.057474434 -0.027056634 0.048659384
+		 -0.033184916 0.057010591 -0.026991785 0.044145823 -0.01083824 -0.11799687 0.19945008
+		 -0.094972134 0.27288854 -0.09605968 0.27357703 -0.11684549 0.19892788 -0.093882263
+		 0.27218497 -0.11571783 0.1984306 -0.092790425 0.27146506 0.044065297 -0.011027262
+		 0.044123054 -0.010963872 0.034613729 -0.021040559 0.034432054 -0.0211256 0.044154942
+		 -0.010899827 0.034808695 -0.020947948 0.080729634 -0.02480796 -0.22009137 -0.16408974
+		 -0.27155942 -0.13961607 -0.27342734 -0.14119744 -0.21879518 -0.16232789 -0.2697131
+		 -0.13802058 -0.21751845 -0.16056943 -0.26788297 -0.1364162 0.080604881 -0.025705844
+		 0.080648273 -0.025423467 0.077301443 -0.018376559 0.077287883 -0.018665701 0.080690175
+		 -0.025125146 0.077309877 -0.018063903 0.14937204 0.012182832 0.10044134 0.12561798
+		 0.11405301 0.092216849 0.14283723 0.045447648 0.099675417 0.1250183 0.11368978 0.092229247
+		 0.098983109 0.12444842 0.11344284 0.092369556 0.14493507 0.013377964 0.14633244 0.012975335
+		 0.14055371 0.045481563 0.13972545 0.045464277 0.14780647 0.012574136 0.14157104 0.045468509
+		 0.0593009 -0.017206237 -0.13941216 0.096538961 -0.12856889 0.13988376 0.054609954
+		 -0.0096332729 -0.13832188 0.096140623 -0.12751013 0.13956392 -0.13722342 0.095730901
+		 -0.12643754 0.13922697 0.059289813 -0.017373189 0.059302449 -0.017323405 0.054316878
+		 -0.0097648352 0.054201305 -0.0098243207 0.059319556 -0.01726833 0.054451346 -0.0097011775
+		 0.083466381 -0.047122478 -0.11825842 -0.1817081 -0.16880512 -0.1765781 0.083128035
+		 -0.034971178 -0.11760527 -0.18003112 -0.16788903 -0.17484003 -0.11696365 -0.17836779
+		 -0.16699705 -0.17311144 0.083203167 -0.047644079 0.08328867 -0.047482342 0.082987309
+		 -0.035462826 0.082917184 -0.035685152 0.083376467 -0.047308654 0.083057642 -0.035224795
+		 0.13674223 -0.053625703 0.062204182 0.20679992 0.082711995 0.16644412 0.14648336
+		 -0.018831521 0.061104357 0.20577753 0.081803679 0.16567826 0.060049057 0.20475936
+		 0.080970466 0.16493213 0.13218236 -0.050860733 0.13366085 -0.051783353 0.14332187
+		 -0.017619818 0.1418342 -0.017002076 0.1351797 -0.052705556 0.14486986 -0.018230766
+		 0.053984135 -0.11288083 0.054204583 -0.11332154 0.054086208 -0.11331898 0.054377049
+		 -0.11240834 0.05410713 -0.11442846 0.05434528 -0.11489874 0.054440677 -0.11681312
+		 0.0163607 -0.14514959 0.069958329 -0.092441261 -0.012084126 0.33616248 0.064418435
+		 -0.14495215 -0.25111631 -0.02285105 0.036904424 -0.029099688 0.03371489 -0.029907882
+		 0.12476939 0.068006158 0.12440038 0.067278683 0.12474519 0.067579091 0.12440819 0.06738776
+		 0.1243785 0.067690611 0.016472876 -0.14665437 0.01657632 -0.14820337 0.070260018
+		 -0.092475057 0.070115924 -0.092562079 0.070018679 -0.092536569 -0.01069665 0.33823368
+		 -0.0092567205 0.34032443 0.068051219 -0.15147781 0.06679523 -0.14929646 0.06558454
+		 -0.14712077 -0.25282919 -0.021457136 -0.25455004 -0.020027876 0.030710757 -0.030552045
+		 0.031721175 -0.030344784 0.032722294 -0.030130029 0.12430578 0.067607343 0.12422174
+		 0.067766786 0.044031173 -0.026827857 0.046215355 -0.029025555 0.055784225 -0.026925057
+		 0.054402232 -0.023750961 0.051341981 0.0040474236 0.036003858 -0.012727439 0.057094634
+		 -0.027194947 0.057048947 -0.027176037 0.045873642 -0.029509589 0.045884013 -0.029553816
+		 0.056965709 -0.027143925 0.045872808 -0.029452801 0.056844831 -0.027106375 0.045883417
+		 -0.029387534 0.056820631 -0.027098089 0.056650519 -0.027053207 0.045911491 -0.029307678
+		 0.04588443 -0.02937904 0.056440085 -0.02701135 0.045965612 -0.029234201 0.056219488
+		 -0.026978999 0.046045303 -0.029162884 0.055530012 -0.023405343 0.055562109 -0.023387268
+		 0.052668154 0.0067654401 0.052649468 0.0067100972 0.034018964 -0.013267905 0.034082234
+		 -0.013262689 0.042781174 -0.027232587 0.042725712 -0.027246386 0.054869562 -0.023611978
+		 0.056782812 -0.023017719 0.056220859 -0.023171097 0.05624184 0.0094774961 0.053867728
+		 0.0080944449 0.051926792 0.00512667 0.028169334 -0.013277337 0.031794697 -0.013405189
+		 0.035246432 -0.01300329 0.043538511 -0.026981026 0.040880889 -0.027876034 0.041866392
+		 -0.027544722 0.056012481 -0.023237675 0.05579567 -0.023308143 0.055308789 -0.02347587
+		 0.055088609 -0.023544908 0.052468508 0.0062366128 0.052220762 0.0056937933 0.052884519
+		 0.0075009167 0.052793503 0.0071622282 0.032804668 -0.013407677 0.033515394 -0.013313621
+		 0.034490734 -0.013215661;
+	setAttr ".uvtk[750:999]" 0.03487578 -0.013126209 0.042159826 -0.027443394 0.042446047
+		 -0.027344212 0.043046117 -0.027142286 0.043299794 -0.027057856 0.045696765 0.000849545
+		 0.042124063 0.0041693449 0.074631155 -0.015760571 0.034415632 -0.0060663223 0.074459076
+		 -0.015449911 0.074507892 -0.015920222 0.074333906 -0.015654087 0.074491501 -0.016084433
+		 0.055303931 0.011299938 0.074616373 -0.014427394 0.050262392 0.004583329 0.073986202
+		 -0.013497293 0.074299783 -0.014584929 0.073784739 -0.013743997 0.074138165 -0.014790535
+		 0.025895536 -0.013158023 0.022705257 -0.009246096 0.07417199 -0.016168207 0.015932471
+		 -0.018935323 0.074491948 -0.016278207 0.074351102 -0.01622057 0.074555755 -0.016435117
+		 0.074627727 -0.016300559 0.071165502 -0.004804641 0.07048437 -0.0032912195 0.070178002
+		 -0.0027328432 0.07115525 -0.0047761202 0.070111454 -0.0017367005 0.06883803 -0.00020337105
+		 0.067027748 0.0019586086 0.067412227 0.0013534129 0.071714669 -0.006391257 0.071890861
+		 -0.0058843791 0.071694165 -0.005448252 0.071590334 -0.0060021281 0.072585523 -0.0057969093
+		 0.064801425 0.0047996938 0.064462185 0.0042786896 0.064930052 0.0039506555 -0.31208155
+		 -0.10249621 -0.3139205 -0.097233772 0.073776156 -0.01507622 0.074266881 -0.014937788
+		 -0.31332648 -0.092146993 0.0043693781 -0.016066626 -0.31067488 -0.088275433 -0.31283331
+		 -0.086796701 0.074397057 -0.015606523 0.073975027 -0.015603632 0.074148536 -0.015895158
+		 0.074495196 -0.015925795 0.073639899 -0.015696406 0.011779577 -0.013887569 0.012082815
+		 -0.018709943 0.013923675 -0.018782169 0.073396444 -0.012367934 0.059218585 0.0065160841
+		 0.06613633 0.0029429197 0.071292102 -0.0051533282 0.070680827 -0.0043389499 0.063545585
+		 0.0046738088 0.071546793 -0.0059534013 0.072021216 -0.0073387027 0.066591561 0.0024954081
+		 0.063999921 0.0045161247 0.07120651 -0.0049185157 0.07186541 -0.0068565309 -0.30810547
+		 -0.089146018 -0.30519238 -0.089479148 0.010362655 -0.018780559 -0.30178422 -0.089323819
+		 -0.3009738 -0.10185432 -0.30529115 -0.10222471 -0.30876869 -0.10229033 0.074312419
+		 -0.01526466 0.071156502 -0.0048546791 0.070771426 -0.0042414665 -0.30373499 -0.093460262
+		 -0.30346525 -0.098078847 0.058965832 0.0075926483 0.073570222 -0.011821419 0.071090162
+		 -0.0043094158 0.070798635 -0.0038193464 0.071484804 -0.0036548078 0.066971391 0.0028651357
+		 0.072241008 -0.0068603754 0.06337133 0.0052672923 0.072067142 -0.0063688159 0.063802481
+		 0.0051588416 -0.31080064 -0.097821712 -0.3104347 -0.093056262 -0.30741158 -0.098134637
+		 -0.3071928 -0.09352982 0.073858678 -0.015352398 0.073514849 -0.015455514 0.031946063
+		 -0.12499204 0.02513063 -0.12890014 0.027729988 -0.13971558 0.034711361 -0.13578722
+		 0.017656088 -0.13352844 0.025695205 -0.027598873 0.025019169 -0.032507837 0.026520848
+		 -0.030938268 0.037647486 -0.14695972 0.030594826 -0.15054029 0.033775449 -0.16157952
+		 0.040988684 -0.15858987 0.022578478 -0.15441775 0.028625369 -0.024948567 0.028138638
+		 -0.029671744 0.029951811 -0.028562486 0.020739436 -0.066690207 0.017200351 -0.065345258
+		 0.017022848 -0.066610157 0.02065742 -0.067912906 0.013944387 -0.061940432 0.016997218
+		 -0.051921815 0.018458843 -0.04809764 0.018478155 -0.047813773 0.021063447 -0.073775262
+		 0.016808391 -0.072879314 0.01692009 -0.074499428 0.021349549 -0.075104386 0.011645198
+		 -0.074708879 0.018291593 -0.047247052 0.018998384 -0.045877606 0.019225121 -0.045223325
+		 -0.055487037 0.34755009 -0.049383402 0.3544094 0.027345538 -0.17342111 0.031736732
+		 -0.028097585 -0.042097092 0.35990623 0.034948111 -0.17245218 -0.032443881 0.36615059
+		 -0.03130424 0.36980167 0.030801535 -0.028333426 0.030535102 -0.022605181 0.026037455
+		 -0.16738078 0.030433655 -0.028410673 0.03466475 -0.16930521 0.034338355 -0.16668215
+		 0.040611386 -0.17067078 0.040592313 -0.16666394 0.022515535 -0.036331713 0.021564484
+		 -0.038509637 0.027925014 -0.10411203 0.029768825 -0.11449718 0.023726702 -0.034272298
+		 0.026839852 -0.093940377 0.018518448 -0.048243314 0.018822074 -0.046416759 0.018700004
+		 -0.046851426 0.020678401 -0.071160346 0.020967245 -0.065478861 0.021286845 -0.064280868
+		 0.020795584 -0.072462946 -0.033035278 0.36217824 -0.033541083 0.35824025 0.040671945
+		 -0.17467532 -0.034643173 0.35107803 -0.055279136 0.33856696 -0.05503118 0.34304518
+		 -0.055066943 0.34571809 0.031231761 -0.028228 0.015856981 -0.055775404 0.017811298
+		 -0.062773198 -0.041493535 0.35247707 -0.048949003 0.34766322 0.022999883 -0.11804953
+		 0.015749812 -0.12258708 0.021330714 -0.1070776 0.020114064 -0.095866382 0.021654248
+		 -0.03478089 0.013280869 -0.10051313 0.017470241 -0.064053267 0.014785647 -0.059084952
+		 0.016723394 -0.071368217 0.011882186 -0.07234773 0.016725779 -0.06999433 0.012184262
+		 -0.070170075 -0.049032569 0.35299724 -0.041703105 0.3585321 -0.0488621 0.35100949
+		 -0.041470408 0.35645178 0.032039762 -0.021975726 0.034801364 -0.1711731 0.040924251
+		 -0.031069309 0.053078771 -0.024012953 0.053733408 0.0066629648 0.047490358 0.0014167726
+		 0.066153884 -0.014089078 0.062996984 0.013986439 0.078682125 -0.0018721223 0.072560072
+		 0.020501286 0.08790797 0.0085027516 0.080884814 0.02565673 0.046225309 -0.0021143854
+		 0.034320056 -0.018897861 0.065410912 0.013630092 0.074835002 0.020256788 0.099757969
+		 0.012307048 0.093910813 0.026947767 0.082455099 0.026967824 0.056338131 0.0071693361
+		 0.033894598 -0.049072653 0.054010153 -0.044370681 0.087606013 -0.012060672 0.072604299
+		 -0.030587852 0.071875453 -0.029328644 0.086581886 -0.011144549 0.08222723 0.026515722
+		 0.074738026 0.020529747 0.034975231 -0.047172934 0.053732276 -0.043045461 0.06527257
+		 0.013675034 0.098883152 0.011563569 0.093169272 0.026310503 0.084488451 0.017226785
+		 0.056282103 0.0070192516 0.046180665 -0.0018358827 0.034846961 -0.018631577 0.044270217
+		 -0.014813453 0.086783707 -0.011324525 0.072021961 -0.029582918 0.086988032 -0.011506379
+		 0.072165847 -0.029834181 0.087193966 -0.011689872 0.072309673 -0.030084401 0.087400377
+		 -0.011874706 0.072455347 -0.030335188 0.053787529 -0.043311685 0.053842008 -0.043575108
+		 0.053896487 -0.043837845 0.053952217 -0.044102341 0.074757755 0.020478487 0.082261562
+		 0.026591271 0.074777365 0.020422995 0.082299531 0.026679724 0.074796796 0.020365924
+		 0.082344592 0.026774973 0.074816048 0.020309776 0.082396984 0.026871711 0.093307257
+		 0.026432306 0.093452513 0.026557624 0.09360224 0.026685566;
+	setAttr ".uvtk[1000:1089]" 0.093755305 0.026815653 0.034818172 -0.047496378 0.034629703
+		 -0.04785794 0.034408629 -0.048247933 0.034160078 -0.048656106 0.034745216 -0.018682152
+		 0.034641027 -0.018734097 0.034535229 -0.018787354 0.03442812 -0.018841922 0.0652982
+		 0.013676167 0.065325618 0.013669699 0.06535399 0.013658375 0.0653826 0.013644487
+		 0.099043906 0.011674851 0.099214971 0.011808634 0.099393606 0.011963725 0.099576235
+		 0.012132674 0.056288362 0.007055074 0.056296349 0.0070886314 0.05630672 0.0071195662
+		 0.05632025 0.0071469247 0.046179354 -0.0018984377 0.046182454 -0.0019592345 0.046191037
+		 -0.0020162165 0.04620564 -0.0020676851 -0.056217074 0.34866649 0.035013974 -0.020848498
+		 -0.042345047 0.36087984 -0.049840331 0.35540992 -0.31482992 -0.10319817 0.077311188
+		 -0.017724127 -0.25628009 -0.018569529 0.0087508559 -0.019017711 -0.31580332 -0.091009259
+		 -0.31670481 -0.096679807 0.016639233 -0.1497997 -0.16973951 -0.17832267 -0.11892101
+		 -0.18339682 -0.12955695 0.14014351 -0.14046872 0.096898794 -0.22140512 -0.16585428
+		 -0.11914444 0.19996268 -0.1665073 0.064370751 -0.20603293 0.028228045 -0.071177155
+		 -0.17940253 -0.025451392 -0.16909087 0.033626914 -0.021810874 0.027054906 -0.17180309
+		 0.024917603 -0.16369408 0.029373884 -0.023651719 0.026704192 -0.16986212 0.013297439
+		 -0.064402878 0.017577648 -0.04969275 0.017795205 -0.048923522 0.020716906 -0.038553238
+		 0.011428595 -0.077347785 0.018030763 -0.048112094 0.016307354 -0.054253191 0.016672611
+		 -0.053010106 0.019982338 -0.14420035 0.027189612 -0.026070818 0.014306307 -0.11152366
+		 0.022883177 -0.031869486 0.024237275 -0.029528528 0.073451966 -0.015311122 0.0065950751
+		 -0.014577806 0.014278382 -0.014324203 0.073867798 -0.015978247 0.0091533959 -0.01389797
+		 0.066274732 0.0036449432 0.072354138 -0.00524652 0.0727911 -0.0063802898 0.064282119
+		 0.0050257444 0.072972894 -0.0070075095 0.074166387 -0.011805743 0.070931494 -0.0028147697
+		 0.067782104 0.0016696453 0.031563818 -0.0023815036 0.074496061 -0.016138285 0.074675024
+		 -0.015283287 0.048683226 0.0080578327 0.074440539 -0.013350904 -0.0077666044 0.3424297
+		 0.041236043 -0.17830464 0.083692014 0.16722399 0.063348532 0.20782471 0.11458749
+		 0.092334688 0.10129434 0.12624347 0.041315913 0.252469 0.017203927 0.29734451;
+createNode polyMapCut -n "polyMapCut132";
+	rename -uid "C5361042-4153-1DE5-E01B-9DA48A0BB0A0";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 10 "e[10]" "e[29]" "e[79]" "e[143]" "e[292]" "e[305]" "e[434]" "e[1241]" "e[1243]" "e[1289]";
+createNode polyMapCut -n "polyMapCut133";
+	rename -uid "046291A6-4BB2-FB0A-9F2D-D2BDC843D4BB";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 10 "e[10]" "e[29]" "e[79]" "e[143]" "e[292]" "e[305]" "e[434]" "e[1240:1241]" "e[1243]" "e[1289]";
+createNode polyMapCut -n "polyMapCut134";
+	rename -uid "01B5328A-41FD-91C2-1C0D-3892941A3195";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 21 "e[8]" "e[10]" "e[29]" "e[55]" "e[72]" "e[79]" "e[143]" "e[166]" "e[188]" "e[292]" "e[305]" "e[372]" "e[417]" "e[434]" "e[1217]" "e[1221]" "e[1223]" "e[1240:1241]" "e[1243]" "e[1281]" "e[1289]";
+createNode polyTweakUV -n "polyTweakUV222";
+	rename -uid "D83FEFBD-4740-17AD-91E7-DCAD033D0A4C";
+	setAttr ".uopa" yes;
+	setAttr -s 1112 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" -0.17033932 0.1157862 -0.16967884 0.11584104
+		 -0.16408995 0.12309432 -0.16526243 0.1233725 -0.1906735 0.11696556 -0.19162992 0.11689028
+		 -0.19315931 0.10652784 -0.19223371 0.10673132 -0.19686285 0.1208626 -0.19252625 0.11955727
+		 -0.19612572 0.13300294 -0.20151427 0.13387632 -0.20484729 0.10205085 -0.20410019
+		 0.10397948 -0.21675356 0.10633827 -0.21834594 0.10395784 -0.17505857 0.095384873
+		 -0.17510054 0.096334554 -0.18130204 0.097142763 -0.1813601 0.096364684 -0.18316618
+		 0.11193693 -0.17923173 0.11122084 -0.17933497 0.11099244 -0.18301529 0.11171878 -0.18879023
+		 0.11491991 -0.18839312 0.11472804 -0.19428736 0.12035031 -0.1951749 0.12016524 -0.17404565
+		 0.11335386 -0.17887309 0.11224551 -0.17879716 0.11252458 -0.17377576 0.11358512 -0.18410423
+		 0.11730022 -0.17822734 0.11675818 -0.17838398 0.11478627 -0.18424788 0.1152928 -0.18555525
+		 0.12135974 -0.18719482 0.12086643 -0.18940252 0.11957494 -0.18656236 0.11905009 -0.17849973
+		 0.12196699 -0.18041697 0.12366769 -0.18173799 0.12494648 -0.18040928 0.12248299 -0.1819638
+		 0.12628779 -0.18459645 0.12666985 -0.18429467 0.12656042 -0.18199643 0.12619558 -0.190074
+		 0.12360719 -0.18586513 0.12696803 -0.18619737 0.12700033 -0.1908541 0.12364587 -0.17785847
+		 0.11080522 -0.1859093 0.10911603 -0.18726686 0.10938442 -0.17701414 0.11080713 -0.1775111
+		 0.11513955 -0.17510924 0.11545313 -0.17237502 0.12576604 -0.17534113 0.12498009 -0.18186858
+		 0.11144919 -0.18118414 0.10899395 -0.1802685 0.10987598 -0.17879322 0.11127806 -0.18502614
+		 0.10436887 -0.18957075 0.10262934 -0.18966377 0.10141055 -0.18501313 0.10344128 -0.18187179
+		 0.10822523 -0.18180279 0.10753427 -0.1792597 0.10888571 -0.17937954 0.10946245 -0.19505157
+		 0.10703699 -0.18934532 0.10728625 -0.18933068 0.10836116 -0.19482864 0.10845483 -0.1571798
+		 0.09811867 -0.16317818 0.096636094 -0.16292647 0.095514186 -0.15672538 0.09673918
+		 -0.14985815 0.1056549 -0.14904109 0.10401244 -0.13651738 0.11016542 -0.13826206 0.11203814
+		 -0.16924337 0.099088438 -0.16403189 0.10117308 -0.16417655 0.10223482 -0.16933236
+		 0.10001961 -0.16647789 0.1237449 -0.11191764 0.11661584 -0.10798785 0.11381084 -0.16768888
+		 0.12408489 -0.17173722 0.11570162 -0.17246929 0.1156692 -0.17608014 0.11220575 -0.17569086
+		 0.11235446 -0.17532602 0.11253244 -0.17913553 0.11146934 -0.17497137 0.11271126 -0.15980253
+		 0.12035149 -0.15553299 0.11966098 -0.15021774 0.1260556 -0.15727112 0.12199587 -0.16567674
+		 0.11745715 -0.16745821 0.11629803 -0.17353967 0.1138363 -0.17236379 0.11543847 -0.17219386
+		 0.11720341 -0.17838505 0.11869353 -0.1725553 0.11878404 -0.18722072 0.12342009 -0.18490371
+		 0.12675709 -0.18789902 0.12348148 -0.20630559 0.13473451 -0.2082822 0.15044761 -0.21346697
+		 0.15000135 -0.21161458 0.13519055 -0.20606777 0.12224644 -0.21080229 0.12254071 -0.20013317
+		 0.11322165 -0.19765678 0.11317153 -0.19420299 0.11310024 -0.18465719 0.10922904 -0.19103792
+		 0.1124009 -0.21998994 0.1015823 -0.19741374 0.13692647 -0.19547167 0.13795614 -0.22147761
+		 0.099149115 -0.19606645 0.10100508 -0.18951143 0.1038234 -0.19577664 0.10256482 -0.16879866
+		 0.095052518 -0.16339883 0.097762413 -0.16893616 0.096111871 -0.18703729 0.11430348
+		 -0.18655607 0.11417884 -0.19066378 0.12120778 -0.19156745 0.12098009 -0.19247615
+		 0.12076236 -0.19950423 0.13583571 -0.1933887 0.12051649 -0.18795747 0.11457659 -0.18344697
+		 0.11240054 -0.1833134 0.11215592 -0.19600764 0.12007923 -0.20613298 0.13169676 -0.22269875
+		 0.125265 -0.19681013 0.11998612 -0.18950766 0.11533923 -0.18982372 0.11556835 -0.18388009
+		 0.1134714 -0.1837936 0.11318303 -0.18368769 0.11291427 -0.17895606 0.1119817 -0.18357563
+		 0.11264593 -0.16795471 0.11616767 -0.15988842 0.12230295 -0.16083577 0.12236512 -0.16186514
+		 0.1225881 -0.12850794 0.12768668 -0.15475914 0.13812155 -0.16293076 0.12278891 -0.16906813
+		 0.1159401 -0.17464438 0.11291695 -0.17432961 0.11312354 -0.19047865 0.11725939 -0.19755462
+		 0.12004346 -0.19887406 0.1210388 -0.19574514 0.12067205 -0.20003954 0.11949218 -0.1941599
+		 0.11626134 -0.19275114 0.12048102 -0.18869928 0.11989988 -0.18334717 0.12080029 -0.18379673
+		 0.11920569 -0.18424511 0.11824621 -0.1827513 0.11339707 -0.1807338 0.11319638 -0.18237281
+		 0.11757342 -0.18294182 0.12225071 -0.18190518 0.12271542 -0.18244839 0.12528834 -0.1825459
+		 0.12468687 -0.18268809 0.12350911 -0.17967638 0.12215546 -0.18294388 0.12233675 -0.17892593
+		 0.12321395 -0.17840642 0.12311012 -0.18185258 0.12645414 -0.18192181 0.12638491 -0.1816687
+		 0.12656781 -0.18553784 0.12690595 -0.18177387 0.12652683 -0.1926069 0.11681244 -0.18859926
+		 0.12352571 -0.18932381 0.12357548 -0.16903761 0.11700148 -0.16659692 0.11727309 -0.16058698
+		 0.12660843 -0.1639728 0.12637204 -0.16688299 0.12624139 -0.16535673 0.13765228 -0.16859469
+		 0.13890797 -0.16932616 0.12595177 -0.17321506 0.11621077 -0.17909008 0.11027075 -0.1784353
+		 0.11028922 -0.17969766 0.12417644 -0.18030766 0.14266807 -0.18696809 0.1425193 -0.18446049
+		 0.12206304 -0.18327317 0.1143629 -0.18285382 0.11152858 -0.18175545 0.11034388 -0.18071043
+		 0.11018432 -0.18228379 0.10903705 -0.17976239 0.10983784 -0.17768446 0.11655653 -0.16890946
+		 0.12445974 -0.177178 0.12618643 -0.18424317 0.12950522 -0.18470678 0.15202653 -0.19119379
+		 0.15256149 -0.19087496 0.13126153 -0.18780634 0.11866356 -0.18798736 0.11214269 -0.18493292
+		 0.11139572 -0.18175571 0.10679872 -0.18505748 0.10619933 -0.18502906 0.10529823 -0.18512386
+		 0.10794828 -0.18939649 0.10615418 -0.18507777 0.10709486 -0.21350518 0.11076028 -0.23047452
+		 0.11895747 -0.21505618 0.10860265 -0.20342921 0.10589523 -0.19553182 0.10409016 -0.1952626
+		 0.10559214 -0.13305613 0.10612405 -0.11584386 0.11943389 -0.13483956 0.10817034 -0.14815679
+		 0.10232467 -0.15815523 0.10091031 -0.15768453 0.099521108 -0.13974783 0.11371715
+		 -0.1329616 0.13031429 -0.14120343 0.11516387 -0.15913585 0.10368974 -0.16382697 0.10003678;
+	setAttr ".uvtk[250:499]" -0.15866664 0.10231883 -0.1750969 0.097210445 -0.16904631
+		 0.097133912 -0.16916505 0.098132469 -0.11993793 0.12221659 -0.17101815 0.11572231
+		 -0.19132718 0.10692541 -0.18974677 0.11705816 -0.19748858 0.15191525 -0.20276704
+		 0.15123188 -0.20135728 0.12149233 -0.20163742 0.13453525 -0.20552568 0.10006765 -0.1813682
+		 0.095457502 -0.17503288 0.094359495 -0.17944089 0.11076248 -0.18751195 0.11442042
+		 -0.18917322 0.11510981 -0.1787248 0.11280204 -0.16848192 0.11603243 -0.19026446 0.11881915
+		 -0.18947208 0.11474926 -0.18574363 0.11373872 -0.18424827 0.12193669 -0.18240258
+		 0.12551254 -0.18241879 0.12272981 -0.17991579 0.12336714 -0.17944837 0.12330971 -0.19466349
+		 0.11669776 -0.19361982 0.11675319 -0.18788853 0.10928244 -0.17623991 0.11089153 -0.1711778
+		 0.11646641 -0.1717177 0.14033437 -0.17584497 0.14188498 -0.18012813 0.11426676 -0.18288919
+		 0.11706788 -0.18166073 0.10529632 -0.1817001 0.10606203 -0.17952207 0.10998229 -0.18193224
+		 0.10891441 -0.20212545 0.10958541 -0.20272084 0.10775001 -0.14643809 0.098805375
+		 -0.14732161 0.1005813 -0.15069929 0.10723693 -0.17505875 0.098783024 -0.17510864
+		 0.098022915 -0.16547343 0.14344376 -0.17904231 0.11171664 -0.14462999 0.13308579
+		 -0.16547272 0.11843702 -0.17876032 0.12065825 -0.17453071 0.11999694 -0.18882969
+		 0.11714295 -0.19044402 0.10714702 -0.18656197 0.12336302 -0.18521807 0.12684429 -0.21746179
+		 0.13559264 -0.18340775 0.10881133 -0.20623125 0.098086186 -0.19631872 0.099424966
+		 -0.18943627 0.1050093 -0.17498961 0.093239196 -0.18141243 0.094429679 -0.16866919
+		 0.093972839 -0.163636 0.098916925 -0.19547528 0.13788062 -0.21244195 0.12822723 -0.20592168
+		 0.12321598 -0.18083224 0.11662368 -0.17591533 0.12126428 -0.17837334 0.11901204 -0.17619571
+		 0.11927574 -0.17724982 0.12282906 -0.17783073 0.12297089 -0.18155229 0.1266115 -0.17700785
+		 0.12283387 -0.19504467 0.10616813 -0.19600001 0.10600979 -0.19409826 0.10634813 -0.16244781
+		 0.13687432 -0.17607173 0.15033036 -0.17903368 0.10762916 -0.17893293 0.10694466 -0.17912906
+		 0.10828761 -0.182016 0.10954372 -0.17964408 0.11048219 -0.18516366 0.10878972 -0.2119047
+		 0.11271293 -0.13141599 0.1040119 -0.15147904 0.10876609 -0.15963694 0.10508785 -0.18119594
+		 0.098431744 -0.1811488 0.098977752 -0.18128386 0.097825475 -0.18564507 0.11743307
+		 -0.18551496 0.11744618 -0.1841583 0.12304658 -0.18425193 0.12306118 -0.18538508 0.11745891
+		 -0.18406478 0.12303182 -0.18525562 0.1174714 -0.18397138 0.12301695 -0.18637148 0.11735526
+		 -0.18624058 0.11736959 -0.18468234 0.12312692 -0.18477705 0.12314069 -0.18610963
+		 0.11738363 -0.18458793 0.12311289 -0.18597892 0.11739728 -0.18449369 0.12309885 -0.18083453
+		 0.12300406 -0.18090317 0.12298981 -0.18011585 0.11642791 -0.18008071 0.1164164 -0.18097219
+		 0.12297533 -0.18015042 0.11643995 -0.18104166 0.12296096 -0.18018439 0.11645243 -0.18046448
+		 0.12308092 -0.18053195 0.12306733 -0.17990965 0.11636943 -0.17986998 0.11636061 -0.18059969
+		 0.12305362 -0.17994797 0.1163787 -0.18066773 0.12303967 -0.17998558 0.11638854 -0.18239921
+		 0.11170594 -0.18241468 0.11179329 -0.18543649 0.11171556 -0.18542373 0.11160252 -0.1824303
+		 0.11187942 -0.18544945 0.11182768 -0.18244615 0.1119642 -0.18546265 0.11193872 -0.18231744
+		 0.11119444 -0.18233177 0.11128945 -0.18536597 0.11108027 -0.1853542 0.11096201 -0.18234634
+		 0.11138318 -0.1853779 0.11119763 -0.18236107 0.11147571 -0.18539 0.1113141 -0.20073491
+		 0.11551694 -0.20069697 0.11571235 -0.20768538 0.11988545 -0.20771995 0.1198296 -0.20065862
+		 0.11590389 -0.20765731 0.11993701 -0.20061991 0.1160915 -0.20763466 0.11998499 -0.2009725
+		 0.11430866 -0.20093176 0.11452699 -0.20797288 0.11917735 -0.20803007 0.11908848 -0.20089099
+		 0.11474101 -0.20792088 0.11926175 -0.20085022 0.11495075 -0.20787311 0.11934186 -0.15444461
+		 0.11463095 -0.15460828 0.11502171 -0.16132531 0.11026377 -0.16126111 0.11001707 -0.1547645
+		 0.11541618 -0.1613858 0.1105097 -0.15491334 0.11581386 -0.16144249 0.11075474 -0.15357336
+		 0.11274821 -0.15376988 0.11312593 -0.16096535 0.10895098 -0.16088542 0.10870156 -0.15396062
+		 0.11350835 -0.16104177 0.10919971 -0.15414497 0.11389548 -0.16111472 0.1094479 -0.17461088
+		 0.10151229 -0.17458519 0.10162792 -0.18087569 0.10057373 -0.18090335 0.10050643 -0.17455849
+		 0.10174451 -0.18084601 0.10064281 -0.17453131 0.10186205 -0.18081495 0.10071323 -0.17473379
+		 0.1008913 -0.17471293 0.10100249 -0.18102065 0.10019738 -0.18104044 0.10013405 -0.17469135
+		 0.10111404 -0.18099901 0.10026184 -0.17466894 0.10122619 -0.18097505 0.10032792 -0.18325576
+		 0.12608841 -0.18321243 0.12606362 -0.18230498 0.12572816 -0.18229219 0.12574762 -0.18316951
+		 0.12603885 -0.18231806 0.12570852 -0.18312678 0.12601405 -0.18233135 0.12568834 -0.1835008
+		 0.12622407 -0.18345621 0.12619972 -0.18223643 0.12583342 -0.18222517 0.12585101 -0.18341193
+		 0.12617534 -0.18224803 0.12581554 -0.183368 0.12615097 -0.18225992 0.12579727 -0.1893416
+		 0.11200318 -0.18934435 0.11214945 -0.19435093 0.11320321 -0.1943669 0.11302591 -0.18934742
+		 0.11229435 -0.19433525 0.113378 -0.18935075 0.11243794 -0.1943199 0.11355022 -0.18933287
+		 0.11116926 -0.18933374 0.11132268 -0.19444335 0.11219347 -0.19446221 0.11200223 -0.18933496
+		 0.11147479 -0.19442499 0.11238215 -0.18933657 0.11162571 -0.19440705 0.11256848 -0.16460261
+		 0.10596702 -0.16460839 0.10609207 -0.16948882 0.10334513 -0.16948387 0.1032213 -0.1646128
+		 0.10621355 -0.16949388 0.10346828 -0.16461566 0.10633121 -0.16949895 0.10359073 -0.16454092
+		 0.10521192 -0.16455433 0.10535309 -0.16946343 0.10264877 -0.16945812 0.10252089 -0.16456619
+		 0.10549165 -0.16946861 0.10277585 -0.16457656 0.10562743 -0.16947374 0.10290227 -0.14345261
+		 0.13596147 -0.14355776 0.13664865 -0.14310381 0.13536501 -0.14323333 0.13541406 -0.14373907
+		 0.13722134 -0.14302656 0.13518488 -0.14398471 0.13761985 -0.14305612 0.13485187 -0.1874043
+		 0.10806162 -0.18771371 0.10798646;
+	setAttr ".uvtk[500:749]" -0.18007943 0.11201537 -0.1800015 0.11187378 -0.21215567
+		 0.12869078 -0.21248195 0.12775177 -0.14729515 0.12137098 -0.14650282 0.12004865 -0.1831809
+		 0.11773047 -0.17842939 0.11599705 -0.18401912 0.10000665 -0.18496415 0.1085958 -0.18705115
+		 0.10815019 -0.18535802 0.10023475 -0.18808421 0.10789291 -0.18017235 0.11217613 -0.17992333
+		 0.11171225 -0.21228042 0.13036633 -0.21339217 0.12707651 -0.149012 0.1233734 -0.14459172
+		 0.11805297 -0.21220008 0.12999135 -0.21215212 0.1293987 -0.18716821 0.10812084 -0.18728611
+		 0.10809142 -0.1878365 0.10795558 -0.18795958 0.10792426 -0.18014094 0.11212323 -0.18010992
+		 0.11206994 -0.17997429 0.11182088 -0.17994827 0.11176682 -0.21301776 0.12742352 -0.21272734
+		 0.12764037 -0.14587465 0.11938233 -0.14523694 0.11871726 -0.14845213 0.12270785 -0.14787921
+		 0.12204028 -0.20723428 0.094754644 -0.18085992 0.14545941 -0.17614707 0.1440112 -0.19674456
+		 0.096780904 -0.18075007 0.14493507 -0.17608321 0.14361066 -0.18064418 0.14441258
+		 -0.17602316 0.14321202 -0.20678051 0.096330471 -0.20693611 0.095806606 -0.19661391
+		 0.097616382 -0.19654705 0.098032601 -0.20708743 0.095281251 -0.19667977 0.09719909
+		 -0.17495462 0.091190763 -0.20821819 0.15209961 -0.20266888 0.15317857 -0.16845116
+		 0.092144229 -0.20823428 0.15179378 -0.20269367 0.15281475 -0.20824847 0.15148675
+		 -0.20271561 0.15245104 -0.17496344 0.092188157 -0.17495915 0.091862924 -0.1685172
+		 0.092723645 -0.16855112 0.093011655 -0.17495611 0.091530479 -0.16848394 0.092434503
+		 -0.17658782 0.12287883 -0.16598338 0.11725396 -0.17603174 0.11087335 -0.18132913
+		 0.12665239 -0.16610074 0.11725795 -0.17607307 0.11087746 -0.16621691 0.11726218 -0.17611316
+		 0.11088116 -0.17678031 0.12285355 -0.17671612 0.12286153 -0.18140507 0.1266405 -0.18144143
+		 0.12663436 -0.17665187 0.12286996 -0.18136758 0.12664631 -0.19648495 0.11664614 -0.2120001
+		 0.12246633 -0.21888646 0.13561136 -0.21916154 0.13562268 -0.21177325 0.12248135 -0.21861342
+		 0.13560045 -0.21154776 0.12249613 -0.21834251 0.13558942 -0.19560942 0.1166656 -0.19589874
+		 0.11665845 -0.19706663 0.10585616 -0.19682178 0.1058949 -0.19619063 0.11665204 -0.19731197
+		 0.10581953 -0.1815884 0.10403673 -0.16543493 0.13876718 -0.16245991 0.13774896 -0.16246191
+		 0.13790339 -0.16541815 0.1385619 -0.16245985 0.13759232 -0.16540301 0.1383552 -0.1624611
+		 0.13743323 -0.18162167 0.10462988 -0.18161072 0.10443241 -0.17884564 0.10609127 -0.17887488
+		 0.10629217 -0.18159965 0.10423461 -0.17881404 0.10588748 -0.14506993 0.095787115
+		 -0.18423101 0.15547788 -0.17519048 0.15479726 -0.12898561 0.10030068 -0.18433139
+		 0.15482748 -0.1753867 0.1539191 -0.1844267 0.15418017 -0.17556098 0.15305448 -0.14570525
+		 0.097223826 -0.14549205 0.096747942 -0.12972358 0.10149247 -0.13010237 0.10208184
+		 -0.14528027 0.096268959 -0.12934837 0.10089649 -0.1867536 0.1270304 -0.1882008 0.10926724
+		 -0.20095226 0.11314041 -0.19220456 0.1236797 -0.18814185 0.10927064 -0.20079646 0.11315716
+		 -0.18808284 0.10927285 -0.20064208 0.11317308 -0.18648723 0.12702328 -0.18657526
+		 0.1270265 -0.19176885 0.12367058 -0.19155505 0.12366548 -0.18666402 0.12702897 -0.19198528
+		 0.12367529 -0.18980774 0.099389352 -0.17193615 0.14205658 -0.16871274 0.14030397
+		 -0.18501967 0.10190297 -0.17189261 0.14173532 -0.16868547 0.14004463 -0.1718505 0.14141428
+		 -0.16866073 0.13978493 -0.18973683 0.10034511 -0.18976007 0.10002688 -0.18501496
+		 0.10238562 -0.18501332 0.10262737 -0.18978374 0.099708296 -0.18501709 0.10214407
+		 -0.16252735 0.093761511 -0.19729838 0.15422076 -0.19094017 0.15529537 -0.15597227
+		 0.094517477 -0.19733813 0.15378934 -0.19099805 0.15477848 -0.19737598 0.15335852
+		 -0.19105133 0.15426457 -0.16271165 0.094570525 -0.1626499 0.094297178 -0.15620252
+		 0.095206864 -0.15631953 0.095555492 -0.16258845 0.094027348 -0.15608683 0.0948608
+		 -0.19564074 0.13918096 -0.19571033 0.13992852 -0.24591866 0.10416199 -0.2456378 0.10483087
+		 -0.19583771 0.14103144 -0.24617463 0.10298205 -0.24622408 0.10158784 -0.18752825
+		 0.144862 -0.22270785 0.097072907 -0.21344832 0.1508953 -0.18142596 0.093389757 -0.16003904
+		 0.12661636 -0.17475533 0.11734297 -0.1742999 0.11737657 -0.16536292 0.14510864 -0.16322085
+		 0.14339018 -0.16538885 0.14596152 -0.16534671 0.14720255 -0.16547981 0.14870614 -0.1877251
+		 0.14558822 -0.1879409 0.14632422 -0.22368689 0.095113046 -0.22336984 0.095761247
+		 -0.22304057 0.096417435 -0.21345362 0.15115494 -0.21345684 0.15141088 -0.18150756
+		 0.092369743 -0.18147877 0.092718132 -0.18145147 0.093058445 -0.15986773 0.12662858
+		 -0.15969482 0.12664133 -0.1738508 0.11736581 -0.17400309 0.11737183 -0.17415267 0.11737544
+		 -0.10681155 0.11318351 -0.10651109 0.1121164 -0.17571673 0.11735905 -0.17556819 0.119208
+		 -0.17762351 0.11857025 -0.17771003 0.11606482 -0.17943305 0.11273933 -0.17739075
+		 0.11228449 -0.17819792 0.11892266 -0.17812967 0.11887469 -0.17592043 0.11931587 -0.17599282
+		 0.11929219 -0.17805368 0.11882541 -0.17585012 0.11932931 -0.17797646 0.11878262 -0.17578509
+		 0.11932998 -0.17796263 0.11877415 -0.17788085 0.11873064 -0.17571151 0.11932062 -0.17577267
+		 0.1193318 -0.17780179 0.11868864 -0.17566201 0.11929778 -0.17773581 0.11864872 -0.17562866
+		 0.11926871 -0.17787179 0.11601648 -0.17787558 0.11601418 -0.17954594 0.11268324 -0.17955461
+		 0.11267907 -0.17685109 0.11194629 -0.1768755 0.11196131 -0.17551291 0.11742895 -0.17550343
+		 0.11742841 -0.17777807 0.11604192 -0.1780163 0.11602064 -0.17795435 0.11600522 -0.17909342
+		 0.11304099 -0.17927232 0.1128654 -0.17954054 0.11270169 -0.17579743 0.11118428 -0.17631689
+		 0.11157662 -0.17722881 0.11217252 -0.17563024 0.11739375 -0.1752331 0.1174437 -0.17538199
+		 0.1174446 -0.17793033 0.11600611 -0.17790413 0.11600893 -0.17784023 0.11602395 -0.17780888
+		 0.11603252 -0.17959085 0.11266962 -0.17958295 0.11268214 -0.17936605 0.11278973 -0.17947131
+		 0.11272315 -0.1764743 0.11169285 -0.17667457 0.1118312 -0.1770235 0.11205;
+	setAttr ".uvtk[750:999]" -0.17714027 0.1121167 -0.17542371 0.11744101 -0.17546412
+		 0.11743564 -0.17555159 0.11741852 -0.1755906 0.11740672 -0.17750087 0.11201332 -0.17752483
+		 0.11140887 -0.17642911 0.10954923 -0.17668873 0.11144782 -0.17686604 0.11009146 -0.17657787
+		 0.10951201 -0.17702509 0.11004565 -0.17675596 0.1094516 -0.17901957 0.11259926 -0.17704304
+		 0.11076284 -0.17828012 0.11261836 -0.17755625 0.11139373 -0.17719559 0.11072234 -0.17764448
+		 0.11129136 -0.1773355 0.11066536 -0.17579576 0.11112285 -0.17585632 0.11057679 -0.17574888
+		 0.10875625 -0.17459303 0.11082513 -0.17629386 0.10900069 -0.17600098 0.10856099 -0.17648815
+		 0.10890038 -0.17628494 0.10835428 -0.17856252 0.11218179 -0.17854342 0.11222566 -0.1785768
+		 0.11227513 -0.17861652 0.11224214 -0.17859048 0.11236865 -0.17851597 0.11255819 -0.17853752
+		 0.11279885 -0.17856538 0.11282939 -0.17837927 0.11202357 -0.17851636 0.11204002 -0.17852676
+		 0.11206178 -0.17840561 0.11203978 -0.17878073 0.11207939 -0.17846689 0.11275516 -0.17850471
+		 0.11279149 -0.17849335 0.11278204 -0.15946028 0.13723534 -0.15916651 0.13717264 -0.17523038
+		 0.10758767 -0.17565034 0.10746265 -0.15885478 0.13697749 -0.17377645 0.10956258 -0.15863562
+		 0.13660234 -0.15834993 0.13670915 -0.17588872 0.10789276 -0.17550863 0.1079827 -0.1757395
+		 0.10825513 -0.17606059 0.10811553 -0.17513046 0.10829774 -0.17450932 0.11012853 -0.17409548
+		 0.11040116 -0.17431611 0.11059351 -0.17796716 0.11189545 -0.1786229 0.11314552 -0.17851171
+		 0.11277542 -0.17847717 0.11208738 -0.17923197 0.11329541 -0.17852709 0.11284731 -0.17915392
+		 0.11296365 -0.17834714 0.11199889 -0.17852291 0.11278025 -0.17851108 0.11281423 -0.17851341
+		 0.11212514 -0.17836276 0.11201704 -0.15886316 0.13643587 -0.15905795 0.13621545 -0.17386597
+		 0.1102571 -0.15926531 0.13592923 -0.15978566 0.13677841 -0.15965918 0.13698095 -0.15954944
+		 0.13712537 -0.17573667 0.10765956 -0.17910206 0.11300019 -0.17911732 0.11312795 -0.15931538
+		 0.13637084 -0.1595113 0.13668096 -0.1786328 0.1130418 -0.17800757 0.11196525 -0.17853081
+		 0.11215559 -0.17853129 0.11218477 -0.17869565 0.11220435 -0.17844325 0.1126231 -0.17846036
+		 0.11202312 -0.17850092 0.11279316 -0.17849228 0.11203349 -0.17849711 0.11278365 -0.15926766
+		 0.13703674 -0.15900397 0.13681555 -0.15938476 0.13688087 -0.15915474 0.13661474 -0.17533845
+		 0.10775647 -0.17493761 0.10805611 -0.18379477 0.097950585 -0.18413374 0.098183282
+		 -0.18439922 0.097578175 -0.18393269 0.097312339 -0.18419978 0.098276861 -0.19299075
+		 0.097695 -0.19224885 0.099501409 -0.19324586 0.099233456 -0.18412182 0.096585341
+		 -0.184688 0.096909262 -0.18501428 0.09618748 -0.18424752 0.095743127 -0.18507704
+		 0.097074635 -0.19484153 0.097563304 -0.19420335 0.098990165 -0.19515315 0.098734178
+		 -0.18339536 0.099087156 -0.18385574 0.098838128 -0.18383834 0.098793663 -0.18342844
+		 0.099036433 -0.1839157 0.098859049 -0.18536767 0.098265208 -0.1855987 0.10000695
+		 -0.18575355 0.099931665 -0.1834797 0.098970152 -0.18371138 0.098783024 -0.18368015
+		 0.098825999 -0.18346861 0.098976798 -0.1830124 0.098879613 -0.18672565 0.098002948
+		 -0.18658397 0.099747069 -0.18678674 0.099793024 -0.21996722 0.14803469 -0.21949354
+		 0.14948761 -0.1858876 0.09574879 -0.19573739 0.097955771 -0.21853819 0.150446 -0.18545601
+		 0.095362134 -0.21737966 0.15084183 -0.21745148 0.15102935 -0.19544557 0.098193474
+		 -0.19513044 0.097209089 -0.18562749 0.096243717 -0.19534293 0.098424472 -0.18533769
+		 0.095635332 -0.18522808 0.095843889 -0.18474272 0.095164634 -0.18459216 0.095387794
+		 -0.19016317 0.10007671 -0.18909946 0.1003756 -0.18352988 0.098907687 -0.18363056
+		 0.09848959 -0.19123289 0.099768974 -0.18335649 0.099241026 -0.18547025 0.10011259
+		 -0.18638465 0.099746861 -0.18620488 0.099781133 -0.18348065 0.098971494 -0.18333986
+		 0.099168994 -0.18327102 0.099265374 -0.18348989 0.098961093 -0.21722403 0.15063334
+		 -0.21706095 0.15040714 -0.18488744 0.094928809 -0.21678594 0.14996648 -0.21892443
+		 0.14687103 -0.21935084 0.14746159 -0.21965316 0.14781076 -0.19556794 0.098045506
+		 -0.18440244 0.098954357 -0.18383083 0.099026151 -0.21789971 0.14958882 -0.21871015
+		 0.14846158 -0.18389234 0.098700888 -0.18371734 0.098804094 -0.18370172 0.099069782
+		 -0.18358055 0.099209107 -0.19003698 0.098234899 -0.1827921 0.099404313 -0.18385622
+		 0.098913617 -0.18414089 0.098899283 -0.18374094 0.098756857 -0.18315551 0.098831095
+		 -0.18376866 0.098746039 -0.18330106 0.098815955 -0.21926495 0.14925539 -0.21835217
+		 0.1502251 -0.21902433 0.14895076 -0.21816269 0.14998132 -0.19528887 0.09705659 -0.18541351
+		 0.095481522 -0.17483667 0.10724745 -0.1733326 0.1075433 -0.17407885 0.11793718 -0.17937437
+		 0.11688131 -0.17020038 0.10904483 -0.17103347 0.11871499 -0.16656867 0.1111692 -0.1691108
+		 0.1189954 -0.16139504 0.11335257 -0.16933122 0.11851963 -0.18007657 0.11797875 -0.18136647
+		 0.11073697 -0.17312184 0.1196892 -0.17040828 0.11960831 -0.16164806 0.11413694 -0.16209403
+		 0.11806858 -0.1671811 0.11944228 -0.17642948 0.11958131 -0.18053052 0.10188583 -0.17415223
+		 0.10370124 -0.16470101 0.10822783 -0.16957954 0.10540239 -0.16960362 0.10575486 -0.16467836
+		 0.10837439 -0.16708753 0.11957991 -0.17038062 0.1193926 -0.18013999 0.10227928 -0.1740289
+		 0.10410733 -0.17298451 0.11959645 -0.16199115 0.11404086 -0.16215441 0.11785919 -0.16525558
+		 0.11597709 -0.17639098 0.1196948 -0.17983153 0.11774185 -0.18115136 0.11089466 -0.17739794
+		 0.11196495 -0.16468337 0.10834882 -0.16959837 0.10568482 -0.16468838 0.10832194 -0.16959319
+		 0.10561461 -0.16469321 0.10829333 -0.16958848 0.10554413 -0.1646975 0.10826222 -0.16958395
+		 0.10547341 -0.17405429 0.10402451 -0.17407951 0.1039421 -0.17410442 0.10386033 -0.1741288
+		 0.10377986 -0.17038485 0.11943784 -0.16708782 0.11955678 -0.17038944 0.11948267 -0.16709784
+		 0.11952811 -0.17039475 0.11952659 -0.16711822 0.1194979 -0.17040089 0.11956868 -0.16714707
+		 0.11946923 -0.16214237 0.11790169 -0.16213039 0.11794407 -0.16211823 0.11798611;
+	setAttr ".uvtk[1000:1111]" -0.16210613 0.11802763 -0.18022624 0.10220278 -0.18030933
+		 0.10212723 -0.18038747 0.10205019 -0.18046072 0.10196952 -0.18119416 0.11086289 -0.18123689
+		 0.11083115 -0.18127981 0.1107995 -0.18132296 0.11076806 -0.17301264 0.11961558 -0.1730403
+		 0.11963439 -0.17306784 0.11965296 -0.1730949 0.1196712 -0.16195121 0.11405284 -0.16189376
+		 0.114065 -0.16182092 0.11408228 -0.16173741 0.11410702 -0.17639831 0.11966997 -0.17640552
+		 0.11964551 -0.17641303 0.11962199 -0.17642084 0.1196003 -0.17986241 0.11777571 -0.17990348
+		 0.11782131 -0.1799545 0.11787295 -0.18001327 0.11792606 -0.22031274 0.14815855 -0.19755808
+		 0.10578481 -0.21868464 0.15065378 -0.21971151 0.1496622 -0.15942597 0.13728696 -0.17878012
+		 0.10568125 -0.15952089 0.12665504 -0.17359328 0.11016073 -0.15871468 0.13709205 -0.1590718
+		 0.13729292 -0.18817487 0.14706111 -0.16874248 0.14056295 -0.17198125 0.14237779 -0.20110962
+		 0.11312259 -0.18825999 0.10926259 -0.1654534 0.13897103 -0.21222791 0.12245101 -0.175989
+		 0.1108687 -0.16586503 0.11725038 -0.17621469 0.14441335 -0.1809738 0.14598536 -0.19546655
+		 0.09695176 -0.1858348 0.095865048 -0.18544605 0.096509881 -0.1949943 0.097389825
+		 -0.18574569 0.096033193 -0.18372425 0.098839171 -0.1859875 0.098022379 -0.18622187
+		 0.097967602 -0.18906608 0.098528422 -0.18287203 0.098975696 -0.18646696 0.097960837
+		 -0.18475637 0.098657168 -0.18507525 0.098423071 -0.18465552 0.097687043 -0.19394007
+		 0.097615339 -0.18322727 0.099210121 -0.19103357 0.0979966 -0.19201729 0.097824819
+		 -0.17480081 0.10785661 -0.1740464 0.10969918 -0.17473179 0.11030442 -0.17542136 0.10856576
+		 -0.17428881 0.10990814 -0.17843005 0.11266238 -0.17875069 0.11211015 -0.17881095
+		 0.11207429 -0.17848384 0.1127736 -0.17882031 0.11213324 -0.17819196 0.11202566 -0.17865041
+		 0.11225799 -0.17846659 0.11258743 -0.17670852 0.11088336 -0.17613813 0.10906593 -0.17670716
+		 0.1101257 -0.17830396 0.11200831 -0.17749268 0.11144725 -0.21345749 0.15166247 -0.18496403
+		 0.094666846 -0.190878 0.15581501 -0.19725665 0.15465277 -0.17497286 0.15568197 -0.18412587
+		 0.15613115 -0.20264128 0.15354264 -0.20820001 0.15240425 -0.16497388 0.14320934 -0.10716709
+		 0.11372036 -0.16297892 0.14407361 -0.14908937 0.13521415 -0.1626108 0.14202309 -0.12408552
+		 0.12495387 -0.15199068 0.13663143 -0.16008374 0.14083022 -0.15747496 0.1394555 -0.16357026
+		 0.1458025 -0.10637233 0.11079121 -0.19717276 0.1370436 -0.24491885 0.10543544 -0.19585553
+		 0.14241201 -0.1972177 0.13936728 -0.19752935 0.13768899 -0.20855886 0.1301412 -0.24136111
+		 0.10888154 -0.2038759 0.13320947 -0.22656414 0.12219919 -0.23782624 0.11231304 -0.23415983
+		 0.11567724;
+createNode polyMapCut -n "polyMapCut135";
+	rename -uid "F054B408-47F2-198B-5459-9B906078F24A";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 3 "e[1976:1979]" "e[1981:1983]" "e[1985:1987]";
+createNode polyMapCut -n "polyMapCut136";
+	rename -uid "A3E78310-4FB4-C522-5012-33AF60F8DA41";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 2 "e[1976:1979]" "e[1981:1987]";
+createNode polyMapCut -n "polyMapCut137";
+	rename -uid "2A63F1F8-4DED-0064-DED7-3AAF98E6D969";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[1976:1987]";
+createNode polyMapCut -n "polyMapCut138";
+	rename -uid "DFD5F46F-44AD-03E7-59B5-DD9748F4D31D";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[1976:1987]";
+createNode polyMapCut -n "polyMapCut139";
+	rename -uid "0B4FA115-4D28-C335-BB70-F8970D665293";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 4 "e[1976:1978]" "e[1980]" "e[1982]" "e[1986]";
+createNode polyMapCut -n "polyMapCut140";
+	rename -uid "9F9A7596-46B3-7920-B70E-E5ADD000E9A4";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 1 "e[1986]";
+createNode polyMapCut -n "polyMapCut141";
+	rename -uid "A174EEFF-4A1C-04AC-5AB6-97B42A14BAC3";
+	setAttr ".uopa" yes;
+	setAttr ".ics" -type "componentList" 5 "e[1873:1875]" "e[1976:1978]" "e[1980]" "e[1982]" "e[1986]";
+createNode polyTweakUV -n "polyTweakUV223";
+	rename -uid "4754744C-4661-CE35-E71E-7C9C860EDE7C";
+	setAttr ".uopa" yes;
+	setAttr -s 1124 ".uvtk";
+	setAttr ".uvtk[0:249]" -type "float2" 0.11281389 0.036908031 0.11297417 0.036934197
+		 0.11406708 0.039555788 0.11408651 0.039547503 0.10274148 -0.0054763258 0.1017651
+		 -0.0054314435 0.097383678 -0.016520351 0.097951591 -0.016501904 0.10493994 0.038371086
+		 0.10677391 0.037853777 0.10818619 0.041708112 0.10621274 0.042399824 0.10876428 0.013979256
+		 0.10890228 0.014644027 0.1051238 0.014255404 0.10487431 0.013403535 0.08254844 0.00049394369
+		 0.082377553 0.0001077652 0.083852649 -0.0038802922 0.084123015 -0.0029929578 0.1089702
+		 0.025576234 0.11071336 0.027934611 0.11042988 0.028078198 0.10870349 0.025689065
+		 0.10748836 0.023650229 0.10721916 0.023722172 0.10430828 0.022019088 0.10453561 0.021952212
+		 0.11295557 0.031016231 0.11191016 0.027318835 0.11222517 0.027154267 0.11326128 0.030847788
+		 0.11440495 0.02321142 0.11708641 0.024460614 0.11465085 0.02583015 0.11262229 0.02405864
+		 0.11507037 0.020108312 0.11458963 0.020905674 0.1130414 0.020050347 0.11376494 0.019572228
+		 0.12272477 0.014549732 0.11936367 0.018663406 0.11695057 0.017213434 0.11982197 0.011279762
+		 0.11254448 0.016761929 0.11173177 0.015627116 0.11218536 0.015746921 0.11271825 0.016891211
+		 0.10562545 0.0087701976 0.1100632 0.015156001 0.10969353 0.015034616 0.10480917 0.0087415874
+		 0.10101187 0.029760778 0.10160691 0.032112479 0.10023844 0.03281641 0.1001133 0.030390441
+		 0.1026842 0.025979698 0.10172883 0.026651859 0.10024446 0.025610805 0.10095564 0.024720132
+		 0.10840976 0.033135593 0.10704052 0.029720008 0.10852301 0.029027641 0.10978723 0.032562792
+		 0.1120432 0.015626192 0.11153847 0.015096188 0.11142877 0.014877617 0.11194254 0.015521586
+		 0.11253147 0.016013414 0.11244874 0.015962631 0.11233293 0.015727788 0.11244427 0.01570943
+		 0.11085574 0.0159356 0.11186551 0.016058087 0.11192231 0.016309261 0.11091857 0.016328335
+		 0.090931416 0.013248563 0.085984588 0.0096964836 0.08618474 0.0090644956 0.09119308
+		 0.012178123 0.099404335 0.01945889 0.099549294 0.018085718 0.10887736 0.020933926
+		 0.10865313 0.022371709 0.083145082 0.0059517622 0.085296273 0.01284349 0.085178435
+		 0.013777554 0.083115935 0.0061501265 0.1140461 0.039540112 0.11879551 0.021473885
+		 0.11924624 0.019788265 0.11399913 0.039546311 0.11248612 0.036874533 0.11231792 0.036866188
+		 0.11132681 0.031870246 0.11157453 0.031744719 0.11183482 0.031612456 0.11100221 0.027786851
+		 0.11209726 0.031474888 0.10996372 0.040068388 0.10026425 0.034304082 0.10849643 0.034061968
+		 0.11211336 0.040621758 0.11564749 0.037222147 0.11366677 0.037074387 0.1135903 0.030669034
+		 0.11587971 0.029341578 0.11942494 0.027791083 0.11911798 0.0232535 0.1235137 0.026115596
+		 0.10890627 0.0090835392 0.11128759 0.01549834 0.10807735 0.0089870095 0.10392392
+		 0.043113887 0.10507894 0.048161745 0.1023922 0.049131989 0.10149723 0.043741584 0.10080892
+		 0.03944546 0.098824203 0.039942801 0.099250674 0.036176503 0.10039699 0.035787165
+		 0.10220098 0.035250902 0.10295284 0.031559825 0.10387802 0.034658253 0.10463838 0.012449026
+		 0.1008012 0.02007395 0.10075784 0.020332277 0.1044239 0.011447608 0.11053587 0.014323652
+		 0.11162661 0.015326202 0.11064091 0.014721334 0.083477139 0.005171299 0.085816622
+		 0.010389805 0.083340645 0.0053673983 0.10646296 0.023953736 0.10622683 0.024034619
+		 0.10355711 0.022358954 0.10371622 0.022259951 0.10390019 0.022173643 0.10083985 0.019815207
+		 0.10408911 0.022089124 0.10695851 0.023797333 0.10951981 0.025346637 0.1092439 0.025461733
+		 0.10479909 0.021905124 0.10073981 0.018966436 0.100559 0.016061604 0.10507831 0.021863282
+		 0.10805368 0.023509741 0.10835114 0.023441553 0.11066771 0.024870455 0.11037755 0.024992049
+		 0.1100868 0.025111794 0.1116001 0.027479112 0.10980266 0.025229812 0.11348653 0.037029743
+		 0.11367351 0.039710879 0.11384755 0.039657414 0.11394984 0.039608955 0.11672312 0.028459787
+		 0.11581075 0.036284089 0.11404049 0.039581001 0.11314207 0.036960304 0.11237508 0.031329274
+		 0.11265588 0.031177402 0.11025587 0.022894621 0.10540491 0.021848798 0.10811794 0.021965206
+		 0.11028501 0.021285892 0.10952288 0.019345045 0.11113602 0.018528879 0.11190006 0.020654142
+		 0.11354634 0.021604419 0.1169107 0.021402359 0.1159859 0.022310257 0.11404753 0.019214541
+		 0.11312231 0.017095685 0.1132538 0.016734511 0.11421973 0.019089907 0.11452797 0.01824227
+		 0.1137754 0.017121196 0.1143778 0.017895371 0.11540163 0.018533856 0.11660567 0.019454271
+		 0.12033987 0.020136893 0.11718029 0.020494282 0.11168844 0.014896393 0.11186182 0.014896691
+		 0.112266 0.016507089 0.11239746 0.016642898 0.11206937 0.016243517 0.11045164 0.01526311
+		 0.11215809 0.016380519 0.10080683 -0.0053941309 0.10725623 0.0088936687 0.10644054
+		 0.0088295341 0.099707246 0.028813481 0.099350482 0.029440284 0.099020243 0.028966784
+		 0.098900616 0.028089345 0.099146485 0.02730763 0.097684592 0.027404845 0.098086476
+		 0.026309073 0.0995785 0.026447952 0.10091779 0.027392864 0.1030972 0.028462231 0.10201189
+		 0.029063284 0.10181165 0.023883104 0.10001004 0.023044288 0.10062626 0.02193737 0.10257432
+		 0.023001611 0.1048893 0.024647951 0.10843939 0.025801718 0.1069136 0.026475608 0.10551769
+		 0.027166545 0.10565025 0.030369282 0.10425493 0.027789354 0.11122221 0.036897838
+		 0.1138978 0.039555371 0.11317807 0.039871633 0.11163747 0.040376306 0.11339909 0.043010473
+		 0.11152184 0.044537425 0.11012566 0.041005135 0.10840476 0.037454903 0.10545808 0.034174323
+		 0.10694957 0.033639133 0.11235006 0.015928268 0.11223023 0.015868247 0.11214575 0.015742481
+		 0.11238703 0.016150504 0.11179011 0.015809774 0.11231668 0.016004443 0.10572749 0.015838623
+		 0.099575654 0.015559018 0.10539863 0.015098214 0.10901357 0.015295088 0.11071604
+		 0.015127003 0.1108004 0.015533507 0.10938573 0.018010795 0.11832285 0.023150086 0.10911846
+		 0.019491911 0.099736094 0.016757071 0.090316594 0.01561892 0.090625286 0.014384568
+		 0.10843784 0.023733854 0.11607271 0.030305743 0.10823429 0.025070429 0.089586198
+		 0.018381178 0.085470796 0.011958122;
+	setAttr ".uvtk[250:499]" 0.089958966 0.01693505 0.082256436 -0.00033906102
+		 0.083260536 0.0055620074 0.083162785 0.0057572722 0.1178351 0.024889827 0.11264849
+		 0.036890328 0.098476589 -0.016470373 0.10372561 -0.0055287182 0.10962665 0.045876861
+		 0.1074115 0.04708463 0.10297894 0.038856924 0.10083243 0.019539535 0.10865037 0.013314307
+		 0.084384322 -0.0022136569 0.082687974 0.00080931187 0.1101529 0.028218091 0.10670647
+		 0.023873389 0.10776705 0.023579299 0.11254966 0.026985168 0.113307 0.036996007 0.11206079
+		 0.022310853 0.11224729 0.017937601 0.11284232 0.017493606 0.1150986 0.019314826 0.11562449
+		 0.016773254 0.11618823 0.010311693 0.11113745 0.014798522 0.11147475 0.014874935
+		 0.09888339 -0.0053291321 0.09984386 -0.0053603947 0.099610329 0.033112228 0.099556684
+		 0.03082794 0.10022408 0.028061271 0.098645449 0.025208414 0.099334568 0.024138749
+		 0.10370794 0.025253057 0.10990947 0.037098765 0.11213501 0.015907913 0.11225228 0.0159114
+		 0.11254236 0.015744209 0.11261481 0.016080558 0.10924949 0.016569912 0.10914604 0.015945494
+		 0.10016191 0.014129817 0.099926949 0.01542753 0.099268734 0.020824373 0.082030237
+		 -0.0014427304 0.082108319 -0.00086542964 0.11603308 0.038917005 0.11129856 0.027635098
+		 0.11514235 0.03446734 0.11948371 0.038112521 0.12047857 0.021748424 0.12447429 0.022636414
+		 0.10474849 -0.0055947602 0.098983586 -0.016462862 0.10974437 0.0092088878 0.11086261
+		 0.015386313 0.098739922 0.044425964 0.1042909 0.030936956 0.10850386 0.01265204 0.11044124
+		 0.013938904 0.11171897 0.015564561 0.082860827 0.0010543764 0.084589124 -0.0015308559
+		 0.083591342 0.0049741268 0.085621953 0.011146665 0.10077149 0.020560801 0.10047603
+		 0.018341005 0.10740554 0.02018106 0.11453378 0.019221485 0.12513012 0.018598855 0.113013
+		 0.017053545 0.11345387 0.017005384 0.11201343 0.014814764 0.11194834 0.014865011
+		 0.11201096 0.016115546 0.11202765 0.014722228 0.096168518 -0.016609281 0.095521092
+		 -0.016680479 0.096792817 -0.016564429 0.097654581 0.028506219 0.11466938 0.041166365
+		 0.11209171 0.015854865 0.11196417 0.015966117 0.11222145 0.015768915 0.11268704 0.016160578
+		 0.11263803 0.015796542 0.11245944 0.016306281 0.10609668 0.016628802 0.10967207 0.016526341
+		 0.099174798 0.022252619 0.089157164 0.019940674 0.083135605 -0.0059689581 0.082658648
+		 -0.007199049 0.083513319 -0.0048675239 0.10896486 -0.0060153008 0.10915554 -0.0060385168
+		 0.11314631 0.0097528696 0.11300403 0.0097267628 0.1093477 -0.0060620904 0.11328983
+		 0.0097794831 0.10954207 -0.0060862005 0.11343461 0.009806335 0.10791749 -0.0058891177
+		 0.10810691 -0.0059123635 0.11235392 0.0096145868 0.11221153 0.0095913112 0.10828948
+		 -0.0059332848 0.11249477 0.0096384585 0.10847342 -0.005954504 0.11263388 0.0096637309
+		 0.11280173 0.016122907 0.1128529 0.016173065 0.11516052 0.019526541 0.11519581 0.019539416
+		 0.11290297 0.016222954 0.11512452 0.019512713 0.11296004 0.016272485 0.11509541 0.019498885
+		 0.1124824 0.015834093 0.11254051 0.015886784 0.11537153 0.019596368 0.11541158 0.019607484
+		 0.11259729 0.015938967 0.11533079 0.019584805 0.11265293 0.015990883 0.11528873 0.019572258
+		 0.11292568 0.01659748 0.11293483 0.016623795 0.11268157 0.016951025 0.11267367 0.016918093
+		 0.11294392 0.016650468 0.11268944 0.016984046 0.11295295 0.016677558 0.1126973 0.017017215
+		 0.11287066 0.016482323 0.11288083 0.016502142 0.11263618 0.016781211 0.11262783 0.016748697
+		 0.11289087 0.016522408 0.1126444 0.016813368 0.1129007 0.016543031 0.11265254 0.016845584
+		 0.10947871 0.018458068 0.10947597 0.018524885 0.10847458 0.021270871 0.10838547 0.020934582
+		 0.10947129 0.018588483 0.10855862 0.02161938 0.10946456 0.018648505 0.10863665 0.021979928
+		 0.10945928 0.018045664 0.10946527 0.018125415 0.1079503 0.019616485 0.10786048 0.019378603
+		 0.10947001 0.018203378 0.10804224 0.019871473 0.10947335 0.01827985 0.10813633 0.020146906
+		 0.099154294 0.028032899 0.099171817 0.02828145 0.087070882 0.027407944 0.087176979
+		 0.027030289 0.09919095 0.02853173 0.086962521 0.027792454 0.099211574 0.028783619
+		 0.086852312 0.028183699 0.099081755 0.026678979 0.099091351 0.0269171 0.087635517
+		 0.025381148 0.087730885 0.025037825 0.099102318 0.027157187 0.087538362 0.025730193
+		 0.099114656 0.027399302 0.087439299 0.026085198 0.082034528 -0.0039614737 0.082057476
+		 -0.0040850341 0.079966545 -0.0135445 0.080079079 -0.013222277 0.08208251 -0.004208833
+		 0.079854786 -0.013869077 0.082109988 -0.0043326616 0.079741478 -0.014198273 0.081955492
+		 -0.0032723546 0.081966639 -0.0033940673 0.080575168 -0.011802584 0.080685079 -0.011500359
+		 0.081979454 -0.0035167634 0.080465972 -0.012107432 0.081993997 -0.0036405921 0.080359042
+		 -0.01241371 0.11397934 0.016262889 0.11405492 0.016286612 0.11351329 0.017365038
+		 0.11347827 0.017341405 0.11413401 0.016311288 0.11355159 0.017389238 0.11421323 0.016336739
+		 0.11359307 0.017413795 0.1135506 0.016140163 0.11362672 0.01616028 0.11330622 0.017234832
+		 0.11327028 0.017212212 0.11370337 0.016181141 0.11334196 0.017257541 0.11377788 0.016203165
+		 0.11337751 0.017280638 0.11210796 0.017198503 0.11211446 0.01723963 0.11105049 0.017664015
+		 0.11104715 0.017609 0.11212093 0.017280579 0.11105368 0.017718792 0.1121273 0.017321169
+		 0.11105677 0.017773092 0.11206928 0.016976237 0.11207616 0.017018437 0.11103022 0.017363906
+		 0.11102608 0.017306805 0.11208296 0.017060518 0.11103421 0.01742059 0.11208969 0.01710242
+		 0.11103806 0.017476857 0.084960878 0.017940938 0.084961355 0.01813513 0.083644748
+		 0.0070115924 0.083602905 0.0069797635 0.084963262 0.018331051 0.083688974 0.0070434809
+		 0.084966481 0.0185287 0.083735108 0.0070753694 0.084983587 0.016881287 0.084977686
+		 0.017065644 0.083430529 0.0068314075 0.083399653 0.0068002343 0.084972799 0.01725173
+		 0.083463371 0.0068626404 0.084969103 0.017439723 0.08349812 0.006894052 0.11391497
+		 0.031964898 0.11413127 0.031948209 0.11386555 0.03249532 0.11375797 0.032279134 0.11432046
+		 0.03192699 0.11395162 0.032697082 0.11445677 0.031892002 0.11400199 0.032871842 0.10059237
+		 -0.016473621 0.10046363 -0.016495168;
+	setAttr ".uvtk[500:749]" 0.11296222 0.016182482 0.11292568 0.016124666 0.10063905
+		 0.010629117 0.1005193 0.011649132 0.10778052 0.029796004 0.10774738 0.029278219 0.11350501
+		 -0.0066958666 0.11613345 0.019794852 0.091871977 -0.018380791 0.10163319 -0.016238719
+		 0.10072291 -0.016440302 0.09423691 -0.018391341 0.10030031 -0.016505122 0.11300227
+		 0.01626578 0.11288139 0.016075015 0.098990053 0.011528909 0.10006425 0.01246959 0.10783619
+		 0.030408323 0.10773933 0.028693795 0.10038707 0.0099560022 0.10050315 0.010232627
+		 0.10067928 -0.016452998 0.10063577 -0.016464293 0.10041189 -0.016500324 0.10035962
+		 -0.016503543 0.11298898 0.016238004 0.11297563 0.016210228 0.11291087 0.016107827
+		 0.11289608 0.016091168 0.10015815 0.012180686 0.10030583 0.011896193 0.10774177 0.029081523
+		 0.10773909 0.028886974 0.10781431 0.030203402 0.10779577 0.029999256 0.10827731 0.01159668
+		 0.099835217 0.023039222 0.099156797 0.024120033 0.11025155 0.013354361 0.09986794
+		 0.023043871 0.099189758 0.024128377 0.099900365 0.023049176 0.09922269 0.024137557
+		 0.10838751 0.012108445 0.10835133 0.011935413 0.11031371 0.013542771 0.11034398 0.013640225
+		 0.1083146 0.011764824 0.1102829 0.013447464 0.083114982 0.0012950301 0.10520643 0.048809886
+		 0.10754597 0.047679126 0.083812475 0.0046456456 0.10518306 0.048683047 0.10752189
+		 0.047560692 0.10515964 0.048556745 0.10749769 0.047442913 0.083004594 0.0012058914
+		 0.083042264 0.0012407601 0.083743334 0.0047448277 0.083708167 0.0047938824 0.0830791
+		 0.0012705624 0.083778143 0.0046953559 0.11196184 0.01451692 0.099292278 0.02962029
+		 0.099351734 0.03101331 0.11196518 0.015896291 0.099307418 0.029586554 0.099390268
+		 0.030978441 0.099322081 0.029552996 0.099428385 0.030943513 0.11200401 0.014619917
+		 0.11199114 0.014586449 0.11196232 0.015962929 0.11196935 0.01599738 0.11197546 0.014551878
+		 0.11195797 0.015928775 0.097284973 -0.0052829981 0.098288536 0.040032148 0.098109961
+		 0.044541717 0.09799248 0.044565678 0.098387361 0.040014982 0.098227561 0.044517517
+		 0.09848696 0.039998293 0.098345459 0.044493437 0.098037541 -0.0053034425 0.097787857
+		 -0.0052969754 0.094766736 -0.016787887 0.094939411 -0.016755581 0.097536743 -0.0052901804
+		 0.094593406 -0.016820937 0.11193101 0.015933275 0.09750393 0.027466178 0.097472787
+		 0.028652668 0.097440153 0.028688014 0.097538024 0.027454793 0.097505808 0.028618693
+		 0.097572178 0.027443707 0.097539037 0.028585434 0.11202863 0.015933633 0.1119969
+		 0.015932024 0.11180717 0.016125679 0.11184591 0.016089529 0.11196434 0.015932024
+		 0.11176671 0.016164303 0.10058069 0.012004852 0.11353052 0.043439329 0.11480403 0.041550756
+		 0.11022365 0.014043152 0.11350602 0.043352067 0.11477852 0.041471422 0.11348164 0.043266237
+		 0.11475313 0.041392088 0.1003747 0.0129866 0.10044181 0.012658954 0.11003828 0.01481396
+		 0.10994923 0.015200734 0.10051036 0.012331724 0.11012983 0.01442802 0.10913289 0.01483658
+		 0.099302411 0.033267975 0.098849893 0.036283612 0.10347199 0.0087088943 0.099360526
+		 0.03323859 0.098924994 0.036263347 0.099418402 0.033209205 0.099000156 0.036243141
+		 0.1093865 0.014930874 0.10929757 0.014898539 0.10389602 0.0087120831 0.10410666 0.0087162554
+		 0.10921121 0.014867187 0.10368443 0.0087095201 0.11124125 0.014550328 0.098468661
+		 0.025195479 0.097906739 0.026323855 0.11175036 0.015373588 0.098501593 0.025201917
+		 0.097940087 0.026325703 0.098534435 0.025208592 0.097973406 0.026328802 0.11133169
+		 0.014718175 0.11130209 0.014660835 0.11181235 0.015428424 0.11184248 0.015457302
+		 0.11127193 0.014604867 0.11178167 0.015400499 0.086488008 0.0081611872 0.1097585
+		 0.04642427 0.11166114 0.045039594 0.091605425 0.010576725 0.10973436 0.046315491
+		 0.1116367 0.044938087 0.10971028 0.046207905 0.11161178 0.044837534 0.086346745 0.0085552335
+		 0.086394191 0.0084192753 0.091480494 0.011052728 0.091416359 0.011297762 0.086441398
+		 0.0082879066 0.091543555 0.010812283 0.10066089 0.020717323 0.10062534 0.020765483
+		 0.097217411 0.010635674 0.097240031 0.011001408 0.10058597 0.020829201 0.097328186
+		 0.010252774 0.09751904 0.0098565221 0.10051358 0.02198565 0.10422243 0.010535538
+		 0.10248363 0.049570143 0.084738374 -0.0010224283 0.099061966 0.029078424 0.11440623
+		 0.018342167 0.1143873 0.018219411 0.11609066 0.039244473 0.11641401 0.039272845 0.11609578
+		 0.039375842 0.11608803 0.039527714 0.11606675 0.039687932 0.10047978 0.02199626 0.1004459
+		 0.022007525 0.10404237 0.0096362233 0.10410297 0.0099378228 0.10416295 0.010237694
+		 0.10250008 0.049710751 0.10251641 0.049851894 0.084895372 -0.00065127015 0.084843636
+		 -0.00076875091 0.084791422 -0.00089266896 0.099068463 0.029111803 0.099075347 0.0291453
+		 0.11439571 0.018117249 0.11439133 0.018151641 0.11438835 0.018185526 0.11963856 0.017877042
+		 0.11947072 0.017359316 0.11461502 0.018775642 0.1132085 0.016987473 0.10876071 0.018123984
+		 0.11635375 0.020053238 0.11466548 0.016819954 0.11421353 0.016474873 0.1086503 0.017974257
+		 0.10758737 0.018230021 0.1135056 0.017045856 0.11351606 0.017078787 0.1076583 0.018207222
+		 0.11348858 0.017016172 0.10776767 0.018177807 0.1134645 0.016992658 0.10778874 0.018172383
+		 0.10794023 0.018142343 0.11342478 0.016973317 0.11345968 0.016989052 0.10812792 0.018123567
+		 0.11337769 0.016968876 0.10833535 0.018118292 0.11332282 0.016973615 0.11692616 0.020277679
+		 0.1169467 0.020284355 0.11464047 0.016756892 0.11464104 0.016757071 0.11413091 0.016354203
+		 0.11413318 0.016355962 0.11451837 0.018664092 0.11451632 0.018660635 0.11658403 0.020146638
+		 0.11662227 0.019927442 0.11747444 0.02032122 0.11465004 0.016781837 0.11463872 0.016764551
+		 0.11465704 0.016789377 0.11411104 0.016277194 0.11410704 0.016319454 0.11417931 0.016419858
+		 0.11456701 0.018725187 0.11445427 0.018545568 0.11448279 0.018605143 0.11718625 0.020369679
+		 0.11706355 0.020327359 0.11680949 0.020234197 0.11669564 0.020190567 0.11464614 0.016762942
+		 0.1146518 0.016774416 0.11463287 0.016758472 0.11463597 0.016755641 0.11409965 0.016337484
+		 0.11411598 0.016343772 0.11414766 0.016372263;
+	setAttr ".uvtk[750:999]" 0.11416295 0.016394347 0.11449295 0.018623382 0.11450416
+		 0.018641829 0.11453304 0.01868397 0.11454916 0.018704325 0.1143741 0.016532391 0.11429954
+		 0.016571075 0.11145829 0.015033722 0.11423498 0.016405255 0.11186741 0.015071005
+		 0.11159414 0.015130341 0.11195637 0.015157551 0.11171702 0.015232801 0.11458042 0.016700923
+		 0.11208059 0.014995545 0.11451235 0.016657561 0.11240733 0.015145153 0.11213984 0.015076399
+		 0.11242266 0.015218943 0.11219132 0.015160769 0.11409932 0.016265303 0.11402601 0.016178936
+		 0.1107997 0.015219003 0.11433843 0.01612106 0.11132534 0.015252352 0.11105496 0.015446663
+		 0.11148401 0.01538232 0.11124012 0.015633374 0.11322111 0.01587981 0.11332664 0.01587972
+		 0.11334637 0.015942395 0.11323884 0.01592207 0.11345387 0.015922517 0.11349559 0.016055524
+		 0.11366779 0.016263336 0.11365169 0.016291767 0.11308667 0.015703619 0.11317387 0.015667826
+		 0.11320451 0.015694976 0.113114 0.015729725 0.11321709 0.015604764 0.11378148 0.016019732
+		 0.11386541 0.01626429 0.11382252 0.016252249 0.097967654 0.02955544 0.09808284 0.029586792
+		 0.11026588 0.016143352 0.11085583 0.016019255 0.098175645 0.02956146 0.11480415 0.01510343
+		 0.098225296 0.029511213 0.098239809 0.029548824 0.1110172 0.01582697 0.11067884 0.015668452
+		 0.11087462 0.015537381 0.11111286 0.015736222 0.11027244 0.015309364 0.1141749 0.015738517
+		 0.11450052 0.01593551 0.11441764 0.016025394 0.11264482 0.015360028 0.11443806 0.016731232
+		 0.11372724 0.016242087 0.11317876 0.015806645 0.11357379 0.016628802 0.11396378 0.01632604
+		 0.11337963 0.016415536 0.11302683 0.015657634 0.11369401 0.01624614 0.11391234 0.016289562
+		 0.11320132 0.015841335 0.11305732 0.015679806 0.098216683 0.029469907 0.098214954
+		 0.029426217 0.11459011 0.015860766 0.098219573 0.029378116 0.098008364 0.029312253
+		 0.097991049 0.029406369 0.097980678 0.029481649 0.11092678 0.015924305 0.11342254
+		 0.016429394 0.1134983 0.016510755 0.098148197 0.029388726 0.098069251 0.029365778
+		 0.11441663 0.016551763 0.11266714 0.015307903 0.11327907 0.015785277 0.11330444 0.015827566
+		 0.11336493 0.015761554 0.11359823 0.016031384 0.11309865 0.015613288 0.11396793 0.016096145
+		 0.11313763 0.015641063 0.11390597 0.016054302 0.098070085 0.02951479 0.098160535
+		 0.029500961 0.098066896 0.029445052 0.098152012 0.029443741 0.1104641 0.015871763
+		 0.10996741 0.015499234 0.087464869 -0.0051902235 0.089012861 -0.0054891706 0.089082003
+		 -0.0044220686 0.08757174 -0.0041096807 0.090607941 -0.0056324005 0.096581101 -0.020359635
+		 0.096577823 -0.019505829 0.096330285 -0.01972881 0.087683737 -0.0030517578 0.08921206
+		 -0.0033878088 0.089411259 -0.0023163259 0.08782804 -0.0020374656 0.090835035 -0.0037578344
+		 0.095992208 -0.021116972 0.095965624 -0.019961327 0.095487952 -0.020178139 0.088970542
+		 -0.014672309 0.091296434 -0.015172154 0.091295004 -0.014891624 0.089028835 -0.014409572
+		 0.093450487 -0.015907407 0.094201922 -0.017208725 0.094375074 -0.018435359 0.094471455
+		 -0.018456191 0.088935792 -0.013161778 0.091056526 -0.013580531 0.090943933 -0.013258874
+		 0.088832736 -0.012872994 0.092988193 -0.013449103 0.09510839 -0.017684788 0.094960213
+		 -0.018554777 0.09510529 -0.018568754 0.098788202 0.049096584 0.099038601 0.04967463
+		 0.092026353 -0.0011138618 0.094869375 -0.020754397 0.09955436 0.050103903 0.090218544
+		 -0.00060939789 0.1002683 0.050235987 0.1002351 0.050399542 0.095169127 -0.020550221
+		 0.095635772 -0.021925688 0.091444492 -0.0023523569 0.095307231 -0.020384371 0.089920759
+		 -0.0013691187 0.089736581 -0.0017549992 0.088449001 -0.0013391972 0.088260531 -0.0015816689
+		 0.096665621 -0.019043386 0.096470416 -0.018801659 0.087296069 -0.0076435506 0.08737731
+		 -0.0063812435 0.096688569 -0.019263238 0.087179422 -0.0090410709 0.094300389 -0.018412739
+		 0.094835997 -0.018535346 0.094730377 -0.01851207 0.089064538 -0.013726503 0.0888322
+		 -0.014928252 0.088643312 -0.015181392 0.089036286 -0.013450205 0.10034657 0.05006969
+		 0.10042733 0.049904585 0.088635564 -0.0010996163 0.10055828 0.049596786 0.099132419
+		 0.048600435 0.098998189 0.048846722 0.098896623 0.048995972 0.095021784 -0.020672262
+		 0.093531787 -0.017045379 0.091178954 -0.01576826 0.099907219 0.049549222 0.099383712
+		 0.049179912 0.089006603 -0.0066578984 0.09067148 -0.0066890121 0.089074492 -0.0079582036
+		 0.089277446 -0.0094634891 0.096799612 -0.019121826 0.091225386 -0.0091596544 0.091255844
+		 -0.015466034 0.093492508 -0.016441435 0.091161072 -0.013890594 0.093114376 -0.013899177
+		 0.091225207 -0.014176726 0.093211234 -0.014321029 0.09914279 0.049553037 0.099656999
+		 0.049956203 0.099250674 0.049403429 0.099761426 0.049797058 0.09528923 -0.0222148
+		 0.090094924 -0.00098782778 0.088822901 -0.021540046 0.092169464 -0.02933377 0.10972506
+		 0.0098621845 0.13051736 -0.036043316 0.10033327 -0.00760746 0.11076486 0.028719187
+		 0.10182869 0.014075756 0.11774707 0.045634329 0.076950192 0.063072205 0.12159342
+		 0.039485455 0.12506336 -0.0072827935 0.1025961 -0.015756547 0.12663567 0.015885532
+		 0.1285708 0.02756846 0.08499223 0.035470784 0.10780811 0.04017216 0.12968326 0.038828075
+		 0.1265496 0.0040646493 0.077743709 -0.020854414 0.082612455 -0.0066626072 0.085293174
+		 0.022155762 0.084841669 0.0077357292 0.085119665 0.0078326464 0.085399926 0.022808969
+		 0.13106292 0.040177882 0.12849808 0.027782738 0.076363742 -0.021956116 0.082855701
+		 -0.0070269108 0.12658089 0.01578933 0.083546877 0.036641419 0.10767567 0.024034675
+		 0.080941498 0.051171958 0.12653685 0.0035570264 0.1264953 -0.0087218881 0.10276628
+		 0.0042083524 0.13034374 -0.029985189 0.085373759 0.022680521 0.085062027 0.0078133345
+		 0.085349858 0.022551417 0.085005343 0.0077939034 0.085328519 0.022421241 0.084949791
+		 0.0077744722 0.085309625 0.022289395 0.084895194 0.0077551007 0.082800686 -0.0069580674
+		 0.082748592 -0.0068877935 0.082699835 -0.0068153739 0.082654357 -0.0067403615 0.12851763
+		 0.027744353 0.13070542 0.039788306 0.12853485 0.027704418 0.13039494 0.039476037
+		 0.12854958 0.027662098 0.13012779 0.039225161 0.1285615 0.027616918 0.12989497 0.039015412
+		 0.10770154 0.03996855 0.10772765 0.040023446 0.10775417 0.04007566;
+	setAttr ".uvtk[1000:1123]" 0.10778105 0.040125251 0.07675606 -0.021584839 0.077080846
+		 -0.021312952 0.077343285 -0.021117866 0.077557802 -0.020972848 0.10273051 -0.01550144
+		 0.10269552 -0.015569478 0.10266155 -0.015634716 0.10262847 -0.015697032 0.12659365
+		 0.015808493 0.12660533 0.015827715 0.12661648 0.015846997 0.12662649 0.015866309
+		 0.083936751 0.036289692 0.084267437 0.036015689 0.084544361 0.03580153 0.084780574
+		 0.035625875 0.1265437 0.0036551058 0.12654847 0.0037541389 0.12655115 0.0038550794
+		 0.12655133 0.0039584637 0.12612909 -0.0083319247 0.12580889 -0.008008182 0.12553132
+		 -0.0077368915 0.12528706 -0.0075003207 0.098675311 0.049155712 0.094419777 -0.016853809
+		 0.099475622 0.050243735 0.098941505 0.049772978 0.097946554 0.029620409 0.11172469
+		 0.016204506 0.09908241 0.029178917 0.11468083 0.015807271 0.098191589 0.029616952
+		 0.098096728 0.029658735 0.10041201 0.022019982 0.097873449 0.026322842 0.09843564
+		 0.025189459 0.098766923 0.036302447 0.099240482 0.033297002 0.097469956 0.027477622
+		 0.098185718 0.04004848 0.099312812 0.031048179 0.099276721 0.029654264 0.099123776
+		 0.024112463 0.099802285 0.023034751 0.094869852 -0.022397727 0.091863155 -0.0015180111
+		 0.091216326 -0.0028191209 0.095865428 -0.021556228 0.091651797 -0.0019347072 0.093403101
+		 -0.015440404 0.094646871 -0.01737988 0.094801128 -0.017455429 0.096468329 -0.018696696
+		 0.092847466 -0.012960672 0.094955802 -0.017558157 0.093784332 -0.01709792 0.094005644
+		 -0.01714474 0.090655208 -0.0046749711 0.09629029 -0.020733654 0.090856075 -0.0078509152
+		 0.096877456 -0.019551128 0.096785426 -0.019967318 0.1097092 0.015783042 0.11444393
+		 0.015264928 0.11419836 0.015936732 0.1105749 0.015221447 0.11424601 0.015497714 0.11364913
+		 0.01602453 0.11325818 0.015639156 0.11317459 0.015570223 0.11384118 0.016027302 0.11312801
+		 0.015529901 0.11268532 0.015228868 0.11340916 0.015829027 0.11354816 0.016046137
+		 0.11414996 0.016423851 0.1111486 0.015131474 0.11176972 0.01498571 0.11444217 0.016683131
+		 0.11239231 0.015071481 0.10253286 0.049994051 0.088744283 -0.00086769462 0.11168545
+		 0.045141995 0.1097827 0.046534002 0.11482924 0.041630745 0.11355537 0.043527782 0.10756987
+		 0.047798336 0.10522997 0.048937201 0.11614126 0.038468063 0.11962795 0.01834023 0.1163699
+		 0.039463639 0.11540049 0.035090446 0.11613023 0.03794992 0.11729151 0.02662468 0.11565018
+		 0.035699368 0.11604738 0.037407994 0.11596966 0.036858082 0.11623722 0.039610326
+		 0.11919963 0.016810775 0.10046673 0.020618558 0.097598255 0.012129962 0.1005449 0.020901322
+		 0.10049286 0.020834088 0.10046026 0.020736873 0.10064429 0.018670619 0.098045856
+		 0.013268709 0.10081449 0.019265115 0.10005927 0.015969634 0.098537698 0.014196336
+		 0.099036485 0.015000999 0.078868568 -0.026774675 0.11866921 -0.0099998116 0.090514719
+		 0.039102674 0.072631717 -0.045471311 0.13404024 0.065696537 0.13154882 0.053196907
+		 0.11566252 -0.0171085 0.10611624 0.00075948238 0.10519749 0.0034360886 0.10802776
+		 0.019951582 0.10694653 0.025699854 0.094457626 0.047724843;
 select -ne :time1;
 	setAttr ".o" 111;
 	setAttr ".unw" 111;
@@ -444521,6 +446922,16 @@ connectAttr "polyTweakUV197.out" "pCubeShape201.i";
 connectAttr "polyTweakUV197.uvtk[0]" "pCubeShape201.uvst[0].uvtw";
 connectAttr "polyTweakUV204.out" "pCubeShape202.i";
 connectAttr "polyTweakUV204.uvtk[0]" "pCubeShape202.uvst[0].uvtw";
+connectAttr "polyTweakUV223.out" "pCubeShape203.i";
+connectAttr "polyTweakUV223.uvtk[0]" "pCubeShape203.uvst[0].uvtw";
+connectAttr "polyTweakUV217.out" "pCubeShape207.i";
+connectAttr "polyTweakUV217.uvtk[0]" "pCubeShape207.uvst[0].uvtw";
+connectAttr "polyTweakUV218.out" "pCubeShape206.i";
+connectAttr "polyTweakUV218.uvtk[0]" "pCubeShape206.uvst[0].uvtw";
+connectAttr "polyTweakUV219.out" "pCubeShape205.i";
+connectAttr "polyTweakUV219.uvtk[0]" "pCubeShape205.uvst[0].uvtw";
+connectAttr "polyTweakUV216.out" "pCubeShape204.i";
+connectAttr "polyTweakUV216.uvtk[0]" "pCubeShape204.uvst[0].uvtw";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "openPBRSurface1SG.message" ":defaultLightSet.message";
@@ -446241,6 +448652,48 @@ connectAttr "polySurfaceShape19.o" "polyPlanarProj11.ip";
 connectAttr "|Cat1|sweep1|sweepShape1.wm" "polyPlanarProj11.mp";
 connectAttr "polyPlanarProj11.out" "polyMapCut119.ip";
 connectAttr "polyMapCut119.out" "polyTweakUV214.ip";
+connectAttr "polySurfaceShape20.o" "polyPlanarProj12.ip";
+connectAttr "pCubeShape204.wm" "polyPlanarProj12.mp";
+connectAttr "polyPlanarProj12.out" "polyMapCut120.ip";
+connectAttr "polyMapCut120.out" "polyMapCut121.ip";
+connectAttr "polyMapCut121.out" "polyTweakUV215.ip";
+connectAttr "polyTweakUV215.out" "polyMapCut122.ip";
+connectAttr "polyMapCut122.out" "polyMapCut123.ip";
+connectAttr "polyMapCut123.out" "polyMapSewMove181.ip";
+connectAttr "polyMapSewMove181.out" "polyTweakUV216.ip";
+connectAttr "polySurfaceShape21.o" "polyPlanarProj13.ip";
+connectAttr "pCubeShape207.wm" "polyPlanarProj13.mp";
+connectAttr "polyPlanarProj13.out" "polyMapCut124.ip";
+connectAttr "polyMapCut124.out" "polyTweakUV217.ip";
+connectAttr "polySurfaceShape22.o" "polyPlanarProj14.ip";
+connectAttr "pCubeShape206.wm" "polyPlanarProj14.mp";
+connectAttr "polyPlanarProj14.out" "polyMapCut125.ip";
+connectAttr "polyMapCut125.out" "polyTweakUV218.ip";
+connectAttr "polySurfaceShape23.o" "polyPlanarProj15.ip";
+connectAttr "pCubeShape205.wm" "polyPlanarProj15.mp";
+connectAttr "polyPlanarProj15.out" "polyMapCut126.ip";
+connectAttr "polyMapCut126.out" "polyTweakUV219.ip";
+connectAttr "polySurfaceShape24.o" "polyPlanarProj16.ip";
+connectAttr "pCubeShape203.wm" "polyPlanarProj16.mp";
+connectAttr "polyPlanarProj16.out" "polyMapCut127.ip";
+connectAttr "polyMapCut127.out" "polyMapCut128.ip";
+connectAttr "polyMapCut128.out" "polyMapCut129.ip";
+connectAttr "polyMapCut129.out" "polyMapCut130.ip";
+connectAttr "polyMapCut130.out" "polyTweakUV220.ip";
+connectAttr "polyTweakUV220.out" "polyMapCut131.ip";
+connectAttr "polyMapCut131.out" "polyTweakUV221.ip";
+connectAttr "polyTweakUV221.out" "polyMapCut132.ip";
+connectAttr "polyMapCut132.out" "polyMapCut133.ip";
+connectAttr "polyMapCut133.out" "polyMapCut134.ip";
+connectAttr "polyMapCut134.out" "polyTweakUV222.ip";
+connectAttr "polyTweakUV222.out" "polyMapCut135.ip";
+connectAttr "polyMapCut135.out" "polyMapCut136.ip";
+connectAttr "polyMapCut136.out" "polyMapCut137.ip";
+connectAttr "polyMapCut137.out" "polyMapCut138.ip";
+connectAttr "polyMapCut138.out" "polyMapCut139.ip";
+connectAttr "polyMapCut139.out" "polyMapCut140.ip";
+connectAttr "polyMapCut140.out" "polyMapCut141.ip";
+connectAttr "polyMapCut141.out" "polyTweakUV223.ip";
 connectAttr "openPBRSurface1SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface2SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface3SG.pa" ":renderPartition.st" -na;
