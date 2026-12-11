@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: MyProject V003.ma
-//Last modified: Thu, Dec 10, 2026 11:20:21 PM
+//Last modified: Thu, Dec 10, 2026 11:44:21 PM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -14,18 +14,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "FD0DFE03-4A91-6553-EA61-84AA9AC15490";
+fileInfo "UUID" "4354E45C-433C-E250-8090-3CBA98E170E9";
 createNode transform -s -n "persp";
 	rename -uid "B19C3C31-4DE6-C21A-A9EA-F685200535F6";
-	setAttr ".t" -type "double3" 2.0361670683205411 4.6423761564324604 -12.039728416281049 ;
-	setAttr ".r" -type "double3" 339.60000028819644 1927.5999999912819 0 ;
+	setAttr ".t" -type "double3" 92.494820977909001 66.208496080777252 -17.754628239212202 ;
+	setAttr ".r" -type "double3" 321.60000028823623 1905.1999999912207 0 ;
 	setAttr ".rp" -type "double3" -3.8857805861880479e-16 -8.8817841970012523e-16 0 ;
 	setAttr ".rpt" -type "double3" 3.4126235819156324e-14 3.7032255502433e-14 9.9938021685892394e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "61FC87C8-4871-BF84-087B-A29424DA1AA8";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 11.963922208625142;
+	setAttr ".coi" 119.19326046842325;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -83,17 +83,17 @@ createNode camera -s -n "sideShape" -p "side";
 	setAttr ".o" yes;
 createNode transform -n "RenderView";
 	rename -uid "6A27875A-4277-6A4F-89DA-E7800561776C";
-	setAttr ".t" -type "double3" 38.637945978126687 18.112158614014923 -32.246341834352563 ;
-	setAttr ".r" -type "double3" 162.4154522366311 50.726031421861585 177.68564738539325 ;
-	setAttr ".rp" -type "double3" 4.9960036108132044e-16 -1.7763568394002505e-15 0 ;
-	setAttr ".rpt" -type "double3" -1.6157704043684316e-15 4.3652516363465723e-15 2.8326992587639159e-15 ;
+	setAttr ".t" -type "double3" 26.958084050773166 5.7521225160404672 -8.146412398396329 ;
+	setAttr ".r" -type "double3" 355.61333463320636 103.2004661672335 358.04482398635002 ;
+	setAttr ".rp" -type "double3" 8.8817841970012523e-16 -8.8817841970012523e-16 0 ;
+	setAttr ".rpt" -type "double3" -2.411063446643297e-15 4.341379848702052e-15 2.6671372440524288e-15 ;
 createNode camera -n "RenderViewShape" -p "RenderView";
 	rename -uid "5348661A-4EDD-0E09-9213-0E81692FBE34";
 	setAttr -k off ".v";
 	setAttr ".rnd" no;
 	setAttr ".cap" -type "double2" 1.41732 0.94488 ;
 	setAttr ".ovr" 1.3;
-	setAttr ".fl" 50;
+	setAttr ".fl" 31.645834907695342;
 	setAttr ".coi" 4.0960093731310199;
 	setAttr ".ow" 30;
 	setAttr ".imn" -type "string" "camera1";
@@ -697430,7 +697430,6 @@ createNode mesh -n "book28Shape" -p "|Books|book28";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -700849,7 +700848,6 @@ createNode mesh -n "pCubeShape274" -p "|Books|pCube274";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -701812,7 +701810,6 @@ createNode mesh -n "book29Shape" -p "|Books|book29";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -705231,7 +705228,6 @@ createNode mesh -n "book30Shape" -p "|Books|book30";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -708637,7 +708633,7 @@ createNode mesh -n "polySurfaceShape22" -p "|Books|book30";
 createNode transform -n "pCube275" -p "Books";
 	rename -uid "2E9038FD-4A0B-8BC9-E7D9-02BF05169626";
 	setAttr ".t" -type "double3" -9.2611824705219625 8.6833157811566846 -8.070406370063175 ;
-	setAttr ".r" -type "double3" 90.001159339949766 358.73629630872006 -269.84615319332204 ;
+	setAttr ".r" -type "double3" 90.00115933994978 358.73629630872006 -269.84615319332204 ;
 	setAttr ".s" -type "double3" 0.44220534745368001 0.5959786905106037 0.91802954761135269 ;
 	setAttr ".rp" -type "double3" 5.4879215011033518 4.1152690449188389 -7.2051492975868907 ;
 	setAttr ".rpt" -type "double3" -8.1712414612411521e-14 -9.0372154204487742e-14 1.5454304502782179e-13 ;
@@ -708650,7 +708646,6 @@ createNode mesh -n "pCubeShape275" -p "|Books|pCube275";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -709600,7 +709595,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books|pCube275";
 createNode transform -n "pCube276" -p "Books";
 	rename -uid "F8E132DE-4F31-1B0E-E7B5-EA957CECF419";
 	setAttr ".t" -type "double3" -9.3321285518462709 8.8443545282080578 -8.0668483405673701 ;
-	setAttr ".r" -type "double3" 90.001159339949766 358.73629630872006 -269.84615319332204 ;
+	setAttr ".r" -type "double3" 90.00115933994978 358.73629630872006 -269.84615319332204 ;
 	setAttr ".s" -type "double3" 0.51306091199820703 0.48373754673027319 0.74513630815717402 ;
 	setAttr ".rp" -type "double3" 5.4879215011033518 4.1152690449188389 -7.2051492975868907 ;
 	setAttr ".rpt" -type "double3" -8.1712414612411521e-14 -9.0372154204487742e-14 1.5454304502782179e-13 ;
@@ -709613,7 +709608,6 @@ createNode mesh -n "pCubeShape276" -p "|Books|pCube276";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -710576,7 +710570,6 @@ createNode mesh -n "book31Shape" -p "|Books|book31";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -713995,7 +713988,6 @@ createNode mesh -n "book32Shape" -p "|Books|book32";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -717414,7 +717406,6 @@ createNode mesh -n "pCubeShape277" -p "|Books|pCube277";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -718377,7 +718368,6 @@ createNode mesh -n "book33Shape" -p "|Books|book33";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -721796,7 +721786,6 @@ createNode mesh -n "pCubeShape278" -p "|Books|pCube278";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -722759,7 +722748,6 @@ createNode mesh -n "book34Shape" -p "|Books|book34";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -726178,7 +726166,6 @@ createNode mesh -n "pCubeShape279" -p "|Books|pCube279";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -727141,7 +727128,6 @@ createNode mesh -n "pCubeShape280" -p "|Books|pCube280";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -728104,7 +728090,6 @@ createNode mesh -n "book35Shape" -p "|Books|book35";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -731523,7 +731508,6 @@ createNode mesh -n "pCubeShape281" -p "|Books|pCube281";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -732486,7 +732470,6 @@ createNode mesh -n "pCubeShape282" -p "|Books|pCube282";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -733449,7 +733432,6 @@ createNode mesh -n "book36Shape" -p "|Books|book36";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -736868,7 +736850,6 @@ createNode mesh -n "book37Shape" -p "|Books|book37";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -740287,7 +740268,6 @@ createNode mesh -n "pCubeShape283" -p "|Books|pCube283";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -741250,7 +741230,6 @@ createNode mesh -n "book38Shape" -p "|Books|book38";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -744669,7 +744648,6 @@ createNode mesh -n "pCubeShape284" -p "|Books|pCube284";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -745632,7 +745610,6 @@ createNode mesh -n "pCubeShape285" -p "|Books|pCube285";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -746595,7 +746572,6 @@ createNode mesh -n "book39Shape" -p "|Books|book39";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -750014,7 +749990,6 @@ createNode mesh -n "pCubeShape286" -p "|Books|pCube286";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -750977,7 +750952,6 @@ createNode mesh -n "pCubeShape287" -p "|Books|pCube287";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -751940,7 +751914,6 @@ createNode mesh -n "pCubeShape288" -p "|Books|pCube288";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -752903,7 +752876,6 @@ createNode mesh -n "pCubeShape289" -p "|Books|pCube289";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -753866,7 +753838,6 @@ createNode mesh -n "book40Shape" -p "|Books|book40";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -757285,7 +757256,6 @@ createNode mesh -n "pCubeShape290" -p "|Books|pCube290";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -758254,7 +758224,6 @@ createNode mesh -n "book35Shape" -p "|Books1|book35";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -761673,7 +761642,6 @@ createNode mesh -n "pCubeShape281" -p "|Books1|pCube281";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -762636,7 +762604,6 @@ createNode mesh -n "pCubeShape282" -p "|Books1|pCube282";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -763599,7 +763566,6 @@ createNode mesh -n "pCubeShape288" -p "|Books1|pCube288";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -764562,7 +764528,6 @@ createNode mesh -n "pCubeShape289" -p "|Books1|pCube289";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -765525,7 +765490,6 @@ createNode mesh -n "book40Shape" -p "|Books1|book40";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -768944,7 +768908,6 @@ createNode mesh -n "pCubeShape290" -p "|Books1|pCube290";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -769910,7 +769873,6 @@ createNode mesh -n "book37Shape" -p "|Books1|group9|book37";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -773330,7 +773292,6 @@ createNode mesh -n "book36Shape" -p "|Books1|group9|book36";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -776750,7 +776711,6 @@ createNode mesh -n "pCubeShape283" -p "|Books1|group9|pCube283";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -777714,7 +777674,6 @@ createNode mesh -n "book38Shape" -p "|Books1|group9|book38";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -781134,7 +781093,6 @@ createNode mesh -n "pCubeShape284" -p "|Books1|group9|pCube284";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -782098,7 +782056,6 @@ createNode mesh -n "pCubeShape285" -p "|Books1|group9|pCube285";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -783062,7 +783019,6 @@ createNode mesh -n "book39Shape" -p "|Books1|group9|book39";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -786482,7 +786438,6 @@ createNode mesh -n "pCubeShape286" -p "|Books1|group9|pCube286";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -787432,7 +787387,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books1|group9|pCube286";
 createNode transform -n "pCube287" -p "group9";
 	rename -uid "133C9AE6-466F-B4C3-C171-09B75E9A471D";
 	setAttr ".t" -type "double3" -11.124996035325236 5.9343448584441063 -14.251745739622068 ;
-	setAttr ".r" -type "double3" -90.00000000000054 -39.882763604807963 90.000000000000654 ;
+	setAttr ".r" -type "double3" -90.00000000000054 -39.882763604807963 90.000000000000668 ;
 	setAttr ".s" -type "double3" 0.5691035991247354 0.79462068257285001 1 ;
 	setAttr ".rp" -type "double3" 3.1231958779919373 3.2700778974443283 -7.2051492975868907 ;
 	setAttr ".rpt" -type "double3" 4.0819534195949325 1.2233671861949353 6.6984805419109827 ;
@@ -787446,7 +787401,6 @@ createNode mesh -n "pCubeShape287" -p "|Books1|group9|pCube287";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -788413,7 +788367,6 @@ createNode mesh -n "book37Shape" -p "|Books1|group10|book37";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -791833,7 +791786,6 @@ createNode mesh -n "book36Shape" -p "|Books1|group10|book36";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -795253,7 +795205,6 @@ createNode mesh -n "pCubeShape283" -p "|Books1|group10|pCube283";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -796217,7 +796168,6 @@ createNode mesh -n "book38Shape" -p "|Books1|group10|book38";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -799637,7 +799587,6 @@ createNode mesh -n "pCubeShape284" -p "|Books1|group10|pCube284";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -800601,7 +800550,6 @@ createNode mesh -n "pCubeShape285" -p "|Books1|group10|pCube285";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -801565,7 +801513,6 @@ createNode mesh -n "book39Shape" -p "|Books1|group10|book39";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -804985,7 +804932,6 @@ createNode mesh -n "pCubeShape286" -p "|Books1|group10|pCube286";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -805935,7 +805881,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books1|group10|pCube286";
 createNode transform -n "pCube287" -p "group10";
 	rename -uid "2F38B5B5-430A-5E02-044D-5590A5B46342";
 	setAttr ".t" -type "double3" -11.124996035325236 5.9343448584441063 -14.251745739622068 ;
-	setAttr ".r" -type "double3" -90.00000000000054 -39.882763604807963 90.000000000000654 ;
+	setAttr ".r" -type "double3" -90.00000000000054 -39.882763604807963 90.000000000000668 ;
 	setAttr ".s" -type "double3" 0.5691035991247354 0.79462068257285001 1 ;
 	setAttr ".rp" -type "double3" 3.1231958779919373 3.2700778974443283 -7.2051492975868907 ;
 	setAttr ".rpt" -type "double3" 4.0819534195949325 1.2233671861949353 6.6984805419109827 ;
@@ -805949,7 +805895,6 @@ createNode mesh -n "pCubeShape287" -p "|Books1|group10|pCube287";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 10 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -806915,7 +806860,6 @@ createNode mesh -n "book31Shape" -p "|Books1|group11|book31";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -810335,7 +810279,6 @@ createNode mesh -n "book32Shape" -p "|Books1|group11|book32";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -813755,7 +813698,6 @@ createNode mesh -n "pCubeShape277" -p "|Books1|group11|pCube277";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -814719,7 +814661,6 @@ createNode mesh -n "book33Shape" -p "|Books1|group11|book33";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -818139,7 +818080,6 @@ createNode mesh -n "pCubeShape278" -p "|Books1|group11|pCube278";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -819103,7 +819043,6 @@ createNode mesh -n "book34Shape" -p "|Books1|group11|book34";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -822523,7 +822462,6 @@ createNode mesh -n "pCubeShape279" -p "|Books1|group11|pCube279";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -823487,7 +823425,6 @@ createNode mesh -n "pCubeShape280" -p "|Books1|group11|pCube280";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -824456,7 +824393,6 @@ createNode mesh -n "book31Shape" -p "|Books1|group12|book31";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -827876,7 +827812,6 @@ createNode mesh -n "book32Shape" -p "|Books1|group12|book32";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -831296,7 +831231,6 @@ createNode mesh -n "pCubeShape277" -p "|Books1|group12|pCube277";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -832260,7 +832194,6 @@ createNode mesh -n "book33Shape" -p "|Books1|group12|book33";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -835680,7 +835613,6 @@ createNode mesh -n "pCubeShape278" -p "|Books1|group12|pCube278";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -836644,7 +836576,6 @@ createNode mesh -n "book34Shape" -p "|Books1|group12|book34";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -840064,7 +839995,6 @@ createNode mesh -n "pCubeShape279" -p "|Books1|group12|pCube279";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -841028,7 +840958,6 @@ createNode mesh -n "pCubeShape280" -p "|Books1|group12|pCube280";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -841992,7 +841921,6 @@ createNode mesh -n "pCubeShape291" -p "pCube291";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -842956,7 +842884,6 @@ createNode mesh -n "book42Shape" -p "book42";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 8 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -846376,7 +846303,6 @@ createNode mesh -n "book43Shape" -p "book43";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -849796,7 +849722,6 @@ createNode mesh -n "pCubeShape292" -p "pCube292";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 9 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -850760,7 +850685,6 @@ createNode mesh -n "pCubeShape293" -p "pCube293";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 10 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -851712,7 +851636,7 @@ createNode transform -n "group13" -p "Books1";
 createNode transform -n "pCube276" -p "group13";
 	rename -uid "92E78012-4AE5-6C45-2965-1D86F5B71320";
 	setAttr ".t" -type "double3" 1.5319922840779832 10.203001758303467 -17.324428305211576 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.51306091199820703 0.48373754673027325 0.74513630815717391 ;
 	setAttr ".rp" -type "double3" 2.8156380103306557 1.9907101519240737 -5.368818347325151 ;
 	setAttr ".rpt" -type "double3" -8.1918373451516349 0.76591166289926937 7.4212490143826155 ;
@@ -851726,7 +851650,6 @@ createNode mesh -n "pCubeShape276" -p "|Books1|group13|pCube276";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -852676,7 +852599,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books1|group13|pCube276";
 createNode transform -n "pCube275" -p "group13";
 	rename -uid "BE446BA6-4CA4-FC41-9D87-0D8FC5494F1C";
 	setAttr ".t" -type "double3" 2.8475749182709866 10.444249027664164 -17.781226002099135 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.44220534745368006 0.5959786905106037 0.91802954761135258 ;
 	setAttr ".rp" -type "double3" 2.4267882341939302 2.4526126564895527 -6.6145399501359483 ;
 	setAttr ".rpt" -type "double3" -9.0476241218836044 -0.098276858078279905 9.1202102845851662 ;
@@ -852690,7 +852613,6 @@ createNode mesh -n "pCubeShape275" -p "|Books1|group13|pCube275";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -853654,7 +853576,6 @@ createNode mesh -n "book30Shape" -p "|Books1|group13|book30";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -857063,7 +856984,7 @@ createNode transform -n "group14" -p "Books1";
 createNode transform -n "pCube276" -p "group14";
 	rename -uid "72790CB5-4A22-A923-5478-0780775DC50D";
 	setAttr ".t" -type "double3" 1.5319922840779832 10.203001758303467 -17.324428305211576 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.51306091199820703 0.48373754673027325 0.74513630815717391 ;
 	setAttr ".rp" -type "double3" 2.8156380103306557 1.9907101519240737 -5.368818347325151 ;
 	setAttr ".rpt" -type "double3" -8.1918373451516349 0.76591166289926937 7.4212490143826155 ;
@@ -857077,7 +856998,6 @@ createNode mesh -n "pCubeShape276" -p "|Books1|group14|pCube276";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -858027,7 +857947,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books1|group14|pCube276";
 createNode transform -n "pCube275" -p "group14";
 	rename -uid "FF1F87F5-4172-B075-E8E5-F0971295CBF8";
 	setAttr ".t" -type "double3" 2.8475749182709866 10.444249027664164 -17.781226002099135 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.44220534745368006 0.5959786905106037 0.91802954761135258 ;
 	setAttr ".rp" -type "double3" 2.4267882341939302 2.4526126564895527 -6.6145399501359483 ;
 	setAttr ".rpt" -type "double3" -9.0476241218836044 -0.098276858078279905 9.1202102845851662 ;
@@ -858041,7 +857961,6 @@ createNode mesh -n "pCubeShape275" -p "|Books1|group14|pCube275";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -859005,7 +858924,6 @@ createNode mesh -n "book30Shape" -p "|Books1|group14|book30";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 5 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -862427,7 +862345,6 @@ createNode mesh -n "book29Shape" -p "|Books1|group15|book29";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -865847,7 +865764,6 @@ createNode mesh -n "pCubeShape274" -p "|Books1|group15|pCube274";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -866811,7 +866727,6 @@ createNode mesh -n "book28Shape" -p "|Books1|group15|book28";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -870231,7 +870146,6 @@ createNode mesh -n "book1Shape" -p "|Books1|group15|book1";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -873651,7 +873565,6 @@ createNode mesh -n "pCubeShape239" -p "|Books1|group15|pCube239";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 2 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -874618,7 +874531,6 @@ createNode mesh -n "book29Shape" -p "|Books1|group16|book29";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -878038,7 +877950,6 @@ createNode mesh -n "pCubeShape274" -p "|Books1|group16|pCube274";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -879002,7 +878913,6 @@ createNode mesh -n "book28Shape" -p "|Books1|group16|book28";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 4 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -882422,7 +882332,6 @@ createNode mesh -n "book1Shape" -p "|Books1|group16|book1";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -885842,7 +885751,6 @@ createNode mesh -n "pCubeShape239" -p "|Books1|group16|pCube239";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 3 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -886795,7 +886703,7 @@ createNode transform -n "group17" -p "Books1";
 createNode transform -n "pCube276" -p "group17";
 	rename -uid "897E3F1C-4A73-283A-0CD7-93B70E9638EC";
 	setAttr ".t" -type "double3" 1.5321809881981172 10.132599006944339 -17.342645555153446 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.51306091199820703 0.87160595419058928 0.81555525741710466 ;
 	setAttr ".rp" -type "double3" 2.8156380103306557 1.9907101519240737 -5.368818347325151 ;
 	setAttr ".rpt" -type "double3" -8.1918373451516349 0.76591166289926937 7.4212490143826155 ;
@@ -886809,7 +886717,6 @@ createNode mesh -n "pCubeShape276" -p "|Books1|group17|pCube276";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -887759,7 +887666,7 @@ createNode mesh -n "polySurfaceShape21" -p "|Books1|group17|pCube276";
 createNode transform -n "pCube275" -p "group17";
 	rename -uid "B1008903-4443-243A-4219-ABBF060BD08F";
 	setAttr ".t" -type "double3" 2.879474429449536 10.381072769134484 -17.782622157031739 ;
-	setAttr ".r" -type "double3" 90.001159339949766 -1.2637036912799799 90.153846806677976 ;
+	setAttr ".r" -type "double3" 90.00115933994978 -1.2637036912799799 90.153846806677976 ;
 	setAttr ".s" -type "double3" 0.37329072092737353 0.79118659407128789 0.91802954761135258 ;
 	setAttr ".rp" -type "double3" 2.4267882341939302 2.4526126564895527 -6.6145399501359483 ;
 	setAttr ".rpt" -type "double3" -9.0476241218836044 -0.098276858078279905 9.1202102845851662 ;
@@ -887773,7 +887680,6 @@ createNode mesh -n "pCubeShape275" -p "|Books1|group17|pCube275";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 1 "f[3:141]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 24 "f[3]" "f[6]" "f[9:10]" "f[12]" "f[15]" "f[19:20]" "f[25]" "f[27:28]" "f[32]" "f[35:36]" "f[55]" "f[58:59]" "f[66:69]" "f[83:84]" "f[86]" "f[89]" "f[92:93]" "f[95]" "f[98:99]" "f[102:104]" "f[106]" "f[109]" "f[112:113]" "f[116:117]";
@@ -888737,7 +888643,6 @@ createNode mesh -n "book30Shape" -p "|Books1|group17|book30";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 6 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -892157,7 +892062,6 @@ createNode mesh -n "book41Shape" -p "book41";
 	setAttr ".iog[0].og[1].gcl" -type "componentList" 10 "f[0]" "f[2]" "f[4]" "f[6:297]" "f[299:323]" "f[325:344]" "f[346:370]" "f[372:391]" "f[393:417]" "f[419:561]";
 	setAttr ".vir" yes;
 	setAttr ".vif" yes;
-	setAttr -s 7 ".ciog[0].cog";
 	setAttr -s 6 ".gtag";
 	setAttr ".gtag[0].gtagnm" -type "string" "back";
 	setAttr ".gtag[0].gtagcmp" -type "componentList" 40 "f[2]" "f[8:9]" "f[24:28]" "f[30:35]" "f[40:41]" "f[60:65]" "f[67:77]" "f[98:113]" "f[117:119]" "f[125:127]" "f[131:133]" "f[138:139]" "f[143:145]" "f[150:151]" "f[159:165]" "f[167]" "f[169]" "f[174:177]" "f[182:185]" "f[199:201]" "f[203:211]" "f[216]" "f[221:223]" "f[237:240]" "f[243:251]" "f[259:261]" "f[280:297]" "f[299:310]" "f[325:334]" "f[346:357]" "f[382:391]" "f[393:404]" "f[429:440]" "f[445:446]" "f[453:454]" "f[458:464]" "f[479:483]" "f[491:503]" "f[530:539]" "f[552:561]";
@@ -1265069,20 +1264973,20 @@ createNode mesh -n "polySurfaceShape25" -p "pCube107";
 		7 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "681E2B37-41E6-476A-FDDA-D39F575EDD94";
+	rename -uid "301F366A-4CA6-954B-9DB0-19ADEFD8B9D9";
 	setAttr -s 20 ".lnk";
 	setAttr -s 20 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "E43577C9-40D7-8234-1D6A-87B36B9C3EAB";
+	rename -uid "AEAB4209-4F8D-6CDE-DCC9-13AEA25494F7";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "2110ACFE-4A61-045F-247C-08A3C5941435";
+	rename -uid "99BECDEF-4849-D967-F9E3-09965D043B1F";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "6A54D8D9-4421-B37A-3293-71BA79990C59";
+	rename -uid "DAC42878-4E2A-5DA6-F54A-E589EAACB2B8";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "C5465E7F-4FB1-70A0-A1BC-4F9FE315EAB9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "CCD957E0-4495-F295-9A17-189FBDA39ED1";
+	rename -uid "3F051E82-459A-6938-E474-A1996C1A392B";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "F32CC892-4DA7-3E22-70D9-B39DA90E70A1";
 	setAttr ".g" yes;
@@ -1265116,7 +1265020,7 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|RenderView\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n"
 		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
 		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
-		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 605\n            -height 343\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
+		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
 		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
 		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
 		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1218\n            -height 1043\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
@@ -1285944,7 +1285848,7 @@ createNode openPBRSurface -n "CatTexture";
 createNode shadingEngine -n "openPBRSurface9SG";
 	rename -uid "EDEB5104-423B-A9A3-3D8A-DC876E928B7B";
 	setAttr ".ihi" 0;
-	setAttr -s 7 ".dsm";
+	setAttr -s 6 ".dsm";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo9";
 	rename -uid "2045C95F-4908-66CC-6F1F-7683EBC4FAD1";
@@ -1289360,239 +1289264,239 @@ createNode polySphere -n "polySphere2";
 createNode polySphere -n "polySphere3";
 	rename -uid "742276AA-4E5B-EF25-2BB5-93B8AC722A9E";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "8055BA8A-490F-DA34-ED6A-DBB223627B33";
+	rename -uid "D7F39D8A-46D4-0EF5-8344-06A01881768B";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" 1042.0634506556107 -1391.8870699118356 ;
-	setAttr ".tgi[0].vh" -type "double2" 2981.6577298440816 1230.0704978586034 ;
+	setAttr ".tgi[0].vl" -type "double2" 1042.0634506556109 -1392.9240219115991 ;
+	setAttr ".tgi[0].vh" -type "double2" 2982.5395640242091 1230.2256156782403 ;
 	setAttr -s 76 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" 2117.142822265625;
-	setAttr ".tgi[0].ni[0].y" -842.85711669921875;
-	setAttr ".tgi[0].ni[0].nvs" 1923;
-	setAttr ".tgi[0].ni[1].x" 491.78927612304688;
-	setAttr ".tgi[0].ni[1].y" 1487.415771484375;
-	setAttr ".tgi[0].ni[1].nvs" 1923;
-	setAttr ".tgi[0].ni[2].x" 1890.5634765625;
-	setAttr ".tgi[0].ni[2].y" 1627.6834716796875;
-	setAttr ".tgi[0].ni[2].nvs" 1923;
-	setAttr ".tgi[0].ni[3].x" 47.672847747802734;
-	setAttr ".tgi[0].ni[3].y" 1079.8875732421875;
-	setAttr ".tgi[0].ni[3].nvs" 1931;
-	setAttr ".tgi[0].ni[4].x" -1791.18798828125;
-	setAttr ".tgi[0].ni[4].y" -372.376708984375;
+	setAttr ".tgi[0].ni[0].x" -1472.0128173828125;
+	setAttr ".tgi[0].ni[0].y" -1503.8546142578125;
+	setAttr ".tgi[0].ni[0].nvs" 1979;
+	setAttr ".tgi[0].ni[1].x" -1674.87646484375;
+	setAttr ".tgi[0].ni[1].y" 376.54388427734375;
+	setAttr ".tgi[0].ni[1].nvs" 1979;
+	setAttr ".tgi[0].ni[2].x" -1551.90478515625;
+	setAttr ".tgi[0].ni[2].y" -353.61346435546875;
+	setAttr ".tgi[0].ni[2].nvs" 1931;
+	setAttr ".tgi[0].ni[3].x" 491.78927612304688;
+	setAttr ".tgi[0].ni[3].y" 1487.415771484375;
+	setAttr ".tgi[0].ni[3].nvs" 1923;
+	setAttr ".tgi[0].ni[4].x" 179.36508178710938;
+	setAttr ".tgi[0].ni[4].y" -103.96824645996094;
 	setAttr ".tgi[0].ni[4].nvs" 1931;
-	setAttr ".tgi[0].ni[5].x" 1121.5872802734375;
-	setAttr ".tgi[0].ni[5].y" 942.2781982421875;
+	setAttr ".tgi[0].ni[5].x" 1216.4052734375;
+	setAttr ".tgi[0].ni[5].y" -775.7354736328125;
 	setAttr ".tgi[0].ni[5].nvs" 1923;
-	setAttr ".tgi[0].ni[6].x" -2210.115966796875;
-	setAttr ".tgi[0].ni[6].y" 515.86083984375;
-	setAttr ".tgi[0].ni[6].nvs" 1979;
-	setAttr ".tgi[0].ni[7].x" 990.6910400390625;
-	setAttr ".tgi[0].ni[7].y" -775.7354736328125;
-	setAttr ".tgi[0].ni[7].nvs" 1971;
-	setAttr ".tgi[0].ni[8].x" 643.427001953125;
-	setAttr ".tgi[0].ni[8].y" -920.5977783203125;
+	setAttr ".tgi[0].ni[6].x" -576.19268798828125;
+	setAttr ".tgi[0].ni[6].y" 1059.9005126953125;
+	setAttr ".tgi[0].ni[6].nvs" 1931;
+	setAttr ".tgi[0].ni[7].x" -1814.990478515625;
+	setAttr ".tgi[0].ni[7].y" -1468.4852294921875;
+	setAttr ".tgi[0].ni[7].nvs" 1931;
+	setAttr ".tgi[0].ni[8].x" 2420.63623046875;
+	setAttr ".tgi[0].ni[8].y" 1264.5933837890625;
 	setAttr ".tgi[0].ni[8].nvs" 1923;
-	setAttr ".tgi[0].ni[9].x" 874.68585205078125;
-	setAttr ".tgi[0].ni[9].y" 856.66143798828125;
-	setAttr ".tgi[0].ni[9].nvs" 1931;
-	setAttr ".tgi[0].ni[10].x" 179.79299926757812;
-	setAttr ".tgi[0].ni[10].y" 885.49249267578125;
-	setAttr ".tgi[0].ni[10].nvs" 1931;
-	setAttr ".tgi[0].ni[11].x" -2021.8629150390625;
-	setAttr ".tgi[0].ni[11].y" 262.38043212890625;
+	setAttr ".tgi[0].ni[9].x" 990.6910400390625;
+	setAttr ".tgi[0].ni[9].y" -775.7354736328125;
+	setAttr ".tgi[0].ni[9].nvs" 1971;
+	setAttr ".tgi[0].ni[10].x" -1961.627197265625;
+	setAttr ".tgi[0].ni[10].y" -523.87139892578125;
+	setAttr ".tgi[0].ni[10].nvs" 1979;
+	setAttr ".tgi[0].ni[11].x" -944.47235107421875;
+	setAttr ".tgi[0].ni[11].y" 417.180419921875;
 	setAttr ".tgi[0].ni[11].nvs" 1931;
-	setAttr ".tgi[0].ni[12].x" -944.47235107421875;
-	setAttr ".tgi[0].ni[12].y" 417.180419921875;
+	setAttr ".tgi[0].ni[12].x" -1971.6795654296875;
+	setAttr ".tgi[0].ni[12].y" 110.894287109375;
 	setAttr ".tgi[0].ni[12].nvs" 1931;
-	setAttr ".tgi[0].ni[13].x" -2604.64697265625;
-	setAttr ".tgi[0].ni[13].y" 538.65032958984375;
-	setAttr ".tgi[0].ni[13].nvs" 1931;
-	setAttr ".tgi[0].ni[14].x" 1869.1256103515625;
-	setAttr ".tgi[0].ni[14].y" 1340.318115234375;
-	setAttr ".tgi[0].ni[14].nvs" 1923;
-	setAttr ".tgi[0].ni[15].x" -197.27278137207031;
-	setAttr ".tgi[0].ni[15].y" 1078.864013671875;
-	setAttr ".tgi[0].ni[15].nvs" 1979;
-	setAttr ".tgi[0].ni[16].x" -2227.2470703125;
-	setAttr ".tgi[0].ni[16].y" -613.9493408203125;
+	setAttr ".tgi[0].ni[13].x" 431.51779174804688;
+	setAttr ".tgi[0].ni[13].y" 1604.1962890625;
+	setAttr ".tgi[0].ni[13].nvs" 1923;
+	setAttr ".tgi[0].ni[14].x" -1791.18798828125;
+	setAttr ".tgi[0].ni[14].y" -372.376708984375;
+	setAttr ".tgi[0].ni[14].nvs" 1931;
+	setAttr ".tgi[0].ni[15].x" -336.00228881835938;
+	setAttr ".tgi[0].ni[15].y" -216.4564208984375;
+	setAttr ".tgi[0].ni[15].nvs" 1931;
+	setAttr ".tgi[0].ni[16].x" -936.28619384765625;
+	setAttr ".tgi[0].ni[16].y" 591.37091064453125;
 	setAttr ".tgi[0].ni[16].nvs" 1931;
-	setAttr ".tgi[0].ni[17].x" -1255.1756591796875;
-	setAttr ".tgi[0].ni[17].y" 678.83197021484375;
-	setAttr ".tgi[0].ni[17].nvs" 1979;
-	setAttr ".tgi[0].ni[18].x" -465.709716796875;
-	setAttr ".tgi[0].ni[18].y" -1023.6533203125;
-	setAttr ".tgi[0].ni[18].nvs" 1979;
-	setAttr ".tgi[0].ni[19].x" -1551.90478515625;
-	setAttr ".tgi[0].ni[19].y" -353.61346435546875;
-	setAttr ".tgi[0].ni[19].nvs" 1931;
-	setAttr ".tgi[0].ni[20].x" -1971.6795654296875;
-	setAttr ".tgi[0].ni[20].y" 110.894287109375;
+	setAttr ".tgi[0].ni[17].x" 1993.4713134765625;
+	setAttr ".tgi[0].ni[17].y" 1227.701904296875;
+	setAttr ".tgi[0].ni[17].nvs" 1923;
+	setAttr ".tgi[0].ni[18].x" -1246.298583984375;
+	setAttr ".tgi[0].ni[18].y" -1503.8546142578125;
+	setAttr ".tgi[0].ni[18].nvs" 1931;
+	setAttr ".tgi[0].ni[19].x" 643.427001953125;
+	setAttr ".tgi[0].ni[19].y" -920.5977783203125;
+	setAttr ".tgi[0].ni[19].nvs" 1923;
+	setAttr ".tgi[0].ni[20].x" 340.2745361328125;
+	setAttr ".tgi[0].ni[20].y" 748.82330322265625;
 	setAttr ".tgi[0].ni[20].nvs" 1931;
-	setAttr ".tgi[0].ni[21].x" -1755.9395751953125;
-	setAttr ".tgi[0].ni[21].y" -1556.90869140625;
+	setAttr ".tgi[0].ni[21].x" -744.05963134765625;
+	setAttr ".tgi[0].ni[21].y" -1094.0382080078125;
 	setAttr ".tgi[0].ni[21].nvs" 1931;
-	setAttr ".tgi[0].ni[22].x" -850.60205078125;
-	setAttr ".tgi[0].ni[22].y" -485.30563354492188;
-	setAttr ".tgi[0].ni[22].nvs" 1931;
-	setAttr ".tgi[0].ni[23].x" 2234.28564453125;
-	setAttr ".tgi[0].ni[23].y" -257.14285278320312;
+	setAttr ".tgi[0].ni[22].x" 1424.5655517578125;
+	setAttr ".tgi[0].ni[22].y" 1553.9005126953125;
+	setAttr ".tgi[0].ni[22].nvs" 1923;
+	setAttr ".tgi[0].ni[23].x" 1147.1258544921875;
+	setAttr ".tgi[0].ni[23].y" 1422.8797607421875;
 	setAttr ".tgi[0].ni[23].nvs" 1923;
-	setAttr ".tgi[0].ni[24].x" 1993.4713134765625;
-	setAttr ".tgi[0].ni[24].y" 1227.701904296875;
+	setAttr ".tgi[0].ni[24].x" -374.26763916015625;
+	setAttr ".tgi[0].ni[24].y" 1854.1065673828125;
 	setAttr ".tgi[0].ni[24].nvs" 1923;
-	setAttr ".tgi[0].ni[25].x" -1003.141357421875;
-	setAttr ".tgi[0].ni[25].y" -1261.1239013671875;
+	setAttr ".tgi[0].ni[25].x" 480.4486083984375;
+	setAttr ".tgi[0].ni[25].y" -5.9469342231750488;
 	setAttr ".tgi[0].ni[25].nvs" 1931;
-	setAttr ".tgi[0].ni[26].x" 431.51779174804688;
-	setAttr ".tgi[0].ni[26].y" 1604.1962890625;
-	setAttr ".tgi[0].ni[26].nvs" 1923;
-	setAttr ".tgi[0].ni[27].x" 2420.63623046875;
-	setAttr ".tgi[0].ni[27].y" 1264.5933837890625;
-	setAttr ".tgi[0].ni[27].nvs" 1923;
-	setAttr ".tgi[0].ni[28].x" -1348.17138671875;
-	setAttr ".tgi[0].ni[28].y" -5.4646282196044922;
-	setAttr ".tgi[0].ni[28].nvs" 1931;
-	setAttr ".tgi[0].ni[29].x" 1146.2529296875;
-	setAttr ".tgi[0].ni[29].y" 127.61966705322266;
+	setAttr ".tgi[0].ni[26].x" -428.42630004882812;
+	setAttr ".tgi[0].ni[26].y" 959.80413818359375;
+	setAttr ".tgi[0].ni[26].nvs" 1931;
+	setAttr ".tgi[0].ni[27].x" 1443.866455078125;
+	setAttr ".tgi[0].ni[27].y" 930.08563232421875;
+	setAttr ".tgi[0].ni[27].nvs" 1971;
+	setAttr ".tgi[0].ni[28].x" -465.709716796875;
+	setAttr ".tgi[0].ni[28].y" -1023.6533203125;
+	setAttr ".tgi[0].ni[28].nvs" 1979;
+	setAttr ".tgi[0].ni[29].x" -1402.816162109375;
+	setAttr ".tgi[0].ni[29].y" -655.73895263671875;
 	setAttr ".tgi[0].ni[29].nvs" 1931;
-	setAttr ".tgi[0].ni[30].x" -1402.816162109375;
-	setAttr ".tgi[0].ni[30].y" -655.73895263671875;
+	setAttr ".tgi[0].ni[30].x" 541.15911865234375;
+	setAttr ".tgi[0].ni[30].y" -139.30873107910156;
 	setAttr ".tgi[0].ni[30].nvs" 1931;
-	setAttr ".tgi[0].ni[31].x" -11.862586975097656;
-	setAttr ".tgi[0].ni[31].y" 1837.75732421875;
-	setAttr ".tgi[0].ni[31].nvs" 1971;
-	setAttr ".tgi[0].ni[32].x" -2377.022705078125;
-	setAttr ".tgi[0].ni[32].y" -448.12405395507812;
+	setAttr ".tgi[0].ni[31].x" -794.4439697265625;
+	setAttr ".tgi[0].ni[31].y" 742.10589599609375;
+	setAttr ".tgi[0].ni[31].nvs" 1931;
+	setAttr ".tgi[0].ni[32].x" -1755.9395751953125;
+	setAttr ".tgi[0].ni[32].y" -1556.90869140625;
 	setAttr ".tgi[0].ni[32].nvs" 1931;
-	setAttr ".tgi[0].ni[33].x" -503.25634765625;
-	setAttr ".tgi[0].ni[33].y" -57.318790435791016;
+	setAttr ".tgi[0].ni[33].x" -1348.17138671875;
+	setAttr ".tgi[0].ni[33].y" -5.4646282196044922;
 	setAttr ".tgi[0].ni[33].nvs" 1931;
-	setAttr ".tgi[0].ni[34].x" 480.4486083984375;
-	setAttr ".tgi[0].ni[34].y" -5.9469342231750488;
-	setAttr ".tgi[0].ni[34].nvs" 1931;
-	setAttr ".tgi[0].ni[35].x" 746.15997314453125;
-	setAttr ".tgi[0].ni[35].y" 1572.436279296875;
-	setAttr ".tgi[0].ni[35].nvs" 1971;
-	setAttr ".tgi[0].ni[36].x" 1147.1258544921875;
-	setAttr ".tgi[0].ni[36].y" 1422.8797607421875;
-	setAttr ".tgi[0].ni[36].nvs" 1923;
-	setAttr ".tgi[0].ni[37].x" -1246.298583984375;
-	setAttr ".tgi[0].ni[37].y" -1503.8546142578125;
+	setAttr ".tgi[0].ni[34].x" 239.54341125488281;
+	setAttr ".tgi[0].ni[34].y" 1868.1202392578125;
+	setAttr ".tgi[0].ni[34].nvs" 1923;
+	setAttr ".tgi[0].ni[35].x" -503.25634765625;
+	setAttr ".tgi[0].ni[35].y" -57.318790435791016;
+	setAttr ".tgi[0].ni[35].nvs" 1931;
+	setAttr ".tgi[0].ni[36].x" -46.349205017089844;
+	setAttr ".tgi[0].ni[36].y" -103.96824645996094;
+	setAttr ".tgi[0].ni[36].nvs" 1979;
+	setAttr ".tgi[0].ni[37].x" -1489.926025390625;
+	setAttr ".tgi[0].ni[37].y" 574.8983154296875;
 	setAttr ".tgi[0].ni[37].nvs" 1931;
-	setAttr ".tgi[0].ni[38].x" -46.349205017089844;
-	setAttr ".tgi[0].ni[38].y" -103.96824645996094;
-	setAttr ".tgi[0].ni[38].nvs" 1979;
-	setAttr ".tgi[0].ni[39].x" -428.42630004882812;
-	setAttr ".tgi[0].ni[39].y" 959.80413818359375;
+	setAttr ".tgi[0].ni[38].x" 1654.0474853515625;
+	setAttr ".tgi[0].ni[38].y" 858.2442626953125;
+	setAttr ".tgi[0].ni[38].nvs" 1923;
+	setAttr ".tgi[0].ni[39].x" 47.672847747802734;
+	setAttr ".tgi[0].ni[39].y" 1079.8875732421875;
 	setAttr ".tgi[0].ni[39].nvs" 1931;
-	setAttr ".tgi[0].ni[40].x" 541.15911865234375;
-	setAttr ".tgi[0].ni[40].y" -139.30873107910156;
-	setAttr ".tgi[0].ni[40].nvs" 1931;
-	setAttr ".tgi[0].ni[41].x" -1072.0306396484375;
-	setAttr ".tgi[0].ni[41].y" -485.30563354492188;
-	setAttr ".tgi[0].ni[41].nvs" 1979;
-	setAttr ".tgi[0].ni[42].x" 524.0228271484375;
-	setAttr ".tgi[0].ni[42].y" -724.8212890625;
-	setAttr ".tgi[0].ni[42].nvs" 1923;
-	setAttr ".tgi[0].ni[43].x" 1424.5655517578125;
-	setAttr ".tgi[0].ni[43].y" 1553.9005126953125;
-	setAttr ".tgi[0].ni[43].nvs" 1923;
-	setAttr ".tgi[0].ni[44].x" -936.28619384765625;
-	setAttr ".tgi[0].ni[44].y" 591.37091064453125;
-	setAttr ".tgi[0].ni[44].nvs" 1931;
-	setAttr ".tgi[0].ni[45].x" -336.00228881835938;
-	setAttr ".tgi[0].ni[45].y" -216.4564208984375;
-	setAttr ".tgi[0].ni[45].nvs" 1931;
-	setAttr ".tgi[0].ni[46].x" 1654.0474853515625;
-	setAttr ".tgi[0].ni[46].y" 858.2442626953125;
-	setAttr ".tgi[0].ni[46].nvs" 1923;
-	setAttr ".tgi[0].ni[47].x" 2234.28564453125;
-	setAttr ".tgi[0].ni[47].y" -257.14285278320312;
-	setAttr ".tgi[0].ni[47].nvs" 1923;
-	setAttr ".tgi[0].ni[48].x" -576.19268798828125;
-	setAttr ".tgi[0].ni[48].y" 1059.9005126953125;
-	setAttr ".tgi[0].ni[48].nvs" 1931;
-	setAttr ".tgi[0].ni[49].x" -1851.4627685546875;
-	setAttr ".tgi[0].ni[49].y" 523.45733642578125;
+	setAttr ".tgi[0].ni[40].x" 2234.28564453125;
+	setAttr ".tgi[0].ni[40].y" -257.14285278320312;
+	setAttr ".tgi[0].ni[40].nvs" 1923;
+	setAttr ".tgi[0].ni[41].x" -2377.022705078125;
+	setAttr ".tgi[0].ni[41].y" -448.12405395507812;
+	setAttr ".tgi[0].ni[41].nvs" 1931;
+	setAttr ".tgi[0].ni[42].x" 2235.696533203125;
+	setAttr ".tgi[0].ni[42].y" 1342.259765625;
+	setAttr ".tgi[0].ni[42].nvs" 1971;
+	setAttr ".tgi[0].ni[43].x" -2021.8629150390625;
+	setAttr ".tgi[0].ni[43].y" 262.38043212890625;
+	setAttr ".tgi[0].ni[43].nvs" 1931;
+	setAttr ".tgi[0].ni[44].x" 1176.0333251953125;
+	setAttr ".tgi[0].ni[44].y" 792.7705078125;
+	setAttr ".tgi[0].ni[44].nvs" 1923;
+	setAttr ".tgi[0].ni[45].x" 2117.142822265625;
+	setAttr ".tgi[0].ni[45].y" -842.85711669921875;
+	setAttr ".tgi[0].ni[45].nvs" 1923;
+	setAttr ".tgi[0].ni[46].x" -197.27278137207031;
+	setAttr ".tgi[0].ni[46].y" 1078.864013671875;
+	setAttr ".tgi[0].ni[46].nvs" 1979;
+	setAttr ".tgi[0].ni[47].x" -645.30889892578125;
+	setAttr ".tgi[0].ni[47].y" 520.11114501953125;
+	setAttr ".tgi[0].ni[47].nvs" 1979;
+	setAttr ".tgi[0].ni[48].x" 1255.7142333984375;
+	setAttr ".tgi[0].ni[48].y" 1171.4285888671875;
+	setAttr ".tgi[0].ni[48].nvs" 1923;
+	setAttr ".tgi[0].ni[49].x" -404.08599853515625;
+	setAttr ".tgi[0].ni[49].y" 530.00836181640625;
 	setAttr ".tgi[0].ni[49].nvs" 1931;
-	setAttr ".tgi[0].ni[50].x" 179.36508178710938;
-	setAttr ".tgi[0].ni[50].y" -103.96824645996094;
+	setAttr ".tgi[0].ni[50].x" -2227.2470703125;
+	setAttr ".tgi[0].ni[50].y" -613.9493408203125;
 	setAttr ".tgi[0].ni[50].nvs" 1931;
-	setAttr ".tgi[0].ni[51].x" -267.283935546875;
-	setAttr ".tgi[0].ni[51].y" 1749.004150390625;
-	setAttr ".tgi[0].ni[51].nvs" 1923;
-	setAttr ".tgi[0].ni[52].x" -1814.990478515625;
-	setAttr ".tgi[0].ni[52].y" -1468.4852294921875;
+	setAttr ".tgi[0].ni[51].x" 639.29254150390625;
+	setAttr ".tgi[0].ni[51].y" 873.11602783203125;
+	setAttr ".tgi[0].ni[51].nvs" 1979;
+	setAttr ".tgi[0].ni[52].x" 179.79299926757812;
+	setAttr ".tgi[0].ni[52].y" 885.49249267578125;
 	setAttr ".tgi[0].ni[52].nvs" 1931;
-	setAttr ".tgi[0].ni[53].x" -645.30889892578125;
-	setAttr ".tgi[0].ni[53].y" 520.11114501953125;
-	setAttr ".tgi[0].ni[53].nvs" 1979;
-	setAttr ".tgi[0].ni[54].x" -1674.87646484375;
-	setAttr ".tgi[0].ni[54].y" 376.54388427734375;
-	setAttr ".tgi[0].ni[54].nvs" 1979;
-	setAttr ".tgi[0].ni[55].x" 639.29254150390625;
-	setAttr ".tgi[0].ni[55].y" 873.11602783203125;
-	setAttr ".tgi[0].ni[55].nvs" 1979;
-	setAttr ".tgi[0].ni[56].x" -744.05963134765625;
-	setAttr ".tgi[0].ni[56].y" -1094.0382080078125;
-	setAttr ".tgi[0].ni[56].nvs" 1931;
-	setAttr ".tgi[0].ni[57].x" -1961.627197265625;
-	setAttr ".tgi[0].ni[57].y" -523.87139892578125;
-	setAttr ".tgi[0].ni[57].nvs" 1979;
-	setAttr ".tgi[0].ni[58].x" 1660.9658203125;
-	setAttr ".tgi[0].ni[58].y" 1682.0499267578125;
+	setAttr ".tgi[0].ni[53].x" 1869.1256103515625;
+	setAttr ".tgi[0].ni[53].y" 1340.318115234375;
+	setAttr ".tgi[0].ni[53].nvs" 1923;
+	setAttr ".tgi[0].ni[54].x" -850.60205078125;
+	setAttr ".tgi[0].ni[54].y" -485.30563354492188;
+	setAttr ".tgi[0].ni[54].nvs" 1931;
+	setAttr ".tgi[0].ni[55].x" 1372.0611572265625;
+	setAttr ".tgi[0].ni[55].y" 1711.1748046875;
+	setAttr ".tgi[0].ni[55].nvs" 1923;
+	setAttr ".tgi[0].ni[56].x" 1660.9658203125;
+	setAttr ".tgi[0].ni[56].y" 1682.0499267578125;
+	setAttr ".tgi[0].ni[56].nvs" 1971;
+	setAttr ".tgi[0].ni[57].x" 746.15997314453125;
+	setAttr ".tgi[0].ni[57].y" 1572.436279296875;
+	setAttr ".tgi[0].ni[57].nvs" 1971;
+	setAttr ".tgi[0].ni[58].x" -11.862586975097656;
+	setAttr ".tgi[0].ni[58].y" 1837.75732421875;
 	setAttr ".tgi[0].ni[58].nvs" 1971;
-	setAttr ".tgi[0].ni[59].x" -404.08599853515625;
-	setAttr ".tgi[0].ni[59].y" 530.00836181640625;
+	setAttr ".tgi[0].ni[59].x" 1146.2529296875;
+	setAttr ".tgi[0].ni[59].y" 127.61966705322266;
 	setAttr ".tgi[0].ni[59].nvs" 1931;
-	setAttr ".tgi[0].ni[60].x" -239.99542236328125;
-	setAttr ".tgi[0].ni[60].y" -1023.6533203125;
-	setAttr ".tgi[0].ni[60].nvs" 1931;
-	setAttr ".tgi[0].ni[61].x" 2235.696533203125;
-	setAttr ".tgi[0].ni[61].y" 1342.259765625;
-	setAttr ".tgi[0].ni[61].nvs" 1971;
-	setAttr ".tgi[0].ni[62].x" 340.2745361328125;
-	setAttr ".tgi[0].ni[62].y" 748.82330322265625;
-	setAttr ".tgi[0].ni[62].nvs" 1931;
-	setAttr ".tgi[0].ni[63].x" 1255.7142333984375;
-	setAttr ".tgi[0].ni[63].y" 1171.4285888671875;
-	setAttr ".tgi[0].ni[63].nvs" 1923;
-	setAttr ".tgi[0].ni[64].x" -2535.148681640625;
-	setAttr ".tgi[0].ni[64].y" 344.93936157226562;
+	setAttr ".tgi[0].ni[60].x" 524.0228271484375;
+	setAttr ".tgi[0].ni[60].y" -724.8212890625;
+	setAttr ".tgi[0].ni[60].nvs" 1923;
+	setAttr ".tgi[0].ni[61].x" -1255.1756591796875;
+	setAttr ".tgi[0].ni[61].y" 678.83197021484375;
+	setAttr ".tgi[0].ni[61].nvs" 1979;
+	setAttr ".tgi[0].ni[62].x" 1121.5872802734375;
+	setAttr ".tgi[0].ni[62].y" 942.2781982421875;
+	setAttr ".tgi[0].ni[62].nvs" 1923;
+	setAttr ".tgi[0].ni[63].x" -1072.0306396484375;
+	setAttr ".tgi[0].ni[63].y" -485.30563354492188;
+	setAttr ".tgi[0].ni[63].nvs" 1979;
+	setAttr ".tgi[0].ni[64].x" -239.99542236328125;
+	setAttr ".tgi[0].ni[64].y" -1023.6533203125;
 	setAttr ".tgi[0].ni[64].nvs" 1931;
-	setAttr ".tgi[0].ni[65].x" -1472.0128173828125;
-	setAttr ".tgi[0].ni[65].y" -1503.8546142578125;
-	setAttr ".tgi[0].ni[65].nvs" 1979;
-	setAttr ".tgi[0].ni[66].x" 1372.0611572265625;
-	setAttr ".tgi[0].ni[66].y" 1711.1748046875;
-	setAttr ".tgi[0].ni[66].nvs" 1923;
-	setAttr ".tgi[0].ni[67].x" 1443.866455078125;
-	setAttr ".tgi[0].ni[67].y" 930.08563232421875;
-	setAttr ".tgi[0].ni[67].nvs" 1971;
-	setAttr ".tgi[0].ni[68].x" 239.54341125488281;
-	setAttr ".tgi[0].ni[68].y" 1868.1202392578125;
-	setAttr ".tgi[0].ni[68].nvs" 1923;
-	setAttr ".tgi[0].ni[69].x" 812.9117431640625;
-	setAttr ".tgi[0].ni[69].y" -49.964618682861328;
+	setAttr ".tgi[0].ni[65].x" -2535.148681640625;
+	setAttr ".tgi[0].ni[65].y" 344.93936157226562;
+	setAttr ".tgi[0].ni[65].nvs" 1931;
+	setAttr ".tgi[0].ni[66].x" 812.9117431640625;
+	setAttr ".tgi[0].ni[66].y" -49.964618682861328;
+	setAttr ".tgi[0].ni[66].nvs" 1979;
+	setAttr ".tgi[0].ni[67].x" -1851.4627685546875;
+	setAttr ".tgi[0].ni[67].y" 523.45733642578125;
+	setAttr ".tgi[0].ni[67].nvs" 1931;
+	setAttr ".tgi[0].ni[68].x" -1644.0921630859375;
+	setAttr ".tgi[0].ni[68].y" 678.83197021484375;
+	setAttr ".tgi[0].ni[68].nvs" 1931;
+	setAttr ".tgi[0].ni[69].x" -2210.115966796875;
+	setAttr ".tgi[0].ni[69].y" 515.86083984375;
 	setAttr ".tgi[0].ni[69].nvs" 1979;
-	setAttr ".tgi[0].ni[70].x" -1489.926025390625;
-	setAttr ".tgi[0].ni[70].y" 574.8983154296875;
-	setAttr ".tgi[0].ni[70].nvs" 1931;
-	setAttr ".tgi[0].ni[71].x" -1644.0921630859375;
-	setAttr ".tgi[0].ni[71].y" 678.83197021484375;
+	setAttr ".tgi[0].ni[70].x" 1890.5634765625;
+	setAttr ".tgi[0].ni[70].y" 1627.6834716796875;
+	setAttr ".tgi[0].ni[70].nvs" 1923;
+	setAttr ".tgi[0].ni[71].x" 874.68585205078125;
+	setAttr ".tgi[0].ni[71].y" 856.66143798828125;
 	setAttr ".tgi[0].ni[71].nvs" 1931;
-	setAttr ".tgi[0].ni[72].x" 1216.4052734375;
-	setAttr ".tgi[0].ni[72].y" -775.7354736328125;
+	setAttr ".tgi[0].ni[72].x" -267.283935546875;
+	setAttr ".tgi[0].ni[72].y" 1749.004150390625;
 	setAttr ".tgi[0].ni[72].nvs" 1923;
-	setAttr ".tgi[0].ni[73].x" -794.4439697265625;
-	setAttr ".tgi[0].ni[73].y" 742.10589599609375;
+	setAttr ".tgi[0].ni[73].x" -2604.64697265625;
+	setAttr ".tgi[0].ni[73].y" 538.65032958984375;
 	setAttr ".tgi[0].ni[73].nvs" 1931;
-	setAttr ".tgi[0].ni[74].x" 1176.0333251953125;
-	setAttr ".tgi[0].ni[74].y" 792.7705078125;
+	setAttr ".tgi[0].ni[74].x" 2234.28564453125;
+	setAttr ".tgi[0].ni[74].y" -257.14285278320312;
 	setAttr ".tgi[0].ni[74].nvs" 1923;
-	setAttr ".tgi[0].ni[75].x" -374.26763916015625;
-	setAttr ".tgi[0].ni[75].y" 1854.1065673828125;
-	setAttr ".tgi[0].ni[75].nvs" 1923;
+	setAttr ".tgi[0].ni[75].x" -1003.141357421875;
+	setAttr ".tgi[0].ni[75].y" -1261.1239013671875;
+	setAttr ".tgi[0].ni[75].nvs" 1931;
 select -ne :time1;
 	setAttr ".o" 111;
 	setAttr ".unw" 111;
@@ -1293181,157 +1293085,157 @@ connectAttr ":defaultArnoldDisplayDriver.msg" ":defaultArnoldRenderOptions.drive
 		 -na;
 connectAttr ":defaultArnoldFilter.msg" ":defaultArnoldRenderOptions.filt";
 connectAttr ":defaultArnoldDriver.msg" ":defaultArnoldRenderOptions.drvr";
-connectAttr "light_pSphere3Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr "LadderTexture.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "Glass_2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "openPBRSurface8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "openPBRSurface16SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "openPBRSurface9SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
+connectAttr "Glass_2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
 		;
-connectAttr "place2dTexture17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+connectAttr "openPBRSurface18SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
 		;
-connectAttr "openPBRSurface6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+connectAttr "place2dTexture12.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
 		;
-connectAttr "Walkway.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
 		;
-connectAttr "Metal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
+connectAttr "openPBRSurface17SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
 		;
-connectAttr "openPBRSurface11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
+connectAttr "Walkway.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[9].dn"
 		;
-connectAttr "place2dTexture13.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
+connectAttr "Cauldron.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
 		;
-connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
+connectAttr "images_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
 		;
-connectAttr "images_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
+connectAttr "LogFront_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
 		;
-connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
+connectAttr "place2dTexture15.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
 		;
-connectAttr "place2dTexture19.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
+connectAttr "openPBRSurface5SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
 		;
-connectAttr "CatTexture.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
+connectAttr "Dark_Rustic_Oak_Wood_Grain_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
 		;
-connectAttr "concrete_cauldron_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
+connectAttr "place2dTexture11.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
 		;
-connectAttr "LogFront.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
+connectAttr "BookCover1_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
 		;
-connectAttr "BrickWall.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
+connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
 		;
-connectAttr "place2dTexture4.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
+connectAttr "Metal_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
 		;
-connectAttr "LogFront_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
+connectAttr "table_texture_3_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
 		;
-connectAttr "Wood_texture_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
+connectAttr "Weathered_Medieval_Stone_Brick_Wall_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
 		;
-connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
+connectAttr "Book_Papers_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
 		;
-connectAttr "light_pSphere2Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
+connectAttr "openPBRSurface13SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
 		;
-connectAttr "BookCover1_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
+connectAttr "place2dTexture16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
 		;
-connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
+connectAttr "place2dTexture14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[25].dn"
 		;
-connectAttr "place2dTexture15.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
+connectAttr "Dark_grey_cat_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
 		;
-connectAttr "openPBRSurface17SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
+connectAttr "BookCover.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
 		;
-connectAttr "openPBRSurface8SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
+connectAttr "BrickWall.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
 		;
-connectAttr "openPBRSurface12SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
+connectAttr "file_74989_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
 		;
-connectAttr "file_74989_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
+connectAttr "Iron_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[30].dn"
 		;
-connectAttr "openPBRSurface14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
+connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
 		;
-connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
+connectAttr "Wood_texture_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
 		;
-connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
+connectAttr "openPBRSurface8SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
 		;
-connectAttr "place2dTexture14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
+connectAttr "openPBRSurface14SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
 		;
-connectAttr "GlassBottle.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
+connectAttr "place2dTexture3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
 		;
-connectAttr "openPBRSurface13SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
+connectAttr "WoodFlooring.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
 		;
-connectAttr "openPBRSurface4SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
+connectAttr "LogSide_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
 		;
-connectAttr "WoodFlooring.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
+connectAttr "openPBRSurface15SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
 		;
-connectAttr "Dark_grey_cat_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
+connectAttr "openPBRSurface9SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
 		;
-connectAttr "Iron_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
+connectAttr "light_pSphere2Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
 		;
-connectAttr "woodenBookshelf.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
+connectAttr "place2dTexture6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
 		;
-connectAttr "place2dTexture20.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
+connectAttr "openPBRSurface17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
 		;
-connectAttr "Book_Papers_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
+connectAttr "place2dTexture9.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
 		;
-connectAttr "place2dTexture11.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
+connectAttr "Book_Cover_2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
 		;
-connectAttr "Dark_Rustic_Oak_Wood_Grain_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
+connectAttr "light_pSphere3Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
 		;
-connectAttr "openPBRSurface15SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
+connectAttr "CatTexture.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[46].dn"
 		;
-connectAttr "light_pSphere1Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
+connectAttr "openPBRSurface10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
 		;
-connectAttr "place2dTexture12.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
+connectAttr "aiAreaLightShape3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[48].dn"
 		;
-connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
+connectAttr "openPBRSurface10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
 		;
-connectAttr "openPBRSurface1SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[50].dn"
+connectAttr "concrete_cauldron_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[50].dn"
 		;
-connectAttr "Sponge_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[51].dn"
+connectAttr "TableWood.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[51].dn"
 		;
-connectAttr "place2dTexture5.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[52].dn"
+connectAttr "place2dTexture13.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[52].dn"
 		;
-connectAttr "openPBRSurface10.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[53].dn"
+connectAttr "place2dTexture19.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[53].dn"
 		;
-connectAttr "openPBRSurface8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[54].dn"
+connectAttr "openPBRSurface3SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[54].dn"
 		;
-connectAttr "TableWood.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[55].dn"
+connectAttr "place2dTexture18.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[55].dn"
 		;
-connectAttr "Weathered_Medieval_Stone_Brick_Wall_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[56].dn"
+connectAttr "openPBRSurface16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[56].dn"
 		;
-connectAttr "Cauldron.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[57].dn"
+connectAttr "GlassBottle.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[57].dn"
 		;
-connectAttr "openPBRSurface16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[58].dn"
+connectAttr "openPBRSurface14.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[58].dn"
 		;
-connectAttr "openPBRSurface10SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[59].dn"
+connectAttr "openPBRSurface12SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[59].dn"
 		;
-connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[60].dn"
+connectAttr "place2dTexture20.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[60].dn"
 		;
-connectAttr "openPBRSurface17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[61].dn"
+connectAttr "LogFront.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[61].dn"
 		;
-connectAttr "table_texture_3_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[62].dn"
+connectAttr "place2dTexture17.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[62].dn"
 		;
-connectAttr "aiAreaLightShape3.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[63].dn"
+connectAttr "woodenBookshelf.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[63].dn"
 		;
-connectAttr "Bone_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[64].dn"
+connectAttr "openPBRSurface2SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[64].dn"
 		;
-connectAttr "LadderTexture.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[65].dn"
+connectAttr "Bone_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[65].dn"
 		;
-connectAttr "place2dTexture18.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[66].dn"
+connectAttr "IronSurfaces.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[66].dn"
 		;
-connectAttr "BookCover.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[67].dn"
+connectAttr "openPBRSurface6SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[67].dn"
 		;
-connectAttr "openPBRSurface14SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[68].dn"
+connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[68].dn"
 		;
-connectAttr "IronSurfaces.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[69].dn"
+connectAttr "openPBRSurface6.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[69].dn"
 		;
-connectAttr "LogSide_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[70].dn"
+connectAttr "openPBRSurface16SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[70].dn"
 		;
-connectAttr "place2dTexture8.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[71].dn"
+connectAttr "openPBRSurface11SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[71].dn"
 		;
-connectAttr "openPBRSurface18SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[72].dn"
+connectAttr "Sponge_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[72].dn"
 		;
-connectAttr "openPBRSurface7SG.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[73].dn"
+connectAttr "place2dTexture7.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[73].dn"
 		;
-connectAttr "Book_Cover_2_1.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[74].dn"
+connectAttr "light_pSphere1Shape.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[74].dn"
 		;
-connectAttr "place2dTexture16.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[75].dn"
+connectAttr "place2dTexture2.msg" "hyperShadePrimaryNodeEditorSavedTabsInfo.tgi[0].ni[75].dn"
 		;
 connectAttr "openPBRSurface1SG.pa" ":renderPartition.st" -na;
 connectAttr "openPBRSurface2SG.pa" ":renderPartition.st" -na;
