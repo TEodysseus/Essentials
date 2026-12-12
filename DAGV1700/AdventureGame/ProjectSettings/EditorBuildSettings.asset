@@ -32,6 +32,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/MyScene/OfficialScene.unity
     guid: 788a29d51b113dd4a97f93673a6663d3
+  - enabled: 1
+    path: Assets/MyScene/EndScreen.unity
+    guid: 1a2ccc8fd34b08347a0341604a7f6463
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -10222,14 +10222,14 @@ RectTransform:
   m_GameObject: {fileID: 485700507}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.6422, y: 1.6422, z: 1.6422}
+  m_LocalScale: {x: 0.7715712, y: 0.7715712, z: 0.7715712}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1805635223}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -757, y: 425}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 90.8, y: -49.2}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &485700509
@@ -37453,7 +37453,7 @@ Transform:
   m_GameObject: {fileID: 1585466283}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.6951594, y: 1.1862501, z: -10.41}
+  m_LocalPosition: {x: 2.692205, y: 1.1862601, z: -10.41}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -42704,14 +42704,14 @@ RectTransform:
   m_GameObject: {fileID: 1829588839}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.341119, y: 1.4369414, z: 1.6422}
+  m_LocalScale: {x: 0.63011134, y: 0.6751325, z: 0.7715712}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1805635223}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -610, y: 423}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 158.2, y: -49.6}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1829588842
@@ -49765,15 +49765,15 @@ RectTransform:
   m_GameObject: {fileID: 2090302384}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4.355242, y: 0.50633955, z: 1.6422}
+  m_LocalScale: {x: 2.0462668, y: 0.23789857, z: 0.7715712}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1805635223}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -725.7, y: 483.59998}
-  m_SizeDelta: {x: 97.140015, y: 58.300003}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 108, y: -21.7}
+  m_SizeDelta: {x: 97.140015, y: 58.299988}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2090302386
 MonoBehaviour:
@@ -50920,7 +50920,10 @@ GameObject:
   - component: {fileID: 2140195314}
   - component: {fileID: 2140195313}
   - component: {fileID: 2140195315}
-  m_Layer: 0
+  - component: {fileID: 2140195316}
+  - component: {fileID: 2140195318}
+  - component: {fileID: 2140195317}
+  m_Layer: 13
   m_Name: Checkpoint (Flag Idle)(64x64)_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -51019,6 +51022,70 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!65 &2140195316
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140195312}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.3, y: 0.48, z: 0.2}
+  m_Center: {x: 0.02, y: -0.11, z: 0}
+--- !u!114 &2140195317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140195312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c4c067838ab4f4daf3ceea190e0b91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  awakeEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  triggerEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2140195318}
+        m_TargetAssemblyTypeName: SceneLoader, Assembly-CSharp
+        m_MethodName: LoadScene
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 102900000, guid: 1a2ccc8fd34b08347a0341604a7f6463, type: 3}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &2140195318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140195312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 485c826cfea864d679f6eee8001f0097, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  loadType: 0
 --- !u!1 &2142314644
 GameObject:
   m_ObjectHideFlags: 0
